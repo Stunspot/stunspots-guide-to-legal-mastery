@@ -31,7 +31,7 @@ A good model response using this canon should say things like:
 | Narrow specialist task | `knowledge-packs/by-report/` | Upload only the reports relevant to the task; improves retrieval precision and citation anchors. |
 | Long-context full-corpus analysis | `knowledge-packs/omnibus/` | One file contains the full canon; best for systems with strong long-context handling. |
 | Repository browsing or human orientation | `docs/` plus `MANIFEST.md` | `docs/` explains the corpus; `MANIFEST.md` maps filenames to generated paths. |
-| Corpus audit or ingestion pipeline | `manifest.json` | Machine-readable paths, sizes, counts, and source-to-output mappings. |
+| Corpus audit or ingestion pipeline | `manifest.json` | Machine-readable canon metadata, version, DOI, directory policy, and corpus counts (pair with `MANIFEST.md` for full file inventory and source-to-output mappings). |
 
 For most systems, start with the four compiled packs. Add individual source reports only when you need report-level retrieval precision or a smaller task-specific context.
 
@@ -81,7 +81,7 @@ Read B-D and O first, then A, E, L, and N:
 - B prevents source-authority flattening.
 - C prevents plausible-but-unadoptable interpretation.
 - D prevents fact/proof collapse.
-- O gives research, citation, artifact, and workflow discipline.
+- O gives research, citation, artifact, workflow discipline, and the Unified Legal Mastery Artifact Registry (`A-LOM`–`O-QC`) plus Legal Lens-Trigger Routing Matrix.
 - A supplies the jurisprudential operating system.
 - E supplies procedural posture and forum control.
 - L supplies ethical constraints, including AI-use risks.
@@ -136,8 +136,9 @@ Suggested metadata fields:
 ```json
 {
   "canon": "Stunspot's Guide to Legal Mastery",
-  "version": "1.0",
+  "version": "1.1",
   "report_code": "A-O where applicable",
+  "canon_id": "A-LOM through O-QC where applicable",
   "volume": "Vol. 1-4 where applicable",
   "pack_type": "source_report | compiled_pack | omnibus",
   "repo_path": "knowledge-packs/..."

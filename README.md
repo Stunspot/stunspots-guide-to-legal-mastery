@@ -7,9 +7,10 @@
 **The Legal Systems and Practice Architecture Canon**  
 *A model-facing field manual for authority, interpretation, proof, procedure, strategy, private ordering, ethics, legal failure diagnosis, and legal execution.*
 
-![Status](https://img.shields.io/badge/status-v1.0_release-darkgreen)
+![Status](https://img.shields.io/badge/status-v1.1_release-darkgreen)
 ![Source Reports](https://img.shields.io/badge/source_reports-15-blue)
 ![Compiled Packs](https://img.shields.io/badge/compiled_packs-4-blueviolet)
+![Omnibus](https://img.shields.io/badge/omnibus-1-teal)
 ![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-darkgrey)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21039250.svg)](https://doi.org/10.5281/zenodo.21039250)
 
@@ -19,13 +20,13 @@ This is not a consumer legal self-help guide and it is not legal advice. Treat i
 
 When loaded into an AI workspace, RAG system, NotebookLM-style corpus, agent memory layer, or long-context session, the canon gives the model a dense operating grammar for:
 
-- distinguishing validity, authority, legitimacy, and efficacy
-- ranking legal sources by jurisdiction, forum, source type, chronology, and precedential status
-- constructing institutionally adoptable interpretations rather than merely plausible readings
-- separating raw reality, allegations, records, evidence, admissibility, found facts, and proof burdens
-- preserving procedure, forum, remedy, review, enforcement, and finality constraints
-- modeling litigation strategy, counseling, preventive law, transactional architecture, public law, private liability, ethics, access, pathology, and execution systems
-- producing legal work product with stronger citation discipline, artifact fit, workflow control, and hallucination resistance
+- distinguishing validity, authority, legitimacy, compliance, and enforcement (`A-LOM`)
+- ranking legal sources by jurisdiction, forum, source type, chronology, and precedential status (`B-ALR`)
+- constructing institutionally adoptable interpretations under post-*Loper Bright* review (`C-IST`)
+- separating raw reality, allegations, records, evidence, admissibility, found facts, and proof burdens under amended FRE 702 (`D-EPM`)
+- preserving procedure, forum, remedy, review, enforcement, and finality constraints (`E-POS`)
+- modeling litigation strategy, counseling, preventive law, transactional architecture, public law, private liability, criminal coercion, ethics, access, pathology, and execution systems (`F-ACM` through `N-LMD`)
+- routing lenses selectively and enforcing primary-source citation discipline, privilege hygiene, and hallucination resistance (`O-LEX`, `O-QC`)
 
 At its core is a practical systems premise:
 
@@ -36,15 +37,14 @@ Use it as legal-reasoning doctrine for AI systems.
 Use it as a map of legal power, proof, process, ethics, and execution.  
 Verify live law before relying on it.
 
-Part of the Stunspot’s Guide to… Advanced Knowledge Base Library
-Browse the full library: 
-[Gateway Repo](https://github.com/Stunspot/stunspots-guides) · [stunspot.com](stunspot.com/#guides)
+Part of the Stunspot's Guide to... Advanced Knowledge Base Library  
+Browse the full library: [Gateway Repo](https://github.com/Stunspot/stunspots-guides) · [stunspot.com](https://stunspot.com/#guides)
 
 ---
 
 ## Start Here
 
-- [Canon Map](./docs/canon-map.md) — the report sequence and conceptual dependency chain.
+- [Canon Map](./docs/canon-map.md) — the report sequence, Canon IDs (`A-LOM`–`O-QC`), and conceptual dependency chain.
 - [How to Use This Canon](./docs/how-to-use-this-canon.md) — practical guidance for humans, AI assistants, and RAG workflows.
 - [Knowledge Packs](./docs/knowledge-packs.md) — which upload format to use for different systems.
 
@@ -59,7 +59,7 @@ The public `docs/` directory is the navigation and guidance layer. The source-re
 | Source reports | 15 | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | Canonical individual report units. Best for selective retrieval, citation, inspection, and editing. |
 | Compiled packs | 4 | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | Grouped upload packs by major volume. Recommended default for most AI/RAG systems. |
 | Omnibus | 1 | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | Whole-corpus bundle for long-context systems, local archive, and full-canon import. |
-| Documentation | 3 public guide pages | [`docs/`](./docs/) | Site landing page, canon map, usage guide, and pack guide. |
+| Documentation | 4 public guide pages | [`docs/`](./docs/) | Site landing page, canon map, usage guide, and pack guide. |
 
 Most users should start with the **compiled packs**. They preserve the canon's volume structure while avoiding both extremes: fifteen separate files or one very large omnibus file.
 
@@ -67,42 +67,42 @@ Most users should start with the **compiled packs**. They preserve the canon's v
 
 ## Canon Architecture
 
-The canon is organized across **15 reports** and **4 compiled volumes**.
+The canon is organized across **15 reports**, **4 compiled volumes**, and **17 unified operational artifacts (`A-LOM` through `O-QC`)** routed by Report O.
 
 ### Volume 1 — A-D: Foundations of Law, Authority, and Judgment
 
 This volume establishes the legal system as a layered architecture of power, authority, source hierarchy, interpretation, and proof.
 
-- **A. Legal Reality, Sovereign Power, and Jurisprudential Foundations** — defines law as a self-referential system that converts political, moral, economic, and social demands into enforceable normative reality.
-- **B. Sources of Law, Authority Hierarchies, and Doctrinal Architecture** — maps legal authority as a jurisdictional, hierarchical, temporal, and procedural lattice rather than a flat pile of relevant text.
-- **C. Interpretation, Legal Reasoning, and Argument Architecture** — builds the interpretive stack for constructing meanings that courts, agencies, arbitrators, drafters, and other legal decision-makers can legitimately adopt.
-- **D. Facts, Evidence, Proof, and Epistemic Burdens** — explains how law converts raw events into admissible, credible, burden-satisfying proof through formal epistemic gates.
+- **A. Legal Reality, Sovereign Power, and Jurisprudential Foundations (`A-LOM`)** — defines law as a self-referential system that converts political, moral, economic, and social demands into enforceable normative reality.
+- **B. Sources of Law, Authority Hierarchies, and Doctrinal Architecture (`B-ALR`)** — maps legal authority as a jurisdictional, hierarchical, temporal, and procedural lattice rather than a flat pile of relevant text.
+- **C. Interpretation, Legal Reasoning, and Argument Architecture (`C-IST`)** — builds the interpretive stack for constructing meanings that courts, agencies, arbitrators, drafters, and other legal decision-makers can legitimately adopt.
+- **D. Facts, Evidence, Proof, and Epistemic Burdens (`D-EPM`)** — explains how law converts raw events into admissible, credible, burden-satisfying proof through formal twelve-layer epistemic gates.
 
 ### Volume 2 — E-K: Core Operating Domains of Legal Practice
 
 This volume moves from foundations into the main operating fields of legal action: procedure, advocacy, counseling, transactions, public law, private law, and criminal law.
 
-- **E. Procedure, Remedies, and Forum Control** — treats procedure as the action architecture that determines whether rights can become enforceable institutional outcomes.
-- **F. Litigation Strategy, Advocacy, and Adversarial Control** — maps adversarial leverage, case theory, motion practice, narrative control, settlement pressure, and strategic sequencing.
-- **G. Client Counseling, Risk Governance, and Preventive Law** — turns legal knowledge into decision support, risk governance, and preventive structures before disputes mature.
-- **H. Transactional Architecture, Contract Design, and Private Ordering** — frames contracts, corporate instruments, and deal structures as designed private legal systems.
-- **I. Public Law, Rights Enforcement, and Administrative Governance** — covers constitutional, statutory, regulatory, rights-enforcement, and administrative power.
-- **J. Private Law, Civil Obligation, and Liability Systems** — organizes tort, contract, property, restitution, civil liability, and private enforcement logic.
-- **K. Criminal Law, Punishment, and State Coercion** — maps offenses, culpability, prosecution, defense, punishment, sentencing, public coercion, and process safeguards.
+- **E. Procedure, Remedies, and Forum Control (`E-POS`)** — treats procedure as the action architecture that determines whether rights can become enforceable institutional outcomes.
+- **F. Litigation Strategy, Advocacy, and Adversarial Control (`F-ACM`)** — maps adversarial leverage, case theory, motion practice, narrative control, settlement pressure, and strategic sequencing.
+- **G. Client Counseling, Risk Governance, and Preventive Law (`G-COC`, `G-RGM`)** — turns legal knowledge into decision support, risk governance, dual-track privilege hygiene, and preventive structures before disputes mature.
+- **H. Transactional Architecture, Contract Design, and Private Ordering (`H-TDA`)** — frames contracts, corporate instruments, and deal structures as designed private legal systems.
+- **I. Public Law, Rights Enforcement, and Administrative Governance (`I-PPA`)** — covers constitutional, statutory, regulatory, rights-enforcement, and administrative power through the 2024–2026 Supreme Court doctrinal reset.
+- **J. Private Law, Civil Obligation, and Liability Systems (`J-PLO`)** — organizes tort and comparative delict, property, marital regimes, fiduciary waivers, restitution, civil liability, and insurance defense allocation.
+- **K. Criminal Law, Punishment, and State Coercion (`K-CCP`)** — maps offenses, culpability, prosecution, defense, digital-search suppression, sentencing, public coercion, and collateral consequences.
 
 ### Volume 3 — L-M: Constraint, Specialization, and Legitimacy Layers
 
 This volume constrains legal power with professional responsibility, fiduciary duty, access, legitimacy, and institutional trust.
 
-- **L. Professional Responsibility, Fiduciary Duty, and Legal Ethics** — defines the internal restraint system that keeps legal expertise from becoming conflict, self-dealing, or procedural vandalism.
-- **M. Power, Inequality, Access to Justice, and Institutional Legitimacy** — examines how resources, repeat-player advantages, procedural burdens, social inequality, and institutional legitimacy shape law in action.
+- **L. Professional Responsibility, Fiduciary Duty, and Legal Ethics (`L-PRC`)** — defines the internal restraint system that keeps legal expertise from becoming conflict, confidentiality collapse, AI negligence, or procedural vandalism.
+- **M. Power, Inequality, Access to Justice, and Institutional Legitimacy (`M-A2J`)** — examines how resources, repeat-player advantages, procedural and administrative burdens, intersectional friction, and institutional legitimacy shape law in action.
 
 ### Volume 4 — N-O: Diagnosis, Failure Modes, and Execution Systems
 
 This volume converts the canon into diagnostic and operational practice.
 
-- **N. Legal Failure Modes, Case Pathology, and Diagnostic Repair** — provides the failure taxonomy for finding load-bearing defects before clever work product makes the matter worse.
-- **O. Legal Research, Writing, Workflows, and Practice Artifacts** — formalizes legal execution: research protocols, drafting standards, cite checks, workflow controls, artifact design, and knowledge capture.
+- **N. Legal Failure Modes, Case Pathology, and Diagnostic Repair (`N-LMD`)** — provides the failure taxonomy for finding load-bearing defects before clever work product makes the matter worse.
+- **O. Legal Research, Writing, Workflows, and Practice Artifacts (`O-LEX`, `O-QC`)** — unifies all 17 Canon artifacts (`A-LOM`–`O-QC`) via the Unified Legal Mastery Artifact Registry, the Legal Lens-Trigger Routing Matrix, the Legal Behavior Change Test, practice-artifact blueprints, and AI citation/privilege verification gates.
 
 ---
 
@@ -117,7 +117,7 @@ Recommended operating rules:
 3. **Separate semantic relevance from legal control.** A text can sound relevant while carrying no binding authority in the forum.
 4. **Track procedural posture.** Pleading, discovery, summary judgment, trial, appeal, enforcement, and collateral attack all change what matters.
 5. **Connect facts to proof.** Distinguish allegation, admissible evidence, record fact, found fact, judicial notice, stipulation, presumption, and inference.
-6. **State uncertainty cleanly.** When jurisdiction, source hierarchy, currentness, or procedural stage is unknown, say so and ask for or retrieve the missing control facts.
+6. **Activate lenses proportionally.** Use Report O's Legal Lens-Trigger Routing Matrix to activate only the 1–3 Tier 2 lenses earned by the matter rather than emitting bureaucratic overhead.
 7. **Refuse fake certainty.** Do not invent citations, holdings, rule text, local deadlines, or jurisdiction-specific outcomes.
 
 ---
@@ -126,28 +126,48 @@ Recommended operating rules:
 
 ```text
 .
-├── README.md
-├── LICENSE.md
-├── CITATION.cff
+├── .editorconfig
+├── .gitattributes
+├── .gitignore
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── broken-link-or-file-issue.yml
+│   │   ├── config.yml
+│   │   ├── source-quality-or-citation-note.yml
+│   │   └── typo-or-clarity-fix.yml
+│   ├── pull_request_template.md
+│   └── workflows/
+│       └── line-ending-policy.yml
 ├── CHANGELOG.md
-├── COPY_CONTEXT.md
+├── CITATION.cff
+├── CONTRIBUTING.md
+├── LICENSE.md
 ├── MANIFEST.md
+├── README.md
+├── SECURITY.md
 ├── STATUS.md
+├── SUPPORT.md
 ├── manifest.json
 ├── docs/
 │   ├── _config.yml
-│   ├── index.md
-│   ├── canon-map.md
-│   ├── how-to-use-this-canon.md
-│   ├── knowledge-packs.md
 │   ├── _layouts/
 │   │   └── default.html
-│   └── assets/
-│       ├── css/
-│       │   └── style.css
-│       └── brand/
-│           └── coldwire-bg.jpg
+│   ├── assets/
+│   │   ├── brand/
+│   │   │   ├── coldwire-bg.jpg
+│   │   │   ├── pages-hero.png
+│   │   │   ├── readme-hero.jpg
+│   │   │   ├── readme-hero.png
+│   │   │   ├── social-preview.jpg
+│   │   │   └── social-preview.png
+│   │   └── css/
+│   │       └── style.css
+│   ├── canon-map.md
+│   ├── how-to-use-this-canon.md
+│   ├── index.md
+│   └── knowledge-packs.md
 └── knowledge-packs/
+    ├── README.md
     ├── by-report/
     │   ├── a-legal-reality-sovereign-power-and-jurisprudential-foundations.md
     │   ├── b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md
@@ -173,21 +193,14 @@ Recommended operating rules:
         └── knowledge-legal-mastery-omnibus.md
 ```
 
-The README and Pages layout intentionally retain references to future brand assets:
-
-- `docs/assets/brand/readme-hero.png`
-- `docs/assets/brand/pages-hero.png`
-- `docs/assets/brand/social-preview.png`
-
-Those placeholders are reserved for later hero/social imagery and are not corpus files.
-
 ---
 
 ## Metadata
 
-- Version: **1.0**
-- Released: **2026-06-28**
-- License: **Creative Commons Attribution 4.0 International**
+- Version: **1.1**
+- Released: **2026-12-22** (Initial v1.0 release: 2026-06-28)
+- License: **Creative Commons Attribution 4.0 International (CC BY 4.0)**
+- DOI: `10.5281/zenodo.21039250`
 - Author: **Sam "stunspot" Walker / Collaborative Dynamics**
 - Repository: `Stunspot/stunspots-guide-to-legal-mastery`
 - Pages URL: `https://stunspot.github.io/stunspots-guide-to-legal-mastery/`

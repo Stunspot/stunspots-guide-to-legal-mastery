@@ -7,14 +7,19 @@ authors:
     given-names: "Sam"
     alias: "stunspot"
     affiliation: "Collaborative Dynamics"
-version: "1.0"
-date-released: "2026-06-28"
+version: "1.1"
+date-released: "2026-12-22"
 license: "CC-BY-4.0"
 doi: "10.5281/zenodo.21039250"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21039250"
+    description: "Zenodo archive record for Stunspot's Guide to Legal Mastery"
 url: "https://stunspot.github.io/stunspots-guide-to-legal-mastery/"
 repository-code: "https://github.com/Stunspot/stunspots-guide-to-legal-mastery"
 abstract: "A model-facing legal systems canon for AI/RAG knowledge workflows."
 keywords:
   - "legal-mastery"
   - "knowledge-canon"
+  - "legal-systems"
   - "rag"
