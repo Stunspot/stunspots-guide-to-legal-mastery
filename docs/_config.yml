@@ -1,5 +1,7 @@
 title: Stunspot's Guide to Legal Mastery
 description: A model-facing field manual for authority, interpretation, proof, procedure, strategy, private ordering, ethics, legal failure diagnosis, and legal execution.
+url: "https://stunspot.github.io"
+baseurl: "/stunspots-guide-to-legal-mastery"
 show_downloads: false
 defaults:
   - scope:
