@@ -416,7 +416,7 @@ Inferences are the logical bridges that connect raw evidentiary facts to ultimat
 
 An inference is permissible if it is based on rational probabilities, physical laws, common experience, or scientific consistency. It crosses the line into impermissible speculation when the connection between Fact A and Fact B is mathematically highly improbable, physically impossible, or dependent on unproven assumptions.
 
-A judge must remove an issue from the jury if the plaintiff's case requires "inferential stacking"—the practice of basing an inference on an inference, where each successive step increases the probability of error, until the ultimate conclusion is mathematically highly unlikely.
+While modern federal evidence law rejects a rigid mechanical ban on basing one inference upon another, a judge must remove an issue from the jury when chained "inferential stacking" degenerates into mere speculation or conjecture—where each successive inferential leap compounds uncertainty until the ultimate conclusion no longer rests on rational probability.
 
 ### Mathematical Modeling of Inference: Bayes' Theorem
 

@@ -298,15 +298,17 @@ This market is highly coercive, as prosecutors use charge stacking, overcharging
 
 The expected value of a plea bargain under uncertainty can be modeled using the equation:
 
-Expected Value [V_plea] = P(C) * S(C) + (1 - P(C)) * S(A) - C_trial
+```text
+Expected Trial Cost [V_plea] = P(C) * S(C) + (1 - P(C)) * S(A) + C_trial
+```
 
-Where P(C) represents the probability of conviction, S(C) represents the sentence if convicted post-trial, S(A) represents the sentence or consequence if acquitted (typically 0, but including factors such as time served pretrial), and C_trial represents the financial, physical, and psychological cost of trial on the defendant.
+Where `P(C)` represents the probability of conviction, `S(C)` represents the expected sentence/disutility if convicted post-trial, `S(A)` represents the residual consequence if acquitted (typically `0`, but incorporating pretrial detention and reputational burdens), and `C_trial` represents the positive financial, physical, and psychological cost of going to trial—all modeled as positive disutilities to the defendant so a rational defense ceiling compares the plea sentence against the total expected trial disutility.
 
 To systematically evaluate the strategic parameters of a plea agreement, the operator must utilize the Plea Bargaining Framework:
 
 | Plea Agreement Type | Constitutional Safeguards Required | Required Evidentiary Showing | Common Defendant Waiver | Overriding Strategic Objective | Strategic Leverage Point |
 | :---- | :---- | :---- | :---- | :---- | :---- |
-| **Guilty Plea (Standard)** | Must be voluntary, knowing, and intelligent under Rule 11.3 | Must establish a factual basis for every element of the offense. | Waives Fifth Amendment self-incrimination, Sixth Amendment jury trial, and right to appeal. | Secures a predictable, reduced sentence while avoiding trial exposure. | The prosecutor's threat of charge stacking or mandatory minimums. |
+| **Guilty Plea (Standard)** | Must be voluntary, knowing, and intelligent under Rule 11. | Must establish a factual basis for every element of the offense. | Waives Fifth Amendment self-incrimination, Sixth Amendment jury trial, and right to appeal. | Secures a predictable, reduced sentence while avoiding trial exposure. | The prosecutor's threat of charge stacking or mandatory minimums. |
 | **Alford Plea** | Defendant maintains factual innocence but admits the state's evidence is sufficient to convict. | Requires a strong factual record of guilt to protect the court's integrity. | Waives trial rights; equivalent to a standard guilty plea for sentencing. | Resolves the case rapidly while protecting the defendant's dignity or civil liability. | The immediate threat of a capital sentence or life imprisonment. |
 | **Nolo Contendere (No Contest)** | Defendant accepts punishment without admitting factual guilt. | Requires judicial approval; must show a colorable factual basis. | Waives trial rights; cannot be used as an admission in subsequent civil suits. | Avoids civil preclusion and damages exposure in parallel litigation. | Mitigates civil exposure post-accident or corporate fraud. |
 
@@ -320,7 +322,7 @@ To guide trial strategies, the operator must utilize the Trial Rights Framework:
 | :---- | :---- | :---- | :---- | :---- | :---- |
 | **Presumption of Innocence** | Due Process Clause (*In re Winship*). | The state carries the absolute burden of persuasion; the defendant has nothing to prove. | Protects the accused from being convicted on speculation or bad character. | Appeal if jury instructions misstate the burden or imply guilt. | Assuming the defendant must present evidence to secure an acquittal. |
 | **Right to Jury Trial** | Sixth Amendment. | Guaranteed for all non-petty offenses carrying potential incarceration exceeding 6 months. | Places an independent body of citizens between the state and the accused. | Challenge systemic exclusion of minorities during *voir dire* (Batson). | Failing to request a special verdict form on complex intent elements. |
-| **Confrontation Clause** | Sixth Amendment (*Crawford v. Washington*). | Testimonial hearsay is inadmissible unless the declarant is unavailable and the defense had a prior opportunity to cross-examine. | Safeguards the right to test witness credibility through active cross-examination. | File a pretrial motion in limine to exclude testimonial police or lab reports. | Failing to object to "non-testimonial" emergencies like frantic 911 calls. |
+| **Confrontation Clause** | Sixth Amendment (*Crawford v. Washington*). | Testimonial hearsay is inadmissible unless the declarant is unavailable and the defense had a prior opportunity to cross-examine. | Safeguards the right to test witness credibility through active cross-examination. | File a pretrial motion in limine to exclude testimonial police or lab reports. | Failing to object to testimonial forensic lab reports or non-emergency police interrogation statements offered without live cross-examination (whereas frantic 911 calls addressing an ongoing emergency are generally *non-testimonial* under *Davis v. Washington*). |
 | **Right to Counsel** | Sixth Amendment (*Gideon v. Wainwright*). | Entitled to "effective assistance" at all critical stages of the prosecution. | Ensures an advocate can navigate the procedural dockets on equal footing. | File a post-conviction petition alleging deficient performance and prejudice (Strickland). | Assuming any legal error by counsel automatically warrants a new trial. |
 
 The state's burden to prove guilt "beyond a reasonable doubt" can be modeled probabilistically under a Bayesian framework, where the final probability of guilt given the admitted evidence P(G | E) must exceed a high, near-certain threshold:
@@ -484,7 +486,7 @@ The conceptualization of criminal liability, procedural rights, and state coerci
 
 ### The Adversarial vs. Inquisitorial Models
 
-While common-law systems (such as the United States) utilize an adversarial model where party-led advocates contest the case before a passive, neutral judge and jury 3, civil-law jurisdictions (such as France or Germany) rely on an inquisitorial model.
+While common-law systems (such as the United States) utilize an adversarial model where party-led advocates contest the case before a passive, neutral judge and jury, civil-law jurisdictions (such as France or Germany) rely on an inquisitorial model.
 
 In inquisitorial systems, an active, investigating magistrate compiles a comprehensive "dossier" of evidence, and the trial judge leads the active questioning of witnesses to uncover the objective truth, with juries playing a minimal or non-existent role.
 
@@ -500,7 +502,7 @@ The legitimacy of the criminal justice system is continuously challenged by syst
 
 - **Plea Coercion**: Restructure dockets by enacting legislative bans on charge stacking and capping the post-trial sentencing premium, ensuring that a defendant's choice to demand a jury trial does not invite a retaliatory, life-ending sentence.
 - **Brady Suppression and Giglio Failures**: Eradicate prosecutor-controlled discovery screening by establishing "open file discovery" mandates, requiring the state to grant the defense direct access to all police and investigative files pre-trial.
-- **The Epistemic Deception of Junk Science**: Prevent the admission of unscientific forensic comparison disciplines (such as bite-mark or shoe-print analysis) by aggressively enforcing the strict gatekeeping standards of Proposed Rule 707 and the 2023 Rule 702 amendments.
+- **The Epistemic Deception of Junk Science**: Prevent the admission of unscientific forensic comparison disciplines (such as bite-mark or shoe-print analysis) by aggressively enforcing the strict gatekeeping standards of enacted amended Rule 702 (effective Dec. 1, 2023) and the Confrontation Clause (while monitoring unenacted draft Proposed Rule 707, returned for revision in May–June 2026).
 
 ## LLM Criminal Law Discipline
 
@@ -568,7 +570,7 @@ This scenario demonstrates the application of the cashless bail guidelines to a 
 
 #### 1. What Crime is Charged?
 
-The state files a petition to revoke probation (Violation of Probation - VOP) against the defendant, John Bagby, who was serving a term of mental health probation for a prior retail theft conviction.
+The state files a petition to revoke probation (Violation of Probation - VOP) against the defendant, Kevin Bagby, who was serving a term of mental health probation for a prior retail theft conviction.
 
 #### 2. What Elements Must be Proven?
 
@@ -648,7 +650,7 @@ Because PriceLogic Inc. maintained a robust, resourced compliance program that f
 
 #### 10. What Collateral Consequences Follow?
 
-The corporation faces catastrophic collateral status. It is subject to automatic debarment from all municipal, state, and federal public procurement contracts, and faces immediate civil class-action lawsuits seeking treble damages under Clayton Act Section 4.3
+The corporation faces catastrophic collateral status. It is subject to automatic debarment from all municipal, state, and federal public procurement contracts, and faces immediate civil class-action lawsuits seeking treble damages under Clayton Act Section 4.
 ## Failure Modes and Diagnostic Repair
 
 | Failure Mode | Mechanism | LLM / Legal Manifestation | Repair Move |

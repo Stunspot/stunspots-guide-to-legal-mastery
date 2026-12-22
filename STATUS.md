@@ -10,7 +10,7 @@
 - Compiled packs: 4 (Volumes 1–4)
 - Omnibus files: 1
 - Unified Canon artifacts: 17 (`A-LOM` through `O-QC`)
-- Repository status: v1.1 canon overhaul — reconciled, verified, and deterministically compiled
+- Repository status: v1.1 canon overhaul — reconciled, citation-audited, and deterministically compiled
 - License: Creative Commons Attribution 4.0 International (CC BY 4.0)
 - DOI: `10.5281/zenodo.21039250`
 

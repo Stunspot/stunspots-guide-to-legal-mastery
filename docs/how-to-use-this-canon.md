@@ -31,7 +31,7 @@ A good model response using this canon should say things like:
 | Narrow specialist task | `knowledge-packs/by-report/` | Upload only the reports relevant to the task; improves retrieval precision and citation anchors. |
 | Long-context full-corpus analysis | `knowledge-packs/omnibus/` | One file contains the full canon; best for systems with strong long-context handling. |
 | Repository browsing or human orientation | `docs/` plus `MANIFEST.md` | `docs/` explains the corpus; `MANIFEST.md` maps filenames to generated paths. |
-| Corpus audit or ingestion pipeline | `manifest.json` | Machine-readable paths, sizes, counts, and source-to-output mappings. |
+| Corpus audit or ingestion pipeline | `manifest.json` | Machine-readable canon metadata, version, DOI, directory policy, and corpus counts (pair with `MANIFEST.md` for full file inventory and source-to-output mappings). |
 
 For most systems, start with the four compiled packs. Add individual source reports only when you need report-level retrieval precision or a smaller task-specific context.
 

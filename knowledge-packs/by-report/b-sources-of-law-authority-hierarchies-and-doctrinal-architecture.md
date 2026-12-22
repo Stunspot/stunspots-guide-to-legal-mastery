@@ -316,9 +316,9 @@ Future reports in the Legal Mastery Canon must inherit the structural mechanics 
 
 Future analytical modules must grapple with the following unresolved systemic tensions: **[emerging | uncertain]**
 
-- As the post-*Loper Bright* landscape forces federal judges to exercise "independent judgment" on highly technical regulations, will courts achieve doctrinal stability, or will geographic circuit splits exponentially proliferate as different circuits find different "best" readings of ambiguous statutes? 29
-- How will the *Jarkesy* decision's restriction on agency tribunals reshape the enforcement architecture of modern administrative states, and will it paralyze agency efficiency by flooding Article III federal courts with complex regulatory litigation? 29
-- If digital platforms wield sovereign-like power but remain rooted in private contract, at what point does the traditional public/private law divide fail to protect citizens from systemic coercion, and will courts begin applying public-law constitutional norms to private digital infrastructure? 1
+- As the post-*Loper Bright* landscape forces federal judges to exercise "independent judgment" on highly technical regulations, will courts achieve doctrinal stability, or will geographic circuit splits exponentially proliferate as different circuits find different "best" readings of ambiguous statutes?
+- How will the *Jarkesy* decision's restriction on agency tribunals reshape the enforcement architecture of modern administrative states, and will it paralyze agency efficiency by flooding Article III federal courts with complex regulatory litigation?
+- If digital platforms wield sovereign-like power but remain rooted in private contract, at what point does the traditional public/private law divide fail to protect citizens from systemic coercion, and will courts begin applying public-law constitutional norms to private digital infrastructure?
 - How will the legal profession ethically regulate the integration of LLMs in light of their fundamental architectural misalignment with jurisdictional discipline, holding extraction, and temporal validity?
 - With the rise of international arbitration and transnational private ordering (*lex mercatoria*), how long can traditional territorial choice-of-law frameworks (*Klaxon*, *Babcock*) adequately govern decentralized, cross-border digital disputes?
 ## Failure Modes and Diagnostic Repair
@@ -401,4 +401,4 @@ Report B builds the **authority lattice (`B-ALR`)** atop Report A's legal ontolo
 - *Trump v. Slaughter*, No. 25-332 (June 29, 2026). Supreme Court of the United States.
 - *NV Algemene Transport- en Expeditie Onderneming van Gend & Loos v. Nederlandse Administratie der Belastingen*, Case 26/62, ECLI:EU:C:1963:1 (1963). Court of Justice of the European Communities.
 - *Flaminio Costa v. ENEL*, Case 6/64, ECLI:EU:C:1964:66 (1964). Court of Justice of the European Communities.
-- Garner, B. A., Bea, C., Berch, R. W., Gorsuch, N. M., Harris, N. L., Hecht, N. L., Kavanaugh, B. M., Marcus, A., Pryor, W. H., Jr., & Wood, D. P. (2016). *The Law of Judicial Precedent*. Thomson Reuters.
+- Garner, B. A., Bea, C., Berch, R. W., Gorsuch, N. M., Hartz, H. L., Hecht, N. L., Kavanaugh, B. M., Kozinski, A., Lynch, S. L., Pryor, W. H., Jr., Reavley, T. M., Sutton, J. S., & Wood, D. P. (2016). *The Law of Judicial Precedent*. Thomson Reuters.

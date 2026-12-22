@@ -433,7 +433,7 @@ This report directly contributes the shared analytical machinery to The Legal Ma
 
 ## Annotated Source Architecture
 
-- **Appellate Practice & Sanctions**: Federal Rules of Appellate Procedure (Rule 38); *Whiting v. City of Athens*, No. 25-5406 (6th Cir. Mar. 13, 2026) (imposing attorney's fees, double costs, and `$15,000` individual sanctions for over two dozen fabricated AI citations while rejecting privilege objections to cite-checking inquiries); *Mata v. Avianca, Inc.*, 678 F. Supp. 3d 443 (S.D.N.Y. 2023) (establishing bad-faith sanctions analysis for unverified AI filings).
+- **Appellate Practice & Sanctions**: Federal Rules of Appellate Procedure (Rule 38); *Whiting v. City of Athens*, Nos. 24-5918, 24-5919, 25-5424 (6th Cir. Mar. 13, 2026) (imposing attorney's fees, double costs, and `$15,000` individual sanctions for over two dozen fabricated AI citations while rejecting privilege objections to cite-checking inquiries); *Mata v. Avianca, Inc.*, 678 F. Supp. 3d 443 (S.D.N.Y. 2023) (establishing bad-faith sanctions analysis for unverified AI filings).
 - **Civil Procedure & E-Discovery**: Federal Rules of Civil Procedure (Rules 11, 26(a)(1)(C), 37(c), and 37(e)), governing initial disclosure schedules, automatic exclusion for unexcused non-disclosure, and the two-tier prejudice vs. intent-to-deprive framework for ESI spoliation.
 - **Professional Responsibility & Cybersecurity**: ABA Model Rules 1.4 (Communication), 1.6 (Confidentiality), 3.3 (Candor), 5.5 (Unauthorized Practice). State bar guidance (Colorado Bar FEO 149, Wisconsin) addressing the strict application of confidentiality and competence in remote and virtual practice environments.
 - **Incentives & Institutional Drivers**: AAA Mass Arbitration Fee Schedules (2024-2025 updates to claimant/business cost-sharing models to prevent leverage abuse); California SB 707 (Arbitration penalties adjustments); Bench Walk Advisors 2026 Litigation Funding Overview (Tracking the mainstreaming of litigation finance and its effect on settlement strategy).
@@ -523,7 +523,7 @@ Report N equips Volume IV with its **diagnostic autopsy and triage engine (`N-LM
 - *Mata v. Avianca, Inc.*, 678 F. Supp. 3d 443 (S.D.N.Y. 2023). United States District Court for the Southern District of New York.
 - *Gauthier v. Goodyear Tire & Rubber Co.*, No. 1:23-cv-00281 (E.D. Tex. Nov. 25, 2024). United States District Court for the Eastern District of Texas.
 - *Wadsworth v. Walmart Inc.*, 348 F.R.D. 489 (D. Wyo. Feb. 24, 2025). United States District Court for the District of Wyoming.
-- *Whiting v. City of Athens*, No. 25-5406 (6th Cir. Mar. 13, 2026). United States Court of Appeals for the Sixth Circuit.
+- *Whiting v. City of Athens*, Nos. 24-5918, 24-5919, 25-5424 (6th Cir. Mar. 13, 2026). United States Court of Appeals for the Sixth Circuit.
 - American Bar Association (2024). *Model Rules of Professional Conduct*, Rules 1.4, 1.6, 3.3, and 5.5. American Bar Association.
 
 ---
@@ -590,7 +590,7 @@ Report O consolidates all **17 named Canon operational artifacts** across Report
 | Conflicting courts, out-of-circuit cases, agency guidance vs. statute, EU/tribal hierarchy, dicta vs. holding | **`B-ALR` (Report B)** | Lock jurisdiction, vertical vs. horizontal weight, *ratio* vs. *dicta*, and current supersession status before arguing merits. |
 | Ambiguous statute, agency statutory interpretation, competing canons, case analogy/distinction | **`C-IST` (Report C)** | Start with enacted text + structure; apply post-*Loper Bright* independent judgment; steelman counter-reading; draft adoptable proposition. |
 | Factual dispute, expert testimony, hearsay, digital/AI evidence, spoliation, summary judgment proof | **`D-EPM` (Report D)** | Map element -> record -> authentication/hearsay -> amended FRE 702 preponderance gate -> burden/review standard; flag unenacted FRE 707/901(c). |
-| Jurisdiction, venue, removal/remand, standing, class action/MDL, injunction scope, appealability | **`E-POS` (Report E)** | Audit SMJ/PJ (*Fuld*, Devas), mandatory 30-day removal (*Enbridge*), *Hain Celestial* diversity, post-CASA relief limits, Rule 16.1 MDL, FAA § 3 stays. |
+| Jurisdiction, venue, removal/remand, standing, class action/MDL, injunction scope, appealability | **`E-POS` (Report E)** | Audit SMJ/PJ (*Fuld*, *Devas*), mandatory 30-day removal (*Enbridge*), *Hain Celestial* diversity, post-CASA relief limits, Rule 16.1 MDL, FAA § 3 stays. |
 | Litigation roadmap, motion sequencing, depositions, cross-examination, settlement valuation, trial appeal prep | **`F-ACM` (Report F)** | Build integrated case theory, sequence motions by leverage, compute conditional net EV, lock document-anchored cross and Rule 50(b) preservation. |
 | Executive business decision under legal uncertainty, M&A/deal options, cross-border privilege questions | **`G-COC` (Report G)** | Clarify commercial objective, separate confirmed facts from assumptions, present option trade-offs, flag *In re Grand Jury* / *Akzo Nobel* privilege splits. |
 | Compliance program, cyber breach response, board oversight (*Caremark*), DOJ ECCP, BIPA/AI governance | **`G-RGM` (Report G)** | Enforce Dual-Track IR privilege (*Capital One*/*Rutter's*), audit DOJ ECCP ephemeral-messaging & AI controls, update exposure baselines (*Clay* BIPA). |
@@ -1186,8 +1186,8 @@ The canon is complete.
 - *Gauthier v. Goodyear Tire & Rubber Co.*, No. 1:23-cv-00281 (E.D. Tex. Nov. 25, 2024). United States District Court for the Eastern District of Texas.
 - *Wadsworth v. Walmart Inc.*, 348 F.R.D. 489 (D. Wyo. Feb. 24, 2025). United States District Court for the District of Wyoming.
 - *United States v. Heppner*, No. 1:25-cr-00503 (S.D.N.Y. Feb. 17, 2026). United States District Court for the Southern District of New York.
-- *Whiting v. City of Athens*, No. 25-5406 (6th Cir. Mar. 13, 2026). United States Court of Appeals for the Sixth Circuit.
-- *Clay v. Union Pacific Railroad Co.*, No. 25-1568 (7th Cir. Apr. 1, 2026). United States Court of Appeals for the Seventh Circuit.
+- *Whiting v. City of Athens*, Nos. 24-5918, 24-5919, 25-5424 (6th Cir. Mar. 13, 2026). United States Court of Appeals for the Sixth Circuit.
+- *Clay v. Union Pacific Railroad Co.*, No. 25-2185 (7th Cir. Apr. 1, 2026). United States Court of Appeals for the Seventh Circuit.
 - *Payne v. State* (Ga. May 2026). Supreme Court of Georgia.
 - Corporate Legal Operations Consortium (2024). *CLOC Core 12 Legal Operations Framework*. Corporate Legal Operations Consortium.
 - Garner, B. A. (2023). *Legal Writing in Plain English* (3rd ed.). University of Chicago Press.

@@ -20,7 +20,7 @@ This report assumes the structural foundations established across the prior volu
 
 The transactional designer must evaluate every transaction through a unified analytical lens: What relationship or transaction are the parties trying to create, what risks can foreseeably arise, how should those risks be allocated, what obligations and conditions should govern performance, what remedies should follow failure, and how can the design reduce future dispute, uncertainty, and enforcement cost?
 
-To answer this question, the designer must maintain a rigorous and continuous cadence: What are the parties building, who has authority to bind whom, what facts and assumptions support the arrangement, what risks are allocated to which party, what conduct is required or prohibited, what events trigger consequences, what remedies apply when performance fails, and how does the design prevent avoidable disputes? 6
+To answer this question, the designer must maintain a rigorous and continuous cadence: What are the parties building, who has authority to bind whom, what facts and assumptions support the arrangement, what risks are allocated to which party, what conduct is required or prohibited, what events trigger consequences, what remedies apply when performance fails, and how does the design prevent avoidable disputes?
 
 ## Transactional Architecture Operating Model
 
@@ -711,7 +711,7 @@ A buyer and a seller negotiate the indemnity package for a $50,000,000 mid-marke
 
 - **Indemnity Package Mechanics**:
   - *Survival Period*: General representations survive for 15 months post-closing (allowing the buyer to complete one full audit cycle), while fundamental representations (such as title, organization, and tax) survive indefinitely or for the full statute of limitations.
-  - *Basket*: A 1 percent deductible basket (`$500,000`) is established. The seller has no liability for indemnity claims until the buyer’s cumulative losses exceed `$500,000,` at which point the seller is liable for losses exceeding that amount.
+  - *Basket*: A 1 percent deductible basket (`$500,000`) is established. The seller has no liability for indemnity claims until the buyer’s cumulative losses exceed `$500,000`, at which point the seller is liable for losses exceeding that amount.
   - *Cap*: Overall liability for general representation claims is capped at 10 percent of the purchase price ($5,000,000).
   - *Fraud Carveout*: The cap and survival limits explicitly do not apply in cases of intentional fraud: "Notwithstanding anything to the contrary in this Agreement, the limitations set forth in this Section shall not apply to any claim arising out of, or resulting from, Fraud by the Seller".
 
@@ -850,9 +850,9 @@ This structural integration connects transactional design with the canon's broad
 
 ## Open Questions for the Canon
 
-- **AI Agent Contracting**: How will traditional doctrines of mutual assent, capacity, and mistake adapt as transactions are executed autonomously by AI agents? 23
-- **Sovereign Boundaries**: To what extent will public regulatory bodies continue to restrict private ordering in areas like consumer data privacy, employment mobility, and decentralized finance? 24
-- **Digital Escrow Interoperability**: How will traditional escrow legal structures integrate with automated smart contract systems without creating unquantifiable settlement risks? 27
+- **AI Agent Contracting**: How will traditional doctrines of mutual assent, capacity, and mistake adapt as transactions are executed autonomously by AI agents?
+- **Sovereign Boundaries**: To what extent will public regulatory bodies continue to restrict private ordering in areas like consumer data privacy, employment mobility, and decentralized finance?
+- **Digital Escrow Interoperability**: How will traditional escrow legal structures integrate with automated smart contract systems without creating unquantifiable settlement risks?
 - **Legal Design Standardization**: Will the legal industry widely adopt visual contracting standards, or will the friction of institutional inertia maintain legacy text styles?
 ## Failure Modes and Diagnostic Repair
 

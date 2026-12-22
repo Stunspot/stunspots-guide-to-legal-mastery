@@ -638,7 +638,7 @@ These deep theoretical questions must remain active and open throughout the down
 
 1. *How can classical due process be maintained in an era of automated decision systems and opaque algorithmic governance, where decisions lack human reasoning and a clear paper trail?* 15
 2. *Under conditions of corporate quasi-sovereignty, should platforms that host the online public square be subjected to constitutional state action constraints, or does that violate their own private property rights?* 24
-3. If public trust in the neutrality of the judiciary decays, can procedural legitimacy survive, or must courts pivot to performance-based models of justification? 7
+3. If public trust in the neutrality of the judiciary decays, can procedural legitimacy survive, or must courts pivot to performance-based models of justification?
 4. *To what extent can trans-national private ordering and international arbitration bypass state sovereignty before undermining the public's right to democratic accountability?*
 5. *Does Kelsen’s Stufenbaulehre remain valid in a globalized legal order where international, supranational, and domestic municipal rules overlap and conflict without a clear, singular Grundnorm?* 6
 ## Failure Modes and Diagnostic Repair

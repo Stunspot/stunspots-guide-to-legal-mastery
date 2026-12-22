@@ -232,7 +232,7 @@ The client has the absolute right to accept or reject a settlement offer, to ent
 
 Rule 3.3 imposes a paramount duty of candor to the tribunal (**discipline-dependent**, **sanction-dependent**). A lawyer must not knowingly make a false statement of fact or law, fail to correct a false statement previously made, or offer evidence the lawyer knows to be false. If a client commits perjury, the lawyer must urge them to recant; if they refuse, the lawyer must take remedial measures, including disclosing the perjury to the tribunal if necessary, overriding the duty of confidentiality.
 
-The lawyer must also disclose controlling adverse legal authority in the jurisdiction that the opponent fails to cite. In the AI era, submitting hallucinated case law constitutes a severe breach of Rule 11 and Rule 3.3. As the court ruled in *Wadsworth v. Walmart Inc.*, the submission of fictitious cases prejudices the administration of justice and triggers severe sanctions, including 5,000 dollar fines and the revoking of *pro hac vice* status. The attorney’s signature certifies that the filing is legally tenable; if AI generates fake law, the human attorney owns the fraud.
+The lawyer must also disclose controlling adverse legal authority in the jurisdiction that the opponent fails to cite. In the AI era, submitting hallucinated case law constitutes a severe breach of Rule 11 and Rule 3.3. As the court ruled in *Wadsworth v. Walmart Inc.*, the submission of fictitious cases prejudices the administration of justice and triggers severe sanctions, including `$5,000` in total Rule 11 fines (`$3,000` on drafting counsel and `$1,000` each on two signing co-counsel) and revocation of *pro hac vice* status. The attorney’s signature certifies that the filing is legally tenable; if AI generates fake law, the human attorney owns the fraud.
 
 ## 19. Candor and Truthfulness Framework
 
@@ -283,7 +283,7 @@ A lawyer must constantly evaluate when to exit representation to avoid ethical t
 
 | Trigger | Mandatory or Permissive Status | Client Harm Risk | Tribunal Permission Required | Confidentiality Issue | Fraud or Crime Issue | Perjury Issue | Conflict Issue | Notice Requirement | File/Property Return | Protective Steps | Consequence of Failure |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| Client refuses to pay fees | Permissive | High (if eve of trial) | Yes (if in litigation) | Cite "professional considerations" 13 | N/A | N/A | N/A | Reasonable notice | Must return client file | Seek continuances for transition | Court denies motion to withdraw. |
+| Client refuses to pay fees | Permissive | High (if eve of trial) | Yes (if in litigation) | Cite "professional considerations" | N/A | N/A | N/A | Reasonable notice | Must return client file | Seek continuances for transition | Court denies motion to withdraw. |
 | Client intends to commit perjury | Mandatory (if cannot dissuade) | High | Yes | Tension with Rule 3.3 (Candor) | Yes | Yes | N/A | Reasonable notice | Return file | Urge client to recant | Discipline for subornation. |
 | Unwaivable conflict emerges | Mandatory | Moderate | Yes | Do not reveal confidential basis of conflict | N/A | N/A | Yes | Immediate | Return file | Protect confidences of both clients | Disqualification and sanctions. |
 | Client demands fraudulent contract | Mandatory | Low | N/A (Transactional) | Cannot reveal (unless exception applies) | Yes | N/A | N/A | Immediate | Return file | Refuse to draft document | Liability as co-conspirator. |
@@ -332,7 +332,7 @@ Lawyers face multiple distinct, intersecting consequence regimes:
 - **Fiduciary Breach**: Civil liability for disloyalty or self-dealing. In *Pitts v. Rivas* (Texas 2025), the Supreme Court adopted the **anti-fracturing rule**, explicitly preventing plaintiffs from recasting standard professional negligence claims as fraud or breach of fiduciary duty merely to bypass statutes of limitation or secure tactical advantages.
 - **Discipline**: Bar sanctions (reprimand, suspension, disbarment) for rule violations, irrespective of actual client harm.
 - **Court Sanctions**: Rule 11 fines, striking of pleadings, or revoked *pro hac vice* status for litigation abuse (e.g., *Wadsworth v. Walmart*).
-- **Fee Forfeiture**: Disgorgement of fees under 11 U.S.C. 329 for unreasonable or unethical conduct (e.g., *In re Richburg*, 2025).
+- **Fee Forfeiture & Remedial Sanctions**: Disgorgement of unreasonable or unethical fees under 11 U.S.C. § 329 in bankruptcy practice, alongside targeted remedial sanctions such as mandatory CLE orders following voluntary dismissal of AI-tainted filings (as in *In re Richburg*, Bankr. D.S.C. 2025).
 
 ## 36. Malpractice / Discipline / Sanctions Distinction Map
 
@@ -384,7 +384,7 @@ These 15 practical, role-sensitive scenarios demonstrate the operational applica
 2. **Joint Representation Conflict**: A lawyer represents two founders forming an LLC. Six months later, Founder A tries to push Founder B out of the company. *Consequence*: The lawyer cannot represent A against B. Because confidential information was shared, the lawyer must withdraw from representing both entirely unless a prior, highly specific waiver covered this exact dispute.
 3. **Former-Client Conflict**: A lawyer defends a hospital in a medical malpractice case. Years later, the lawyer attempts to sue the hospital on behalf of a different patient in a highly similar surgical malpractice case. *Consequence*: Disqualification. The matters are substantially related, and the lawyer possesses confidential hospital strategy that materially limits the new representation.
 4. **In-House Privilege**: An in-house counsel emails the VP of Sales advising on both contract legality (legal advice) and market pricing strategy (business advice). *Consequence*: The communication is privileged only if the "predominant purpose" was seeking legal advice. If business advice dominated, the entire email is discoverable by opponents.
-5. **AI Hallucination Sanctions**: A lawyer uses generative AI to draft a motion in limine. The AI fabricates five case citations. The lawyer signs and files it without checking Westlaw. *Consequence*: Opposing counsel flags the fake cases. The judge issues Rule 11 sanctions, fines the lawyer 5,000 dollars, and revokes *pro hac vice* status (as in *Wadsworth v. Walmart*).
+5. **AI Hallucination Sanctions**: A lawyer uses generative AI to draft a motion in limine. The AI fabricates five case citations. The lawyer signs and files it without checking Westlaw. *Consequence*: Opposing counsel flags the fake cases. The judge issues Rule 11 sanctions, imposes `$5,000` in total fines (`$3,000` on drafting counsel and `$1,000` each on signing co-counsel), and revokes *pro hac vice* status (as in *Wadsworth v. Walmart Inc.*).
 6. **Client Perjury**: During a civil trial, a client testifies to a material fact the lawyer absolutely knows is a lie. *Consequence*: The lawyer must remonstrate with the client to recant. If the client refuses, the lawyer must take remedial measures, up to and including disclosing the perjury to the tribunal, as the duty of candor (Rule 3.3) overrides confidentiality (Rule 1.6).
 7. **Prosecutor Discretion**: A prosecutor receives a police file showing the primary investigating officer has a documented history of fabricating evidence. *Consequence*: Under *Brady* and *Giglio*, the prosecutor has an absolute constitutional duty to turn this impeachment evidence over to the defense, even if it destroys the state's case.
 8. **Criminal Defense Plea**: A defense lawyer advises a permanent resident client to plead guilty to a minor drug charge to avoid jail time, but fails to research or advise that the conviction triggers mandatory deportation. *Consequence*: This is ineffective assistance of counsel (*Padilla* violation), prejudicing the client's liberty and triggering malpractice/discipline.
@@ -530,7 +530,7 @@ Report L provides the **ethical constraint engine (`L-PRC`)** that keeps every l
 - *Wadsworth v. Walmart Inc.*, 348 F.R.D. 489 (D. Wyo. Feb. 24, 2025). United States District Court for the District of Wyoming.
 - *Pitts v. Rivas*, 709 S.W.3d 517 (Tex. Feb. 21, 2025). Supreme Court of Texas.
 - *United States v. Heppner*, No. 1:25-cr-00503 (S.D.N.Y. Feb. 17, 2026). United States District Court for the Southern District of New York.
-- *Whiting v. City of Athens*, No. 25-5406 (6th Cir. Mar. 13, 2026). United States Court of Appeals for the Sixth Circuit.
+- *Whiting v. City of Athens*, Nos. 24-5918, 24-5919, 25-5424 (6th Cir. Mar. 13, 2026). United States Court of Appeals for the Sixth Circuit.
 - *Payne v. State* (Ga. May 2026). Supreme Court of Georgia.
 - Hazard, G. C., Jr., Hodes, W. W., & Jarvis, P. R. (2020). *The Law of Lawyering* (4th ed.). Wolters Kluwer.
 
@@ -712,7 +712,7 @@ Individuals do not experience or conceptualize the law identically. As mapped by
 
 ## Legal Aid, Nonlawyer Assistance, and Institutional Design Alternatives
 
-Expanding access requires fundamental institutional redesign, not merely funding more traditional lawyers. While civil right to counsel programs show massive returns on investment—such as preventing displacement in over 85% of eviction cases in Connecticut 5—achieving national scale requires regulatory alternatives. Jurisdictions like Utah and Arizona have launched regulatory sandboxes to permit Alternative Business Structures (ABS) and nonlawyer practice, relaxing Unauthorized Practice of Law (UPL) constraints to spur market-driven innovation. Concurrently, Court Navigators—nonlawyers providing real-time procedural information and physical accompaniment—demonstrate high efficacy in reducing default rates and anxiety for self-represented litigants without crossing the line into formal legal advice.
+Expanding access requires fundamental institutional redesign, not merely funding more traditional lawyers. While civil right to counsel programs show massive returns on investment—such as preventing displacement in over 85% of eviction cases in Connecticut—achieving national scale requires regulatory alternatives. Jurisdictions like Utah and Arizona have launched regulatory sandboxes to permit Alternative Business Structures (ABS) and nonlawyer practice, relaxing Unauthorized Practice of Law (UPL) constraints to spur market-driven innovation. Concurrently, Court Navigators—nonlawyers providing real-time procedural information and physical accompaniment—demonstrate high efficacy in reducing default rates and anxiety for self-represented litigants without crossing the line into formal legal advice.
 
 ## Class Actions, Aggregate Mechanisms, and Collective Power
 
@@ -724,7 +724,7 @@ Private ordering has been weaponized to bypass the public court system's procedu
 
 ## Access to Justice in Criminal Enforcement and Punishment
 
-The criminal access crisis extends far beyond the well-documented public defender shortage. It permeates bail hearings where wealth determines pre-trial freedom, the plea negotiation room where the trial penalty 12 extinguishes the right to a jury, and post-conviction relief processes. Meaningful access includes forensic parity, independent investigator access, mental health accommodations, and language services. Moreover, collateral consequences—such as deportation, eviction, loss of public benefits, and job termination—attach to convictions automatically, extending state coercion deeply into the civil sphere long after formal punishment concludes.
+The criminal access crisis extends far beyond the well-documented public defender shortage. It permeates bail hearings where wealth determines pre-trial freedom, the plea negotiation room where the trial penalty extinguishes the right to a jury, and post-conviction relief processes. Meaningful access includes forensic parity, independent investigator access, mental health accommodations, and language services. Moreover, collateral consequences—such as deportation, eviction, loss of public benefits, and job termination—attach to convictions automatically, extending state coercion deeply into the civil sphere long after formal punishment concludes.
 
 ## Access to Justice in Administrative and Benefits Systems
 
@@ -732,7 +732,7 @@ Administrative justice is uniquely defined by form-based attrition. Applicants f
 
 ## Access to Justice in Family, Housing, Employment, Consumer, and Debt Systems
 
-Civil legal needs do not exist in isolation; they cluster around fundamental survival vectors: housing, family integrity, and livelihood. An eviction is rarely an isolated event; it triggers job loss, family destabilization, and cascading debt collection. In these highly asymmetrical forums—such as debt collection, where default rates hit 70-95% 4—the procedural mechanisms are optimized for high-volume, low-scrutiny processing. Justice in these domains requires disrupting the "assembly line" through robust representation, mandatory evidence thresholds, and right-to-counsel mandates that force adjudicators to actually examine the merits.
+Civil legal needs do not exist in isolation; they cluster around fundamental survival vectors: housing, family integrity, and livelihood. An eviction is rarely an isolated event; it triggers job loss, family destabilization, and cascading debt collection. In these highly asymmetrical forums—such as debt collection, where default rates hit 70–95%—the procedural mechanisms are optimized for high-volume, low-scrutiny processing. Justice in these domains requires disrupting the "assembly line" through robust representation, mandatory evidence thresholds, and right-to-counsel mandates that force adjudicators to actually examine the merits.
 
 ## Institutional Actors and Accountability
 
@@ -840,13 +840,13 @@ This report integrates into The Legal Mastery Canon by providing a reusable soci
 
 ## Annotated Source Architecture
 
-- **Access-to-Justice & Empirical Studies:** Sandefur 1 details the massive incidence of civil legal need handled outside the formal system; Stout 5 provides definitive data on the massive ROI and success rates of Right to Counsel programs in eviction.
-- **Legal Realism & Institutional Design:** Galanter 6 establishes the fundamental structural advantages of repeat players versus one-shotters, explaining how systemic inequalities are baked into nominally neutral rules.
-- **Administrative Burden:** Herd & Moynihan 11 map the mechanics of bureaucratic disentitlement and how learning, psychological, and compliance costs operate as shadow policymaking.
-- **Criminal Access & Coercion:** NACDL 12 documents the trial penalty and the functional extinction of the Sixth Amendment via plea coercion.
-- **Legal Consciousness:** Ewick & Silbey 13 explore how citizens narratively construct their relationship "Before," "With," and "Against" the law, dictating help-seeking behavior.
-- **Technology & Innovation:** Stanford Center on the Legal Profession 26 evaluates regulatory sandboxes (Utah/Arizona); NCSC 30 evaluates court navigators; data on post-pandemic remote hearings highlights the digital divide.
-- **Privatized Procedure:** Documentation of mass arbitration dynamics 15 and class action waiver enforcement 32 reveals how corporate risk management suppresses claims.
+- **Access-to-Justice & Empirical Studies:** Sandefur details the massive incidence of civil legal need handled outside the formal system; Stout provides definitive data on the substantial ROI and success rates of Right to Counsel programs in eviction.
+- **Legal Realism & Institutional Design:** Galanter establishes the fundamental structural advantages of repeat players versus one-shotters, explaining how systemic inequalities are baked into nominally neutral rules.
+- **Administrative Burden:** Herd & Moynihan map the mechanics of bureaucratic disentitlement and how learning, psychological, and compliance costs operate as shadow policymaking.
+- **Criminal Access & Coercion:** NACDL documents the trial penalty and the functional extinction of the Sixth Amendment via plea coercion.
+- **Legal Consciousness:** Ewick & Silbey explore how citizens narratively construct their relationship "Before," "With," and "Against" the law, dictating help-seeking behavior.
+- **Technology & Innovation:** Stanford Center on the Legal Profession evaluates regulatory sandboxes (Utah/Arizona); NCSC evaluates court navigators; data on post-pandemic remote hearings highlights the digital divide.
+- **Privatized Procedure:** Documentation of mass arbitration dynamics and class action waiver enforcement reveals how corporate risk management suppresses claims.
 
 ## Open Questions for the Canon
 

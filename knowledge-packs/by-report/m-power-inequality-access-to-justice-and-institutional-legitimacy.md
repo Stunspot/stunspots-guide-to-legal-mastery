@@ -174,7 +174,7 @@ Individuals do not experience or conceptualize the law identically. As mapped by
 
 ## Legal Aid, Nonlawyer Assistance, and Institutional Design Alternatives
 
-Expanding access requires fundamental institutional redesign, not merely funding more traditional lawyers. While civil right to counsel programs show massive returns on investment—such as preventing displacement in over 85% of eviction cases in Connecticut 5—achieving national scale requires regulatory alternatives. Jurisdictions like Utah and Arizona have launched regulatory sandboxes to permit Alternative Business Structures (ABS) and nonlawyer practice, relaxing Unauthorized Practice of Law (UPL) constraints to spur market-driven innovation. Concurrently, Court Navigators—nonlawyers providing real-time procedural information and physical accompaniment—demonstrate high efficacy in reducing default rates and anxiety for self-represented litigants without crossing the line into formal legal advice.
+Expanding access requires fundamental institutional redesign, not merely funding more traditional lawyers. While civil right to counsel programs show massive returns on investment—such as preventing displacement in over 85% of eviction cases in Connecticut—achieving national scale requires regulatory alternatives. Jurisdictions like Utah and Arizona have launched regulatory sandboxes to permit Alternative Business Structures (ABS) and nonlawyer practice, relaxing Unauthorized Practice of Law (UPL) constraints to spur market-driven innovation. Concurrently, Court Navigators—nonlawyers providing real-time procedural information and physical accompaniment—demonstrate high efficacy in reducing default rates and anxiety for self-represented litigants without crossing the line into formal legal advice.
 
 ## Class Actions, Aggregate Mechanisms, and Collective Power
 
@@ -186,7 +186,7 @@ Private ordering has been weaponized to bypass the public court system's procedu
 
 ## Access to Justice in Criminal Enforcement and Punishment
 
-The criminal access crisis extends far beyond the well-documented public defender shortage. It permeates bail hearings where wealth determines pre-trial freedom, the plea negotiation room where the trial penalty 12 extinguishes the right to a jury, and post-conviction relief processes. Meaningful access includes forensic parity, independent investigator access, mental health accommodations, and language services. Moreover, collateral consequences—such as deportation, eviction, loss of public benefits, and job termination—attach to convictions automatically, extending state coercion deeply into the civil sphere long after formal punishment concludes.
+The criminal access crisis extends far beyond the well-documented public defender shortage. It permeates bail hearings where wealth determines pre-trial freedom, the plea negotiation room where the trial penalty extinguishes the right to a jury, and post-conviction relief processes. Meaningful access includes forensic parity, independent investigator access, mental health accommodations, and language services. Moreover, collateral consequences—such as deportation, eviction, loss of public benefits, and job termination—attach to convictions automatically, extending state coercion deeply into the civil sphere long after formal punishment concludes.
 
 ## Access to Justice in Administrative and Benefits Systems
 
@@ -194,7 +194,7 @@ Administrative justice is uniquely defined by form-based attrition. Applicants f
 
 ## Access to Justice in Family, Housing, Employment, Consumer, and Debt Systems
 
-Civil legal needs do not exist in isolation; they cluster around fundamental survival vectors: housing, family integrity, and livelihood. An eviction is rarely an isolated event; it triggers job loss, family destabilization, and cascading debt collection. In these highly asymmetrical forums—such as debt collection, where default rates hit 70-95% 4—the procedural mechanisms are optimized for high-volume, low-scrutiny processing. Justice in these domains requires disrupting the "assembly line" through robust representation, mandatory evidence thresholds, and right-to-counsel mandates that force adjudicators to actually examine the merits.
+Civil legal needs do not exist in isolation; they cluster around fundamental survival vectors: housing, family integrity, and livelihood. An eviction is rarely an isolated event; it triggers job loss, family destabilization, and cascading debt collection. In these highly asymmetrical forums—such as debt collection, where default rates hit 70–95%—the procedural mechanisms are optimized for high-volume, low-scrutiny processing. Justice in these domains requires disrupting the "assembly line" through robust representation, mandatory evidence thresholds, and right-to-counsel mandates that force adjudicators to actually examine the merits.
 
 ## Institutional Actors and Accountability
 
@@ -302,13 +302,13 @@ This report integrates into The Legal Mastery Canon by providing a reusable soci
 
 ## Annotated Source Architecture
 
-- **Access-to-Justice & Empirical Studies:** Sandefur 1 details the massive incidence of civil legal need handled outside the formal system; Stout 5 provides definitive data on the massive ROI and success rates of Right to Counsel programs in eviction.
-- **Legal Realism & Institutional Design:** Galanter 6 establishes the fundamental structural advantages of repeat players versus one-shotters, explaining how systemic inequalities are baked into nominally neutral rules.
-- **Administrative Burden:** Herd & Moynihan 11 map the mechanics of bureaucratic disentitlement and how learning, psychological, and compliance costs operate as shadow policymaking.
-- **Criminal Access & Coercion:** NACDL 12 documents the trial penalty and the functional extinction of the Sixth Amendment via plea coercion.
-- **Legal Consciousness:** Ewick & Silbey 13 explore how citizens narratively construct their relationship "Before," "With," and "Against" the law, dictating help-seeking behavior.
-- **Technology & Innovation:** Stanford Center on the Legal Profession 26 evaluates regulatory sandboxes (Utah/Arizona); NCSC 30 evaluates court navigators; data on post-pandemic remote hearings highlights the digital divide.
-- **Privatized Procedure:** Documentation of mass arbitration dynamics 15 and class action waiver enforcement 32 reveals how corporate risk management suppresses claims.
+- **Access-to-Justice & Empirical Studies:** Sandefur details the massive incidence of civil legal need handled outside the formal system; Stout provides definitive data on the substantial ROI and success rates of Right to Counsel programs in eviction.
+- **Legal Realism & Institutional Design:** Galanter establishes the fundamental structural advantages of repeat players versus one-shotters, explaining how systemic inequalities are baked into nominally neutral rules.
+- **Administrative Burden:** Herd & Moynihan map the mechanics of bureaucratic disentitlement and how learning, psychological, and compliance costs operate as shadow policymaking.
+- **Criminal Access & Coercion:** NACDL documents the trial penalty and the functional extinction of the Sixth Amendment via plea coercion.
+- **Legal Consciousness:** Ewick & Silbey explore how citizens narratively construct their relationship "Before," "With," and "Against" the law, dictating help-seeking behavior.
+- **Technology & Innovation:** Stanford Center on the Legal Profession evaluates regulatory sandboxes (Utah/Arizona); NCSC evaluates court navigators; data on post-pandemic remote hearings highlights the digital divide.
+- **Privatized Procedure:** Documentation of mass arbitration dynamics and class action waiver enforcement reveals how corporate risk management suppresses claims.
 
 ## Open Questions for the Canon
 
