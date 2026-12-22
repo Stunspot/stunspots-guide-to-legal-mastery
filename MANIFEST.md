@@ -145,4 +145,4 @@ This manifest is the repository's canonical file and corpus map. It preserves so
 
 ## Source Directory Policy
 
-Local build source directory omitted from public release. Source filenames, Canon IDs, and generated repository paths are preserved above.
+Local build source directory omitted from public release. Source filenames, Canon IDs, and generated repository paths are preserved in this manifest.

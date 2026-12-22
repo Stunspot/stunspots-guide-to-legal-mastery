@@ -1,3 +1,8 @@
+---
+title: How to Use This Canon
+description: Reliable load loop, starter instructions, reading paths, RAG configuration, legal verification checklist, and troubleshooting for Stunspot's Guide to Legal Mastery.
+---
+
 # How to Use This Canon
 
 *Stunspot's Guide to Legal Mastery* is optimized for model-facing use. It can be read by humans, but its main value is as structured legal-reasoning substrate for AI assistants, RAG systems, project knowledge bases, long-context workspaces, and legal-workflow design.
@@ -10,7 +15,7 @@ It should make a model more disciplined about law. It should not make a model pr
 
 Use the canon to improve **reasoning structure**, **terminology**, **issue spotting**, **authority discipline**, **proof analysis**, **procedural awareness**, **diagnosis**, and **artifact design**.
 
-Do **not** use it as a live legal authority database. Legal conclusions require current, jurisdiction-specific verification from primary sources, citators, local rules, procedural records, and qualified professional judgment.
+Do **not** use it as a live legal authority database, and do **not** treat its outputs as legal advice. Legal conclusions require current, jurisdiction-specific verification from primary sources, citators, local rules, procedural records, and qualified licensed counsel.
 
 A good model response using this canon should say things like:
 
@@ -23,17 +28,40 @@ A good model response using this canon should say things like:
 
 ---
 
+## A Reliable Use Loop
+
+1. **Choose the smallest useful unit.** Start with the specific reports or compiled volumes your task requires rather than loading the entire `1.46 MB` corpus by default.
+2. **Check platform file-size, count, and privacy limits.** Compiled **Vol. 2 (`E`–`K`) is `792 KB`**; individual reports are `55–144 KB`. Confirm your AI workspace's retention, training, and confidentiality terms before uploading—and never paste privileged client facts into consumer AI tools without proper privilege safeguards (`L-PRC`, `O-QC`).
+3. **Upload or index and confirm complete ingestion.** Verify the platform accepted every file cleanly without silent truncation or rejected uploads.
+4. **Frame the task.** Paste a Starter Instruction so the model holds Tier 1 hooks silently, routes 1–3 Tier 2 lenses via Report O (`O-LEX`), and enforces primary-source verification (`O-QC`).
+5. **Run a domain smoke test.** Ask one realistic question whose answer should surface a named Report letter and Canon ID (for example, testing `H-TDA` on a Limitation of Liability cap vs. IP indemnity, or `B-ALR` / `C-IST` on agency guidance vs. statutory text). Confirm the model applies the canon's distinctions rather than parroting generic legal boilerplate.
+6. **Verify every consequential claim externally.** Current statutes, regulations, controlling cases, citators, local rules, procedural deadlines, and licensed counsel outrank the canon. If live primary law contradicts the canon, live law wins.
+
+---
+
 ## Recommended Upload Strategy
 
-| Use Case | Recommended Format | Why |
-|---|---|---|
-| Most AI project knowledge systems | `knowledge-packs/compiled-packs/` | Four files preserve volume structure while keeping upload count manageable. |
-| Narrow specialist task | `knowledge-packs/by-report/` | Upload only the reports relevant to the task; improves retrieval precision and citation anchors. |
-| Long-context full-corpus analysis | `knowledge-packs/omnibus/` | One file contains the full canon; best for systems with strong long-context handling. |
-| Repository browsing or human orientation | `docs/` plus `MANIFEST.md` | `docs/` explains the corpus; `MANIFEST.md` maps filenames to generated paths. |
-| Corpus audit or ingestion pipeline | `manifest.json` | Machine-readable canon metadata, version, DOI, directory policy, and corpus counts (pair with `MANIFEST.md` for full file inventory and source-to-output mappings). |
+Reports in [source reports](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/by-report) (`knowledge-packs/by-report/`) are canonical. Files in `compiled-packs/` and `omnibus/` are derived verbatim bundles.
 
-For most systems, start with the four compiled packs. Add individual source reports only when you need report-level retrieval precision or a smaller task-specific context.
+| Use Case | Recommended Format | Verified Size | Why |
+|---|---|---|---|
+| Most AI project knowledge systems | [Compiled packs](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/compiled-packs) | 4 files (`160–792 KB` each; `1.46 MB` total) | Preserves volume structure with low file count (check that your workspace accepts `792 KB` Vol. 2). |
+| Narrow specialist task or tight per-file caps | [Source reports](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/by-report) | 15 files (`55–144 KB` each; `1.46 MB` total) | Upload only the reports relevant to the task; improves retrieval precision, avoids Vol. 2 size limits, and gives clean citation anchors. |
+| Long-context full-corpus analysis | [Omnibus](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/omnibus) | 1 file (`1.46 MB`) | Full canon in one file for local search, archival use, or strong long-context platforms. |
+| No-Git desktop download | [Latest Release](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/releases/latest) | 1 ZIP archive | Download the full repository package directly without installing Git. |
+| Repository browsing or corpus audit | [Canon Map](./canon-map.md), [MANIFEST.md](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/MANIFEST.md), and [manifest.json](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/manifest.json) | Navigation and metadata | Explains report dependencies, maps filenames to repository paths, and provides machine-readable counts and DOI metadata. |
+
+For most systems, start with the four compiled packs—or load Vol. 1 (`337 KB`) and Vol. 4 (`204 KB`) plus targeted individual reports (`55–144 KB`) if your workspace restricts single-file size.
+
+---
+
+## Troubleshooting and Recovery
+
+- **Upload rejected or silently truncated:** Step down **Omnibus (`1.46 MB`) → Compiled Packs (`160–792 KB`) → Individual Reports (`55–144 KB`)**. Because **Vol. 2 (`E`–`K`) is `792 KB`**, dropping Vol. 2 and uploading only the specific domain report(s) from `knowledge-packs/by-report/` fixes most workspace upload errors immediately.
+- **Model ignores the canon or gives generic answers:** Reduce the loaded context to the 1–3 most relevant reports, explicitly name the Report letter and Canon ID in your prompt (for example, `Report D / D-EPM` or `Report H / H-TDA`), and include the Starter Instruction.
+- **Output becomes overly bureaucratic or dumps every framework:** Instruct the model to apply Report O's Anti-Bureaucracy Rule—keep Tier 1 coordinates silent and activate only the 1–3 Tier 2/Tier 3 lenses earned by the facts.
+- **Duplicate retrieval hits in a custom RAG pipeline:** Index **one** packaging tier only (source reports *or* compiled packs *or* omnibus) unless your pipeline explicitly tracks pack type and deduplicates verbatim text.
+- **Disagreement between a pack and a source report:** Treat `knowledge-packs/by-report/` as authoritative and [open a correction issue](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/issues/new/choose).
 
 ---
 
@@ -94,17 +122,18 @@ Read B-D and O first, then A, E, L, and N:
 When this canon is loaded into an AI system, use instructions like the following:
 
 ```text
-Treat Stunspot's Guide to Legal Mastery as a legal-reasoning framework and terminology canon, not as a live-law oracle.
+Treat Stunspot's Guide to Legal Mastery as a legal-reasoning framework and terminology canon, not legal advice and not a live-law oracle.
 
 When answering legal questions:
-1. Identify jurisdiction, forum, procedural posture, source type, currentness, and authority rank before treating any proposition as controlling.
-2. Distinguish semantic relevance from binding authority.
-3. Separate primary authority, delegated authority, procedural authority, persuasive authority, secondary authority, soft law, and private ordering instruments.
-4. Distinguish allegation, evidence, admissibility, credibility, weight, inference, presumption, found fact, record fact, burden of production, burden of persuasion, standard of proof, and standard of review.
-5. Preserve procedure, remedy, review, enforcement, finality, and ethics constraints.
-6. Cite or name the canon report used when it supplies conceptual framing.
-7. State what live-law verification is still required.
-8. Do not invent citations, holdings, local rules, deadlines, statutory language, or jurisdiction-specific conclusions.
+1. Hold Tier 1 coordinates (A-LOM, B-ALR, and O-QC currency/non-advice checks) silently; activate only the 1–3 Tier 2 lenses (C-IST through N-LMD, plus O-LEX) earned by the prompt.
+2. Identify jurisdiction, forum, procedural posture, source type, currentness, and authority rank before treating any proposition as controlling.
+3. Distinguish semantic relevance from binding authority.
+4. Separate primary authority, delegated authority, procedural authority, persuasive authority, secondary authority, soft law, and private ordering instruments.
+5. Distinguish allegation, evidence, admissibility, credibility, weight, inference, presumption, found fact, record fact, burden of production, burden of persuasion, standard of proof, and standard of review.
+6. Preserve procedure, remedy, review, enforcement, finality, and ethics constraints.
+7. Cite or name the canon report and Canon ID used when it supplies conceptual framing.
+8. State what live-law verification and licensed-counsel review are still required.
+9. Do not invent citations, holdings, local rules, deadlines, statutory language, or jurisdiction-specific conclusions.
 ```
 
 For high-stakes legal use, add a stricter instruction:
@@ -117,7 +146,7 @@ If the question asks for a jurisdiction-specific legal conclusion, require live 
 
 ## RAG Configuration Notes
 
-The corpus is Markdown-native and intentionally repetitive in its doctrinal phrasing. That repetition helps retrieval: key concepts recur across reports so a model can recover the right frame from multiple entry points.
+The corpus is Markdown-native and intentionally repetitive in its doctrinal phrasing. That repetition helps retrieval: key concepts recur across reports so a model can recover the intended frame from multiple entry points.
 
 Recommended ingestion practices:
 
@@ -126,7 +155,7 @@ Recommended ingestion practices:
 - Chunk by heading hierarchy when possible.
 - Keep tables intact when your ingestion system supports table-aware chunking.
 - Store `MANIFEST.md` or `manifest.json` alongside the corpus as a path map.
-- Treat source reports as canonical units and compiled packs as convenience bundles.
+- Treat source reports (`knowledge-packs/by-report/`) as canonical units and compiled packs as convenience bundles.
 - Prefer retrieving from source reports for citation-heavy tasks.
 - Prefer compiled packs for broad reasoning tasks where file-count limits matter.
 - Avoid mixing source reports and compiled packs in the same retrieval index unless you deduplicate or track provenance, because the compiled packs repeat source-report text.
@@ -162,16 +191,16 @@ Before relying on an output shaped by this canon, verify:
 - burden and standard of proof
 - standard of review
 - remedy availability
-- ethical constraints
+- ethical and privilege constraints
 - client objective and practical enforceability
 
-If those facts are unknown, the correct output is usually a structured issue map or research plan, not a confident legal answer.
+If those facts are unknown, the accurate output is usually a structured issue map or research plan, not a confident legal answer.
 
 ---
 
 ## Citation and Attribution
 
-Use `CITATION.cff` for repository citation metadata. For internal notes, cite source reports by title and repository path, for example:
+Use [CITATION.cff](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/CITATION.cff) for repository citation metadata. For internal notes, cite source reports by title and repository path, for example:
 
 ```text
 Stunspot's Guide to Legal Mastery, Report C, "Interpretation, Legal Reasoning, and Argument Architecture," knowledge-packs/by-report/c-interpretation-legal-reasoning-and-argument-architecture.md

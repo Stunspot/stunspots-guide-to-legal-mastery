@@ -1,3 +1,8 @@
+---
+title: Canon Map
+description: Report sequence (A–O), 17 unified Canon IDs (A-LOM through O-QC), and volume dependency chain for Stunspot's Guide to Legal Mastery.
+---
+
 # Canon Map — Stunspot's Guide to Legal Mastery
 
 **The Legal Systems and Practice Architecture Canon** maps legal reasoning as a layered operating system: sovereign power becomes valid authority; authority is interpreted under institutional constraints; facts become proof through epistemic gates; procedure turns proof and doctrine into remedies; legal actors design strategies, transactions, governance systems, and artifacts inside ethical and legitimacy constraints.

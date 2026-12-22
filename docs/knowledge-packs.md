@@ -1,101 +1,121 @@
+---
+title: Knowledge Packs
+description: Verified pack sizes, canonical source authority rules, upload selection matrix, and recovery guidance for Stunspot's Guide to Legal Mastery.
+---
+
 # Knowledge Packs — Stunspot's Guide to Legal Mastery
 
 This repository separates public navigation from model-ingestion files.
 
 - `docs/` contains guidance and GitHub Pages navigation.
-- `knowledge-packs/by-report/` contains the 15 canonical individual source reports.
-- `knowledge-packs/compiled-packs/` contains 4 grouped upload packs.
-- `knowledge-packs/omnibus/` contains 1 whole-corpus bundle.
+- `knowledge-packs/by-report/` contains the **15 canonical individual source reports** (`1.46 MB` total; `55–144 KB` each).
+- `knowledge-packs/compiled-packs/` contains **4 grouped upload packs** (`1.46 MB` total; `160–792 KB` each).
+- `knowledge-packs/omnibus/` contains **1 whole-corpus bundle** (`1.46 MB`).
 
 Do not look for source reports under `docs/`. This repo intentionally does **not** use `docs/reports/`.
+
+**Canonical source rule:** Files in `knowledge-packs/by-report/` are canonical source authority. Files in `knowledge-packs/compiled-packs/` and `knowledge-packs/omnibus/` are derived verbatim packaging copies. If a pack and a source report ever disagree, the source report wins.
+
+Need a single offline archive without Git? Grab the packaged ZIP from [Download latest release](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/releases/latest).
 
 ---
 
 ## Recommended Default
 
-Use the **compiled packs** unless you have a specific reason not to.
+Use the **compiled packs** unless your workspace enforces a tight per-file size limit.
 
-The compiled packs preserve the canon's volume architecture while reducing file count from 15 to 4. For most AI project knowledge systems, that is the best balance between retrieval coverage, upload manageability, and conceptual structure.
+The compiled packs preserve the canon's four-volume architecture while reducing file count from 15 to 4. **Important size check:** Vol. 2 (`E`–`K`) is **`792 KB`**. If your AI tool rejects or silently truncates files of that size, keep Vol. 1 (`337 KB`), Vol. 3 (`160 KB`), and Vol. 4 (`204 KB`), and substitute only the specific reports you need from `knowledge-packs/by-report/` (`55–144 KB` each).
 
 ---
 
 ## Pack Selection Matrix
 
-| Pack Type | Files | Path | Best Use | Trade-Off |
-|---|---:|---|---|---|
-| Source reports | 15 | `knowledge-packs/by-report/` | Precise retrieval, selective upload, citation, report-level editing, narrow task focus. | Higher file count; broader systems may need many files loaded. |
-| Compiled packs | 4 | `knowledge-packs/compiled-packs/` | Recommended default for AI/RAG systems, ChatGPT Projects, Claude Projects, NotebookLM-style tools, and agent knowledge. | Less granular than source reports, but much easier to manage. |
-| Omnibus | 1 | `knowledge-packs/omnibus/` | One-file import, full-corpus archive, local search, long-context systems with strong attention handling. | Very large single file; weaker systems may retrieve less precisely. |
-
----
-
-## Source Reports
-
-Use source reports when you need precision. They are the canonical individual units.
-
-| Code | Canon ID(s) | Report | Path |
-|---|---|---|---|
-| A | `A-LOM` | Legal Reality, Sovereign Power, and Jurisprudential Foundations | [`knowledge-packs/by-report/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md) |
-| B | `B-ALR` | Sources of Law, Authority Hierarchies, and Doctrinal Architecture | [`knowledge-packs/by-report/b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md) |
-| C | `C-IST` | Interpretation, Legal Reasoning, and Argument Architecture | [`knowledge-packs/by-report/c-interpretation-legal-reasoning-and-argument-architecture.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/c-interpretation-legal-reasoning-and-argument-architecture.md) |
-| D | `D-EPM` | Facts, Evidence, Proof, and Epistemic Burdens | [`knowledge-packs/by-report/d-facts-evidence-proof-and-epistemic-burdens.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/d-facts-evidence-proof-and-epistemic-burdens.md) |
-| E | `E-POS` | Procedure, Remedies, and Forum Control | [`knowledge-packs/by-report/e-procedure-remedies-and-forum-control.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/e-procedure-remedies-and-forum-control.md) |
-| F | `F-ACM` | Litigation Strategy, Advocacy, and Adversarial Control | [`knowledge-packs/by-report/f-litigation-strategy-advocacy-and-adversarial-control.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/f-litigation-strategy-advocacy-and-adversarial-control.md) |
-| G | `G-COC`, `G-RGM` | Client Counseling, Risk Governance, and Preventive Law | [`knowledge-packs/by-report/g-client-counseling-risk-governance-and-preventive-law.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/g-client-counseling-risk-governance-and-preventive-law.md) |
-| H | `H-TDA` | Transactional Architecture, Contract Design, and Private Ordering | [`knowledge-packs/by-report/h-transactional-architecture-contract-design-and-private-ordering.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/h-transactional-architecture-contract-design-and-private-ordering.md) |
-| I | `I-PPA` | Public Law, Rights Enforcement, and Administrative Governance | [`knowledge-packs/by-report/i-public-law-rights-enforcement-and-administrative-governance.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/i-public-law-rights-enforcement-and-administrative-governance.md) |
-| J | `J-PLO` | Private Law, Civil Obligation, and Liability Systems | [`knowledge-packs/by-report/j-private-law-civil-obligation-and-liability-systems.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/j-private-law-civil-obligation-and-liability-systems.md) |
-| K | `K-CCP` | Criminal Law, Punishment, and State Coercion | [`knowledge-packs/by-report/k-criminal-law-punishment-and-state-coercion.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/k-criminal-law-punishment-and-state-coercion.md) |
-| L | `L-PRC` | Professional Responsibility, Fiduciary Duty, and Legal Ethics | [`knowledge-packs/by-report/l-professional-responsibility-fiduciary-duty-and-legal-ethics.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/l-professional-responsibility-fiduciary-duty-and-legal-ethics.md) |
-| M | `M-A2J` | Power, Inequality, Access to Justice, and Institutional Legitimacy | [`knowledge-packs/by-report/m-power-inequality-access-to-justice-and-institutional-legitimacy.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/m-power-inequality-access-to-justice-and-institutional-legitimacy.md) |
-| N | `N-LMD` | Legal Failure Modes, Case Pathology, and Diagnostic Repair | [`knowledge-packs/by-report/n-legal-failure-modes-case-pathology-and-diagnostic-repair.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/n-legal-failure-modes-case-pathology-and-diagnostic-repair.md) |
-| O | `O-LEX`, `O-QC` | Legal Research, Writing, Workflows, and Practice Artifacts | [`knowledge-packs/by-report/o-legal-research-writing-workflows-and-practice-artifacts.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/o-legal-research-writing-workflows-and-practice-artifacts.md) |
+| Pack Type | Files | Verified Size | Path | Best Use | Trade-Off |
+|---|---:|---|---|---|---|
+| Source reports | 15 | `1.46 MB` total (`55–144 KB` each) | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/by-report) | Canonical source authority; tight upload limits, precise retrieval, selective upload, citation, and report-level editing. | Higher file count if you load the whole canon. |
+| Compiled packs | 4 | `1.46 MB` total (`160–792 KB` each) | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/compiled-packs) | Recommended default for ChatGPT Projects, Claude Projects, NotebookLM-style tools, and agent knowledge. | Vol. 2 is `792 KB`; less granular than single reports. |
+| Omnibus | 1 | `1.46 MB` | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/omnibus) | One-file import, full-corpus archive, local search, and strong long-context systems. | Large single file; weaker retrieval tools may lose focus. |
 
 ---
 
 ## Compiled Packs
 
-Use compiled packs for most model-ingestion workflows.
+Use compiled packs for most model-ingestion workflows when your platform comfortably handles up to `792 KB` per Markdown file.
 
-| Volume | Coverage | Path |
-|---|---|---|
-| Vol. 1 | A-D — Foundations of Law, Authority, and Judgment | [`knowledge-packs/compiled-packs/knowledge-vol-1-a-d-foundations-of-law-authority-and-judgment.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/compiled-packs/knowledge-vol-1-a-d-foundations-of-law-authority-and-judgment.md) |
-| Vol. 2 | E-K — Core Operating Domains of Legal Practice | [`knowledge-packs/compiled-packs/knowledge-vol-2-e-k-core-operating-domains-of-legal-practice.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/compiled-packs/knowledge-vol-2-e-k-core-operating-domains-of-legal-practice.md) |
-| Vol. 3 | L-M — Constraint, Specialization, and Legitimacy Layers | [`knowledge-packs/compiled-packs/knowledge-vol-3-l-m-constraint-specialization-and-legitimacy-layers.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/compiled-packs/knowledge-vol-3-l-m-constraint-specialization-and-legitimacy-layers.md) |
-| Vol. 4 | N-O — Diagnosis, Failure Modes, and Execution Systems | [`knowledge-packs/compiled-packs/knowledge-vol-4-n-o-diagnosis-failure-modes-and-execution-systems.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/compiled-packs/knowledge-vol-4-n-o-diagnosis-failure-modes-and-execution-systems.md) |
+| Volume | Coverage | Size | Path |
+|---|---|---:|---|
+| Vol. 1 | A-D — Foundations of Law, Authority, and Judgment | 337 KB | [`knowledge-vol-1-a-d-foundations-of-law-authority-and-judgment.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/compiled-packs/knowledge-vol-1-a-d-foundations-of-law-authority-and-judgment.md) |
+| Vol. 2 | E-K — Core Operating Domains of Legal Practice | 792 KB | [`knowledge-vol-2-e-k-core-operating-domains-of-legal-practice.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/compiled-packs/knowledge-vol-2-e-k-core-operating-domains-of-legal-practice.md) |
+| Vol. 3 | L-M — Constraint, Specialization, and Legitimacy Layers | 160 KB | [`knowledge-vol-3-l-m-constraint-specialization-and-legitimacy-layers.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/compiled-packs/knowledge-vol-3-l-m-constraint-specialization-and-legitimacy-layers.md) |
+| Vol. 4 | N-O — Diagnosis, Failure Modes, and Execution Systems | 204 KB | [`knowledge-vol-4-n-o-diagnosis-failure-modes-and-execution-systems.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/compiled-packs/knowledge-vol-4-n-o-diagnosis-failure-modes-and-execution-systems.md) |
 
 Recommended loading order:
 
-1. Vol. 1 first, because it defines the primitives.
-2. Vol. 2 next, because it covers the major operating domains.
-3. Vol. 3 next, because it constrains legal power through ethics and legitimacy.
-4. Vol. 4 last, because it converts the canon into diagnosis and execution.
+1. Vol. 1 first, because it defines the primitives (`A-LOM`–`D-EPM`).
+2. Vol. 2 next, because it covers the major operating domains (`E-POS`–`K-CCP`). If `792 KB` exceeds a workspace limit, load individual reports from `by-report/` instead.
+3. Vol. 3 next, because it constrains legal power through ethics and legitimacy (`L-PRC`, `M-A2J`).
+4. Vol. 4 last, because it converts the canon into diagnosis, routing, and execution (`N-LMD`, `O-LEX`, `O-QC`).
+
+---
+
+## Source Reports
+
+Use source reports when you need precision, citation traceability, or smaller upload units (`55–144 KB`). They are the canonical individual units.
+
+| Code | Canon ID(s) | Size | Report | Path |
+|---|---|---:|---|---|
+| A | `A-LOM` | 97 KB | Legal Reality, Sovereign Power, and Jurisprudential Foundations | [`a-legal-reality-sovereign-power-and-jurisprudential-foundations.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md) |
+| B | `B-ALR` | 55 KB | Sources of Law, Authority Hierarchies, and Doctrinal Architecture | [`b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md) |
+| C | `C-IST` | 71 KB | Interpretation, Legal Reasoning, and Argument Architecture | [`c-interpretation-legal-reasoning-and-argument-architecture.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/c-interpretation-legal-reasoning-and-argument-architecture.md) |
+| D | `D-EPM` | 114 KB | Facts, Evidence, Proof, and Epistemic Burdens | [`d-facts-evidence-proof-and-epistemic-burdens.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/d-facts-evidence-proof-and-epistemic-burdens.md) |
+| E | `E-POS` | 119 KB | Procedure, Remedies, and Forum Control | [`e-procedure-remedies-and-forum-control.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/e-procedure-remedies-and-forum-control.md) |
+| F | `F-ACM` | 113 KB | Litigation Strategy, Advocacy, and Adversarial Control | [`f-litigation-strategy-advocacy-and-adversarial-control.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/f-litigation-strategy-advocacy-and-adversarial-control.md) |
+| G | `G-COC`, `G-RGM` | 123 KB | Client Counseling, Risk Governance, and Preventive Law | [`g-client-counseling-risk-governance-and-preventive-law.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/g-client-counseling-risk-governance-and-preventive-law.md) |
+| H | `H-TDA` | 136 KB | Transactional Architecture, Contract Design, and Private Ordering | [`h-transactional-architecture-contract-design-and-private-ordering.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/h-transactional-architecture-contract-design-and-private-ordering.md) |
+| I | `I-PPA` | 144 KB | Public Law, Rights Enforcement, and Administrative Governance | [`i-public-law-rights-enforcement-and-administrative-governance.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/i-public-law-rights-enforcement-and-administrative-governance.md) |
+| J | `J-PLO` | 63 KB | Private Law, Civil Obligation, and Liability Systems | [`j-private-law-civil-obligation-and-liability-systems.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/j-private-law-civil-obligation-and-liability-systems.md) |
+| K | `K-CCP` | 93 KB | Criminal Law, Punishment, and State Coercion | [`k-criminal-law-punishment-and-state-coercion.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/k-criminal-law-punishment-and-state-coercion.md) |
+| L | `L-PRC` | 93 KB | Professional Responsibility, Fiduciary Duty, and Legal Ethics | [`l-professional-responsibility-fiduciary-duty-and-legal-ethics.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/l-professional-responsibility-fiduciary-duty-and-legal-ethics.md) |
+| M | `M-A2J` | 67 KB | Power, Inequality, Access to Justice, and Institutional Legitimacy | [`m-power-inequality-access-to-justice-and-institutional-legitimacy.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/m-power-inequality-access-to-justice-and-institutional-legitimacy.md) |
+| N | `N-LMD` | 82 KB | Legal Failure Modes, Case Pathology, and Diagnostic Repair | [`n-legal-failure-modes-case-pathology-and-diagnostic-repair.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/n-legal-failure-modes-case-pathology-and-diagnostic-repair.md) |
+| O | `O-LEX`, `O-QC` | 122 KB | Legal Research, Writing, Workflows, and Practice Artifacts | [`o-legal-research-writing-workflows-and-practice-artifacts.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/o-legal-research-writing-workflows-and-practice-artifacts.md) |
 
 ---
 
 ## Omnibus
 
-| Pack | Path | Best Use |
-|---|---|---|
-| Legal Mastery — Omnibus | [`knowledge-packs/omnibus/knowledge-legal-mastery-omnibus.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/omnibus/knowledge-legal-mastery-omnibus.md) | Full-canon import, local archive, large-context analysis, single-file storage. |
+| Pack | Size | Path | Best Use |
+|---|---:|---|---|
+| Legal Mastery — Omnibus | 1.46 MB | [`knowledge-legal-mastery-omnibus.md`](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/omnibus/knowledge-legal-mastery-omnibus.md) | Full-canon import, local archive, large-context analysis, single-file storage. |
 
-Use the omnibus when your system handles large single files well. If your system struggles with large documents, prefer compiled packs or source reports.
+Use the omnibus when your system handles a `1.46 MB` single file well. If your system struggles with large documents, step down to compiled packs or individual source reports.
+
+---
+
+## Use and Recovery
+
+1. **Start with the smallest pack that covers your task.** Check your platform's file-size, count, retention, and privacy limits before uploading.
+2. **Confirm full ingestion.** Verify the workspace accepted the complete file without silent truncation—especially when uploading `792 KB` Vol. 2 or the `1.46 MB` omnibus.
+3. **Run a domain smoke test.** Ask one task-specific legal-systems question that should invoke a named Report and Canon ID (for example, `Report H / H-TDA` or `Report D / D-EPM`), and confirm the model applies canon distinctions rather than generic advice.
+4. **Recover by stepping down.** If upload fails or retrieval gets diffuse, step down **Omnibus (`1.46 MB`) → Compiled Packs (`160–792 KB`) → Individual Reports (`55–144 KB`)**. If the model emits excessive framework overhead, instruct it to activate only 1–3 Tier 2 lenses via Report O (`O-LEX`).
+
+For the complete load loop, starter instructions, and verification checklist, see [How to Use This Canon](./how-to-use-this-canon.md).
 
 ---
 
 ## Avoiding Duplicate Retrieval
 
-The compiled packs and omnibus repeat source-report content. That is intentional for upload convenience, but it can create duplicate retrieval hits if you index every format together.
+The compiled packs and omnibus repeat source-report content verbatim. That is intentional for upload convenience, but it creates duplicate retrieval hits if you index multiple tiers together.
 
 For RAG systems:
 
-- Index **source reports only** when citation precision matters.
-- Index **compiled packs only** when broad reasoning and file-count simplicity matter.
-- Index **omnibus only** when your system is built for long single-file corpora.
-- Do not index source reports, compiled packs, and omnibus together unless your retrieval pipeline tracks pack type and deduplicates repeated text.
+- Index **source reports only** (`knowledge-packs/by-report/`) when citation precision and canonical authority matter most.
+- Index **compiled packs only** when broad reasoning and low file count matter most.
+- Index **omnibus only** when your system is built for single-file corpora.
+- Do **not** index source reports, compiled packs, and omnibus together unless your retrieval pipeline tracks pack type and deduplicates repeated text.
 
 ---
 
 ## High-Stakes Legal Caution
 
-These packs improve legal reasoning structure. They do not provide live law. Always verify jurisdiction, currentness, controlling authority, negative treatment, procedural posture, local rules, evidence, remedy, and ethical constraints before relying on any output.
+These packs improve legal reasoning structure. They are **not legal advice**, create **no attorney-client relationship**, and do **not** provide live law. Always verify jurisdiction, currentness, controlling authority, negative treatment, procedural posture, local rules, evidence, remedy, ethical constraints, and consult qualified licensed counsel before relying on any output.
