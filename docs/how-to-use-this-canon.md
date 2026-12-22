@@ -81,7 +81,7 @@ Read B-D and O first, then A, E, L, and N:
 - B prevents source-authority flattening.
 - C prevents plausible-but-unadoptable interpretation.
 - D prevents fact/proof collapse.
-- O gives research, citation, artifact, and workflow discipline.
+- O gives research, citation, artifact, workflow discipline, and the Unified Legal Mastery Artifact Registry (`A-LOM`–`O-QC`) plus Legal Lens-Trigger Routing Matrix.
 - A supplies the jurisprudential operating system.
 - E supplies procedural posture and forum control.
 - L supplies ethical constraints, including AI-use risks.
@@ -136,8 +136,9 @@ Suggested metadata fields:
 ```json
 {
   "canon": "Stunspot's Guide to Legal Mastery",
-  "version": "1.0",
+  "version": "1.1",
   "report_code": "A-O where applicable",
+  "canon_id": "A-LOM through O-QC where applicable",
   "volume": "Vol. 1-4 where applicable",
   "pack_type": "source_report | compiled_pack | omnibus",
   "repo_path": "knowledge-packs/..."

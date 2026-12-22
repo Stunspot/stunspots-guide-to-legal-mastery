@@ -116,7 +116,7 @@ Report N provides the canon's diagnostic engine. It classifies legal failure mod
 
 ### [O. Legal Research, Writing, Workflows, and Practice Artifacts](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/knowledge-packs/by-report/o-legal-research-writing-workflows-and-practice-artifacts.md)
 
-Report O is the execution layer. It covers research protocols, citation discipline, drafting standards, work-product types, cite checks, fact checks, workflow ownership, filing/delivery steps, record preservation, knowledge capture, and template drift control.
+Report O is the execution and unification layer (`O-LEX`, `O-QC`). It unifies all 17 Canon artifacts (`A-LOM` through `O-QC`) via the Unified Legal Mastery Artifact Registry, the Legal Lens-Trigger Routing Matrix, and the Legal Behavior Change Test, alongside research protocols, citation discipline, drafting standards, work-product types, cite checks, fact checks, workflow ownership, AI governance gates, record preservation, knowledge capture, and template drift control.
 
 **Use when:** the task is producing, reviewing, or governing legal artifacts: research memos, briefs, pleadings, contracts, demand letters, discovery plans, opinion letters, board memos, trial notebooks, compliance artifacts, or knowledge assets.
 

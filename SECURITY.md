@@ -12,7 +12,7 @@ Please report sensitive issues responsibly if you find:
 - Poisoned corpus content, unsafe instructions, or misleading source artifacts.
 - Licensing, attribution, or provenance concerns that should not be handled in a public thread.
 
-For ordinary typos, broken links, citation notes, or clarity improvements, use GitHub Issues instead.
+For ordinary typos, broken links, citation notes, or doctrinal clarity improvements, use GitHub Issues instead.
 
 ## Scope
 
@@ -27,7 +27,8 @@ Out of scope:
 
 - Vulnerabilities in GitHub itself.
 - Vulnerabilities in third-party model providers or RAG tools.
-- General macroeconomic, legal, financial, or investment advice disputes.
+- Requests for individualized legal advice, legal representation, or confidential attorney-client communications (this repository supplies educational legal-systems reasoning frameworks for AI/RAG use, not legal advice, and creates no attorney-client relationship).
+- General doctrinal, jurisprudential, or legal-policy disagreements that do not involve factual/citation errors, broken provenance, or corpus-hygiene hazards.
 - Runtime bugs in software not contained in this repository.
 
 ## Handling Expectations

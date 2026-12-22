@@ -4,16 +4,19 @@
     "subtitle": "The Legal Systems and Practice Architecture Canon",
     "description": "A model-facing Markdown knowledge canon for legal systems reasoning and AI/RAG use.",
     "slug": "legal-mastery",
-    "version": "1.0",
-    "date_released": "2026-06-28",
+    "version": "1.1",
+    "date_released": "2026-12-22",
+    "initial_release_date": "2026-06-28",
+    "doi": "10.5281/zenodo.21039250",
     "repository_full_name": "Stunspot/stunspots-guide-to-legal-mastery",
     "repository_url": "https://github.com/Stunspot/stunspots-guide-to-legal-mastery",
     "pages_url": "https://stunspot.github.io/stunspots-guide-to-legal-mastery/",
     "license": "Creative Commons Attribution 4.0 International",
+    "license_spdx": "CC-BY-4.0",
     "author": "Sam \"stunspot\" Walker / Collaborative Dynamics"
   },
   "directory_policy": {
-    "docs": "Navigation, GitHub Pages metadata, and usage guidance only.",
+    "docs": "Navigation, GitHub Pages metadata, brand assets, and usage guidance only.",
     "source_reports": "knowledge-packs/by-report/",
     "compiled_packs": "knowledge-packs/compiled-packs/",
     "omnibus": "knowledge-packs/omnibus/",
@@ -27,7 +30,7 @@
   },
   "source_authority_notes": [
     "Source reports are the canonical individual units.",
-    "Compiled packs and omnibus files are convenience formats.",
-    "MANIFEST.md preserves source-to-output mapping details."
+    "Compiled packs and omnibus files are deterministically compiled convenience formats.",
+    "MANIFEST.md preserves full repository inventory and source-to-output mapping details."
   ]
 }
