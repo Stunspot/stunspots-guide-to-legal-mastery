@@ -9,7 +9,7 @@
 
 ## Inherited Foundations
 
-Report L opens **Volume III** by binding every capability constructed in Volumes I and II (`A-LOM` through `K-CCP`) inside the **lawyer role-constraint architecture (`L-PRC`)**. Drawing directly on Report A's concept of the depersonalized *office*, Report G's privilege hygiene, and Report F's adversarial boundaries, Report L enforces client identity, conflicts screening, confidentiality vs. candor limits, withdrawal gates (ABA Formal Opinion 519), and non-delegable AI competence.
+Report L opens **Volume III** by binding every capability constructed in Volumes I and II (`A-LOM` through `K-CCP`) inside the **lawyer role-constraint architecture (`L-PRC`)**. Drawing directly on [Report A](../by-report/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md)'s concept of the depersonalized *office*, [Report G](../by-report/g-client-counseling-risk-governance-and-preventive-law.md)'s privilege hygiene, and [Report F](../by-report/f-litigation-strategy-advocacy-and-adversarial-control.md)'s adversarial boundaries, Report L enforces client identity, conflicts screening, confidentiality vs. candor limits, withdrawal gates (ABA Formal Opinion 519), and non-delegable AI competence.
 
 ## 1. Executive Orientation
 
@@ -417,7 +417,7 @@ Generative AI poses profound risks to ethical compliance because transformer mod
 
 ## 44. Corpus Integration Note
 
-This report contributes the core lawyer-constraint primitives to the compiled canon. It provides the **Lawyer Role Constraint Model**, the **Client Identity and Authority Framework**, the **Conflict Analysis Matrix**, the **Confidentiality / Privilege / Work Product Distinction Table**, the **Candor and Truthfulness Framework**, the **Withdrawal and No-Go Decision Framework**, the **Fee and Client Property Framework**, the **Malpractice / Discipline / Sanctions Distinction Map**, the **Moral Hazard Map**, and the **AI-Era Lawyer Competence Protocol**. These reusable primitives integrate seamlessly with the epistemic requirements of Report D (Candor/Proof), the adversarial mechanics of Report F (Litigation Conduct), the risk governance of Report G (Organizational Client Identity), and the private ordering limits of Report H (Preventing Fraudulent Transactions), creating a unified architecture of systemic restraint.
+This report contributes the core lawyer-constraint primitives to the compiled canon. It provides the **Lawyer Role Constraint Model**, the **Client Identity and Authority Framework**, the **Conflict Analysis Matrix**, the **Confidentiality / Privilege / Work Product Distinction Table**, the **Candor and Truthfulness Framework**, the **Withdrawal and No-Go Decision Framework**, the **Fee and Client Property Framework**, the **Malpractice / Discipline / Sanctions Distinction Map**, the **Moral Hazard Map**, and the **AI-Era Lawyer Competence Protocol**. These reusable primitives integrate seamlessly with the epistemic requirements of [Report D](../by-report/d-facts-evidence-proof-and-epistemic-burdens.md) (Candor/Proof), the adversarial mechanics of [Report F](../by-report/f-litigation-strategy-advocacy-and-adversarial-control.md) (Litigation Conduct), the risk governance of [Report G](../by-report/g-client-counseling-risk-governance-and-preventive-law.md) (Organizational Client Identity), and the private ordering limits of [Report H](../by-report/h-transactional-architecture-contract-design-and-private-ordering.md) (Preventing Fraudulent Transactions), creating a unified architecture of systemic restraint.
 
 ## 45. Key Takeaways
 
@@ -498,13 +498,13 @@ fields:
 ## Boundary Discipline
 
 - **What Report L Governs:** Attorney-client formation and entity identity (Rule 1.13), competence and AI supervision (Rules 1.1, 5.1, 5.3), conflicts of interest (Rules 1.7–1.10), confidentiality vs. tribunal candor (Rules 1.6, 3.3), withdrawal limits (Rule 1.16, ABA Formal Op. 519), fee/trust custody, anti-fracturing malpractice boundaries, and unauthorized practice of law (Rule 5.5).
-- **What Report L Delegates:** Corporate governance and dual-track compliance frameworks belong to Report G (`G-RGM`); systemic UPL/access-to-justice policy debates belong to Report M (`M-A2J`); and concrete QA checklists for filings belong to Report O (`O-QC`).
+- **What Report L Delegates:** Corporate governance and dual-track compliance frameworks belong to [Report G](../by-report/g-client-counseling-risk-governance-and-preventive-law.md) (`G-RGM`); systemic UPL/access-to-justice policy debates belong to [Report M](#m-power-inequality-access-to-justice-and-institutional-legitimacy) (`M-A2J`); and concrete QA checklists for filings belong to [Report O](../by-report/o-legal-research-writing-workflows-and-practice-artifacts.md) (`O-QC`).
 - **Non-Legal-Advice Boundary:** The ABA Model Rules are a template adopted with significant state-by-state variations (especially on Rule 1.6 exceptions, Rule 1.10 screening, and AI disclosure notices); always consult the governing state's adopted Rules of Professional Conduct and ethics opinions.
 
 ## Source Conflict and Debate Map
 
 - **Duty of Confidentiality (Rule 1.6) vs. Duty of Candor to the Tribunal (Rule 3.3):** When a client has offered material false evidence to a court, Rule 3.3(b)–(c) overrides Rule 1.6 confidentiality if remonstration and quiet withdrawal cannot undo the fraud—whereas outside tribunal fraud, ABA Formal Opinion 519 strictly shields client secrets during withdrawal motions.
-- **Consumer Protection (UPL Monopoly) vs. Access to Justice:** Strict Rule 5.5 unauthorized-practice enforcement protects litigants from incompetent or predatory non-lawyers, yet exacerbates severe civil representation gaps—spurring controlled regulatory sandboxes (Utah, Arizona) and supervised paraprofessional licensing debates (examined further in Report M).
+- **Consumer Protection (UPL Monopoly) vs. Access to Justice:** Strict Rule 5.5 unauthorized-practice enforcement protects litigants from incompetent or predatory non-lawyers, yet exacerbates severe civil representation gaps—spurring controlled regulatory sandboxes (Utah, Arizona) and supervised paraprofessional licensing debates (examined further in [Report M](#m-power-inequality-access-to-justice-and-institutional-legitimacy)).
 
 ## Doctrine Capsule
 
@@ -540,7 +540,7 @@ Report L provides the **ethical constraint engine (`L-PRC`)** that keeps every l
 
 ## Inherited Foundations
 
-Report M closes **Volume III** by stress-testing every formal doctrine in Volumes I–III against empirical field reality. Inheriting Report A's validity-vs.-efficacy split (`A-LOM`), Report E's procedural gateways (`E-POS`), Report I's administrative due process (`I-PPA`), Report K's plea-coercion pipeline (`K-CCP`), and Report L's UPL boundaries (`L-PRC`), Report M supplies the **access-to-justice and legitimacy audit (`M-A2J`)**—quantifying how resource asymmetry, repeat-player advantages, administrative burdens, and intersectional friction turn formal rights into paper promises.
+Report M closes **Volume III** by stress-testing every formal doctrine in Volumes I–III against empirical field reality. Inheriting [Report A](../by-report/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md)'s validity-vs.-efficacy split (`A-LOM`), [Report E](../by-report/e-procedure-remedies-and-forum-control.md)'s procedural gateways (`E-POS`), [Report I](../by-report/i-public-law-rights-enforcement-and-administrative-governance.md)'s administrative due process (`I-PPA`), [Report K](../by-report/k-criminal-law-punishment-and-state-coercion.md)'s plea-coercion pipeline (`K-CCP`), and [Report L](#l-professional-responsibility-fiduciary-duty-and-legal-ethics)'s UPL boundaries (`L-PRC`), Report M supplies the **access-to-justice and legitimacy audit (`M-A2J`)**—quantifying how resource asymmetry, repeat-player advantages, administrative burdens, and intersectional friction turn formal rights into paper promises.
 
 ## Executive Orientation
 
@@ -552,7 +552,7 @@ A legal system’s legitimacy depends not only on the correctness of its rules, 
 
 ## Prior-Report Context Map
 
-The analytical framework developed herein builds directly upon the conceptual foundation of Reports A through L without requiring their recapitulation. The understanding of sovereign power and legal reality established in Report A provides the baseline for assessing how authority is experienced by marginalized populations. The doctrinal architecture outlined in Report B is scrutinized here for its practical applicability. The epistemic burdens of proof detailed in Report D are contextualized against the reality of unequal fact-finding and credibility biases. Furthermore, the procedural and adversarial controls from Reports E and F, the private and public law systems from Reports H, I, and J, and the criminal coercion mechanisms from Report K are all reframed through the lens of resource scarcity and power asymmetry. Finally, the ethical obligations established in Report L are tested against the stark reality of chronic representation gaps.
+The analytical framework developed herein builds directly upon the conceptual foundation of Reports A through L without requiring their recapitulation. The understanding of sovereign power and legal reality established in [Report A](../by-report/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md) provides the baseline for assessing how authority is experienced by marginalized populations. The doctrinal architecture outlined in [Report B](../by-report/b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md) is scrutinized here for its practical applicability. The epistemic burdens of proof detailed in [Report D](../by-report/d-facts-evidence-proof-and-epistemic-burdens.md) are contextualized against the reality of unequal fact-finding and credibility biases. Furthermore, the procedural and adversarial controls from Reports E and F, the private and public law systems from Reports H, I, and J, and the criminal coercion mechanisms from [Report K](../by-report/k-criminal-law-punishment-and-state-coercion.md) are all reframed through the lens of resource scarcity and power asymmetry. Finally, the ethical obligations established in [Report L](#l-professional-responsibility-fiduciary-duty-and-legal-ethics) are tested against the stark reality of chronic representation gaps.
 
 ## The Governing Question
 
@@ -899,7 +899,7 @@ fields:
 ## Boundary Discipline
 
 - **What Report M Governs:** Law-in-action divergence, Galanter's repeat-player asymmetry, administrative burdens and bureaucratic disentitlement, civil representation gaps, plea/settlement coercion, credibility and intersectional bias frameworks, legitimacy debt, and access-oriented reform design.
-- **What Report M Delegates:** Formal legal ontology belongs to Report A (`A-LOM`); formal procedural due process doctrine belongs to Report I (`I-PPA`); criminal plea doctrine belongs to Report K (`K-CCP`); professional UPL rules belong to Report L (`L-PRC`); and plain-language form execution belongs to Report O (`O-LEX`).
+- **What Report M Delegates:** Formal legal ontology belongs to [Report A](../by-report/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md) (`A-LOM`); formal procedural due process doctrine belongs to [Report I](../by-report/i-public-law-rights-enforcement-and-administrative-governance.md) (`I-PPA`); criminal plea doctrine belongs to [Report K](../by-report/k-criminal-law-punishment-and-state-coercion.md) (`K-CCP`); professional UPL rules belong to [Report L](#l-professional-responsibility-fiduciary-duty-and-legal-ethics) (`L-PRC`); and plain-language form execution belongs to [Report O](../by-report/o-legal-research-writing-workflows-and-practice-artifacts.md) (`O-LEX`).
 - **Non-Legal-Advice Boundary:** Empirical access statistics (e.g., representation rates, plea rates, eviction default rates) vary substantially across states, counties, and years; verify local court empirical reports before citing local figures as universal national constants.
 
 ## Source Conflict and Debate Map

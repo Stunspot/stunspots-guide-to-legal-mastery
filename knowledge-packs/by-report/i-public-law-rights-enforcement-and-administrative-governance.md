@@ -1,12 +1,69 @@
+---
+type: Reference
+title: "I. Public Law, Rights Enforcement, and Administrative Governance"
+description: "Report I inherits Report A's sovereignty and office primitives (A-LOM), Report B's constitutional and administrative hierarchy (B-ALR), Report C's post-Loper Bright interpretive stack (C-IST), and Report E's jurisdictional and pos."
+tags:
+  - legal-mastery
+  - jurisprudence
+  - public
+  - law
+  - rights
+  - enforcement
+  - i-ppa
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-lom
+    resource: "/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md"
+    title: "A. Legal Reality, Sovereign Power, and Jurisprudential Foundations"
+  - id: canon-b-alr
+    resource: "/b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md"
+    title: "B. Sources of Law, Authority Hierarchies, and Doctrinal Architecture"
+  - id: canon-c-ist
+    resource: "/c-interpretation-legal-reasoning-and-argument-architecture.md"
+    title: "C. Interpretation, Legal Reasoning, and Argument Architecture"
+  - id: canon-d-epm
+    resource: "/d-facts-evidence-proof-and-epistemic-burdens.md"
+    title: "D. Facts, Evidence, Proof, and Epistemic Burdens"
+  - id: canon-e-pos
+    resource: "/e-procedure-remedies-and-forum-control.md"
+    title: "E. Procedure, Remedies, and Forum Control"
+  - id: canon-f-acm
+    resource: "/f-litigation-strategy-advocacy-and-adversarial-control.md"
+    title: "F. Litigation Strategy, Advocacy, and Adversarial Control"
+  - id: canon-g-coc
+    resource: "/g-client-counseling-risk-governance-and-preventive-law.md"
+    title: "G. Client Counseling, Risk Governance, and Preventive Law"
+  - id: canon-h-tda
+    resource: "/h-transactional-architecture-contract-design-and-private-ordering.md"
+    title: "H. Transactional Architecture, Contract Design, and Private Ordering"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039250"
+    title: "Stunspot's Guide to Legal Mastery (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report I (19 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Legal Mastery"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "I"
+x-cd-artifact-id: "I-PPA"
+x-cd-volume: "Volume 2. E-K — Core Operating Domains of Legal Practice"
+---
 # I. Public Law, Rights Enforcement, and Administrative Governance
 
 ## Inherited Foundations
 
-Report I inherits Report A's sovereignty and office primitives (`A-LOM`), Report B's constitutional and administrative hierarchy (`B-ALR`), Report C's post-*Loper Bright* interpretive stack (`C-IST`), and Report E's jurisdictional and post-*CASA* remedial architecture (`E-POS`). Report I operationalizes **public power architecture (`I-PPA`)**—governing constitutional constraints, administrative adjudication and rulemaking, rights enforcement, immunities, and judicial review.
+Report I inherits [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md)'s sovereignty and office primitives (`A-LOM`), [Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md)'s constitutional and administrative hierarchy (`B-ALR`), [Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md)'s post-*Loper Bright* interpretive stack (`C-IST`), and [Report E](./e-procedure-remedies-and-forum-control.md)'s jurisdictional and post-*CASA* remedial architecture (`E-POS`). Report I operationalizes **public power architecture (`I-PPA`)**—governing constitutional constraints, administrative adjudication and rulemaking, rights enforcement, immunities, and judicial review.
 
 ## Executive Orientation
 
-This report serves as the public-power, administrative-governance, and rights-enforcement layer of *The Legal Mastery Canon*, continuing *Volume 2: Core Operating Domains of Legal Practice*. Where the foundational volumes established the ontology of legal reality (Report A), the vertical and horizontal hierarchies of source authority (Report B), the methodology of interpreting text and constructing meaning (Report C), and the epistemic mechanics of translating reality into legally recognized proof (Report D), this volume transitions the canon from private ordering to the arena of public authority and state coercion.
+This report serves as the public-power, administrative-governance, and rights-enforcement layer of *The Legal Mastery Canon*, continuing *Volume 2: Core Operating Domains of Legal Practice*. Where the foundational volumes established the ontology of legal reality ([Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md)), the vertical and horizontal hierarchies of source authority ([Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md)), the methodology of interpreting text and constructing meaning ([Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md)), and the epistemic mechanics of translating reality into legally recognized proof ([Report D](./d-facts-evidence-proof-and-epistemic-burdens.md)), this volume transitions the canon from private ordering to the arena of public authority and state coercion.
 
 Public law is not courthouse bookkeeping or a collection of constitutional slogans; it is the structural framework that governs how sovereign power is constituted, allocated, constrained, exercised, supervised, and remedied. For constitutional lawyers, administrative litigators, government counsel, regulatory compliance officers, and legal AI architects, this document establishes a defense against the single most catastrophic failure mode in modern legal work: the conceptual collapse of public-law rhetoric, constitutional slogans, agency guidance, statutory authority, rights claims, judicial review, and political legitimacy into an undifferentiated grey procedural soup. By treating public law as the discipline of lawful coercion, this report provides a disciplined method for analyzing the mechanics of state power.
 
@@ -20,14 +77,14 @@ The ultimate strength of a public-law position is determined by the operator's c
 
 This report directly inherits, operationalizes, and builds upon the conceptual primitives established in the preceding volumes of this canon:
 
-- **Foundations of Legal Reality (Report A)**: Operationalizes the autopoietic nature of the legal system, which processes all external social, political, and economic conflicts strictly through the binary code of legal/illegal. It builds upon Hohfeldian jural relations—specifically mapping how second-order capacities (powers and liabilities) are structured to alter or insulate first-order claim-rights and duties when the state projects coercive power.
-- **Doctrinal Hierarchies (Report B)**: Relies upon the multidimensional authority lattice, vertical and horizontal supremacy, and the strict distinction between binding primary authority and non-binding agency guidance.
-- **Argument Architecture (Report C)**: Implements the ten-gate Interpretive Stack, level-of-generality discipline, and the post-*Loper Bright* and *Skidmore* administrative law frameworks to assess how courts will interpret ambiguous statutory and regulatory texts.
-- **Epistemic Pipelines (Report D)**: Utilizes the rules of admissibility, credibility, and weight to evaluate factual uncertainty in administrative records, managing the risk of error through the structural allocation of burdens.
-- **Procedural Adjudication (Report E)**: Utilizes the standing, venue, and forum gateway matrices to evaluate how prospective public-law challenges can be insulated from hostile dockets.
-- **Litigation Strategy (Report F)**: Inherits the strategic pricing of disputes and the mathematical expected value formula to calibrate settlement and litigation leverage under conditions of public accountability.
-- **Risk Governance (Report G)**: Inherits the risk classification taxonomies, decision ownership models, and crisis response protocols to govern organizational actions under regulatory exposure.
-- **Transactional Architecture (Report H)**: Operationalizes private-ordering limits, ensuring that public procurement and spending conditions are treated as private instruments embedded within public-law constraints.
+- **Foundations of Legal Reality ([Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md))**: Operationalizes the autopoietic nature of the legal system, which processes all external social, political, and economic conflicts strictly through the binary code of legal/illegal. It builds upon Hohfeldian jural relations—specifically mapping how second-order capacities (powers and liabilities) are structured to alter or insulate first-order claim-rights and duties when the state projects coercive power.
+- **Doctrinal Hierarchies ([Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md))**: Relies upon the multidimensional authority lattice, vertical and horizontal supremacy, and the strict distinction between binding primary authority and non-binding agency guidance.
+- **Argument Architecture ([Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md))**: Implements the ten-gate Interpretive Stack, level-of-generality discipline, and the post-*Loper Bright* and *Skidmore* administrative law frameworks to assess how courts will interpret ambiguous statutory and regulatory texts.
+- **Epistemic Pipelines ([Report D](./d-facts-evidence-proof-and-epistemic-burdens.md))**: Utilizes the rules of admissibility, credibility, and weight to evaluate factual uncertainty in administrative records, managing the risk of error through the structural allocation of burdens.
+- **Procedural Adjudication ([Report E](./e-procedure-remedies-and-forum-control.md))**: Utilizes the standing, venue, and forum gateway matrices to evaluate how prospective public-law challenges can be insulated from hostile dockets.
+- **Litigation Strategy ([Report F](./f-litigation-strategy-advocacy-and-adversarial-control.md))**: Inherits the strategic pricing of disputes and the mathematical expected value formula to calibrate settlement and litigation leverage under conditions of public accountability.
+- **Risk Governance ([Report G](./g-client-counseling-risk-governance-and-preventive-law.md))**: Inherits the risk classification taxonomies, decision ownership models, and crisis response protocols to govern organizational actions under regulatory exposure.
+- **Transactional Architecture ([Report H](./h-transactional-architecture-contract-design-and-private-ordering.md))**: Operationalizes private-ordering limits, ensuring that public procurement and spending conditions are treated as private instruments embedded within public-law constraints.
 
 These inherited frameworks constrain all strategic maneuvers. A public-law strategy that ignores standards of review, breaches choice-of-law boundaries, or fails to satisfy admissibility gates is structurally defective, regardless of its rhetorical ambition.
 
@@ -611,7 +668,7 @@ To prevent the catastrophic failures of legal reasoning documented in modern cas
 
 ## Corpus Integration Note
 
-This report completes the operational domain of *The Legal Mastery Canon*, serving as the public-power, administrative-governance, and rights-enforcement layer that unifies all prior reports. It directly inherits the ontological and Hohfeldian primitives of Report A, the authority resolution logic of Report B, the ten-gate Interpretive Stack of Report C, the epistemic pipeline of Report D, the procedural OS of Report E, the strategic pricing and expected value models of Report F, the risk governance and decision ownership frameworks of Report G, and the private-ordering limits of Report H.
+This report completes the operational domain of *The Legal Mastery Canon*, serving as the public-power, administrative-governance, and rights-enforcement layer that unifies all prior reports. It directly inherits the ontological and Hohfeldian primitives of [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md), the authority resolution logic of [Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md), the ten-gate Interpretive Stack of [Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md), the epistemic pipeline of [Report D](./d-facts-evidence-proof-and-epistemic-burdens.md), the procedural OS of [Report E](./e-procedure-remedies-and-forum-control.md), the strategic pricing and expected value models of [Report F](./f-litigation-strategy-advocacy-and-adversarial-control.md), the risk governance and decision ownership frameworks of [Report G](./g-client-counseling-risk-governance-and-preventive-law.md), and the private-ordering limits of [Report H](./h-transactional-architecture-contract-design-and-private-ordering.md).
 
 In turn, this report contributes key public-law primitives—including the fourteen-layer Public Power Architecture Model, the Government Actor Map, the Rights Enforcement Framework, the Due Process Decision Framework, the Equal Protection / Classification Framework, the Rulemaking and Guidance Distinction Table, the Enforcement Discretion Framework, the Judicial Review Framework, the Public-Law Remedies Matrix, the Algorithmic Due Process safeguards, and the LLM Public Law Discipline heuristics. By integrating these prospective design and defensive litigation tools with the broader canon, this document establishes a comprehensive, system-preserving architecture of legal intelligence.
 
@@ -728,7 +785,7 @@ fields:
 ## Boundary Discipline
 
 - **What Report I Governs:** Constitutional structure, federalism and preemption, separation of powers, presidential removal and emergency-tariff limits, APA rulemaking/adjudication/review, procedural due process, equal protection, First Amendment, RFRA/RLUIPA/§ 1983 rights enforcement, algorithmic public governance, and public-law remedies.
-- **What Report I Delegates:** Pure private-law tort, property, and contract obligations belong to Reports H and J (`H-TDA`, `J-PLO`); criminal investigation, prosecution, and punishment belong to Report K (`K-CCP`); and structural access-to-justice gaps belong to Report M (`M-A2J`).
+- **What Report I Delegates:** Pure private-law tort, property, and contract obligations belong to Reports H and J (`H-TDA`, `J-PLO`); criminal investigation, prosecution, and punishment belong to [Report K](./k-criminal-law-punishment-and-state-coercion.md) (`K-CCP`); and structural access-to-justice gaps belong to [Report M](./m-power-inequality-access-to-justice-and-institutional-legitimacy.md) (`M-A2J`).
 - **Non-Legal-Advice Boundary:** Public-law doctrine shifted dramatically across the 2024–2026 Supreme Court terms; always verify subsequent circuit applications and emergency-docket rulings before relying on transitional administrative doctrines.
 
 ## Source Conflict and Debate Map

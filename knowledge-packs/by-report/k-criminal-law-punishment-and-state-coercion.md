@@ -1,8 +1,53 @@
+---
+type: Reference
+title: "K. Criminal Law, Punishment, and State Coercion"
+description: "Report K completes Volume II by specializing Report A's monopoly of coercive force and principle of legality (A-LOM), Report C's strict statutory construction and lenity discipline (C-IST), Report D's beyond-a-reasonable-doubt pro."
+tags:
+  - legal-mastery
+  - jurisprudence
+  - criminal
+  - law
+  - punishment
+  - state
+  - k-ccp
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-lom
+    resource: "/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md"
+    title: "A. Legal Reality, Sovereign Power, and Jurisprudential Foundations"
+  - id: canon-c-ist
+    resource: "/c-interpretation-legal-reasoning-and-argument-architecture.md"
+    title: "C. Interpretation, Legal Reasoning, and Argument Architecture"
+  - id: canon-d-epm
+    resource: "/d-facts-evidence-proof-and-epistemic-burdens.md"
+    title: "D. Facts, Evidence, Proof, and Epistemic Burdens"
+  - id: canon-i-ppa
+    resource: "/i-public-law-rights-enforcement-and-administrative-governance.md"
+    title: "I. Public Law, Rights Enforcement, and Administrative Governance"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039250"
+    title: "Stunspot's Guide to Legal Mastery (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report K (15 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Legal Mastery"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "K"
+x-cd-artifact-id: "K-CCP"
+x-cd-volume: "Volume 2. E-K — Core Operating Domains of Legal Practice"
+---
 # K. Criminal Law, Punishment, and State Coercion
 
 ## Inherited Foundations
 
-Report K completes **Volume II** by specializing Report A's monopoly of coercive force and principle of legality (`A-LOM`), Report C's strict statutory construction and lenity discipline (`C-IST`), Report D's beyond-a-reasonable-doubt proof and *Brady*/*Giglio* mandates (`D-EPM`), and Report I's constitutional restraints (`I-PPA`) into the **17-layer criminal coercion pipeline (`K-CCP`)**—from investigation and Fourth/Fifth/Sixth Amendment suppression through plea bargaining, sentencing, and collateral consequences.
+Report K completes **Volume II** by specializing [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md)'s monopoly of coercive force and principle of legality (`A-LOM`), [Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md)'s strict statutory construction and lenity discipline (`C-IST`), [Report D](./d-facts-evidence-proof-and-epistemic-burdens.md)'s beyond-a-reasonable-doubt proof and *Brady*/*Giglio* mandates (`D-EPM`), and [Report I](./i-public-law-rights-enforcement-and-administrative-governance.md)'s constitutional restraints (`I-PPA`) into the **17-layer criminal coercion pipeline (`K-CCP`)**—from investigation and Fourth/Fifth/Sixth Amendment suppression through plea bargaining, sentencing, and collateral consequences.
 
 ## Criminal Law as State Coercion and Public Condemnation
 
@@ -695,7 +740,7 @@ fields:
 ## Boundary Discipline
 
 - **What Report K Governs:** Criminal legality and *mens rea*, Fourth/Fifth/Sixth Amendment investigative and trial safeguards, *Chatrie* digital-search suppression, *Brady*/*Giglio* enforcement, plea bargaining, *Apprendi*/*Alleyne*/*Southern Union* sentencing limits, corporate criminal exposure, and collateral consequences.
-- **What Report K Delegates:** Civil regulatory penalties and Article III/Seventh Amendment administrative adjudication belong to Report I (`I-PPA`); civil-discovery rules belong to Reports D–F (`D-EPM`, `E-POS`, `F-ACM`); defense counsel's ethical boundaries belong to Report L (`L-PRC`); and systemic resource disparities in indigent defense belong to Report M (`M-A2J`).
+- **What Report K Delegates:** Civil regulatory penalties and Article III/Seventh Amendment administrative adjudication belong to [Report I](./i-public-law-rights-enforcement-and-administrative-governance.md) (`I-PPA`); civil-discovery rules belong to Reports D–F (`D-EPM`, `E-POS`, `F-ACM`); defense counsel's ethical boundaries belong to [Report L](./l-professional-responsibility-fiduciary-duty-and-legal-ethics.md) (`L-PRC`); and systemic resource disparities in indigent defense belong to [Report M](./m-power-inequality-access-to-justice-and-institutional-legitimacy.md) (`M-A2J`).
 - **Non-Legal-Advice Boundary:** Criminal exposure carries immediate liberty, privilege, and Fifth Amendment self-incrimination stakes; never treat analytical discussion as criminal defense counsel.
 
 ## Source Conflict and Debate Map

@@ -1,8 +1,8 @@
 # Manifest — Stunspot's Guide to Legal Mastery
 
-Updated: 2026-12-22  
-Release version: 1.1  
-Release date: 2026-12-22  
+Updated: 2026-12-24  
+Release version: 1.2  
+Release date: 2026-12-24  
 Initial release date: 2026-06-28  
 License: Creative Commons Attribution 4.0 International (CC BY 4.0)  
 Repository: `Stunspot/stunspots-guide-to-legal-mastery`
@@ -146,3 +146,9 @@ This manifest is the repository's canonical file and corpus map. It preserves so
 ## Source Directory Policy
 
 Local build source directory omitted from public release. Source filenames, Canon IDs, and generated repository paths are preserved in this manifest.
+
+## OKF v0.3 Bundle Metadata & Build Tooling (`v1.2`)
+
+- `knowledge-packs/by-report/index.md` — OKF v0.3 bundle root metadata (`okf_version: "0.3"`, `license: CC-BY-4.0`) and catalog (`5 KB`)
+- `knowledge-packs/by-report/log.md` — OKF chronological update log (`1 KB`, no frontmatter)
+- `scripts/build_and_verify.py` — deterministic pack compiler and parity/OKF verifier (`--build` / `--check`)

@@ -1,8 +1,56 @@
+---
+type: Reference
+title: "F. Litigation Strategy, Advocacy, and Adversarial Control"
+description: "Report F builds directly atop Reports A–E (A-LOM, B-ALR, C-IST, D-EPM, E-POS)."
+tags:
+  - legal-mastery
+  - jurisprudence
+  - litigation
+  - strategy
+  - advocacy
+  - adversarial
+  - f-acm
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-lom
+    resource: "/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md"
+    title: "A. Legal Reality, Sovereign Power, and Jurisprudential Foundations"
+  - id: canon-b-alr
+    resource: "/b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md"
+    title: "B. Sources of Law, Authority Hierarchies, and Doctrinal Architecture"
+  - id: canon-c-ist
+    resource: "/c-interpretation-legal-reasoning-and-argument-architecture.md"
+    title: "C. Interpretation, Legal Reasoning, and Argument Architecture"
+  - id: canon-d-epm
+    resource: "/d-facts-evidence-proof-and-epistemic-burdens.md"
+    title: "D. Facts, Evidence, Proof, and Epistemic Burdens"
+  - id: canon-e-pos
+    resource: "/e-procedure-remedies-and-forum-control.md"
+    title: "E. Procedure, Remedies, and Forum Control"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039250"
+    title: "Stunspot's Guide to Legal Mastery (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report F (12 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Legal Mastery"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "F"
+x-cd-artifact-id: "F-ACM"
+x-cd-volume: "Volume 2. E-K — Core Operating Domains of Legal Practice"
+---
 # F. Litigation Strategy, Advocacy, and Adversarial Control
 
 ## Inherited Foundations
 
-Report F builds directly atop Reports A–E (`A-LOM`, `B-ALR`, `C-IST`, `D-EPM`, `E-POS`). Where Report E maps the static procedural rules and remedial boundaries of the court, Report F governs **dynamic adversarial control (`F-ACM`)**—translating legal merits and admissible evidence into sequenced motions, witness control, expected-value settlement leverage, trial narrative, and appellate preservation.
+Report F builds directly atop Reports A–E (`A-LOM`, `B-ALR`, `C-IST`, `D-EPM`, `E-POS`). Where [Report E](./e-procedure-remedies-and-forum-control.md) maps the static procedural rules and remedial boundaries of the court, Report F governs **dynamic adversarial control (`F-ACM`)**—translating legal merits and admissible evidence into sequenced motions, witness control, expected-value settlement leverage, trial narrative, and appellate preservation.
 
 ## Executive Orientation
 
@@ -805,7 +853,7 @@ fields:
 ## Boundary Discipline
 
 - **What Report F Governs:** Integrated case theory, merits-to-strategy translation, witness control and deposition/cross-examination execution, motion sequencing, settlement expected-value modeling, trial persuasion, and appellate error preservation.
-- **What Report F Delegates:** Threshold jurisdictional and remedial rules belong to Report E (`E-POS`); preventive pre-dispute risk counseling belongs to Report G (`G-COC`/`G-RGM`); ethical duties of candor and client authority belong to Report L (`L-PRC`); and autopsy of broken litigation strategies belongs to Report N (`N-LMD`).
+- **What Report F Delegates:** Threshold jurisdictional and remedial rules belong to [Report E](./e-procedure-remedies-and-forum-control.md) (`E-POS`); preventive pre-dispute risk counseling belongs to [Report G](./g-client-counseling-risk-governance-and-preventive-law.md) (`G-COC`/`G-RGM`); ethical duties of candor and client authority belong to [Report L](./l-professional-responsibility-fiduciary-duty-and-legal-ethics.md) (`L-PRC`); and autopsy of broken litigation strategies belongs to [Report N](./n-legal-failure-modes-case-pathology-and-diagnostic-repair.md) (`N-LMD`).
 - **Non-Legal-Advice Boundary:** Litigation probabilities and settlement ranges are illustrative analytical structures, never actuarial guarantees of court outcomes.
 
 ## Source Conflict and Debate Map

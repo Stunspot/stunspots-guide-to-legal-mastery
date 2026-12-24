@@ -7,7 +7,8 @@
 **The Legal Systems and Practice Architecture Canon**  
 *A model-facing field manual for authority, interpretation, proof, procedure, strategy, private ordering, ethics, legal failure diagnosis, and legal execution.*
 
-![Status](https://img.shields.io/badge/status-v1.1_release-darkgreen)
+![Status](https://img.shields.io/badge/status-v1.2_release-darkgreen)
+![OKF](https://img.shields.io/badge/OKF-v0.3_conformant-teal)
 ![Source Reports](https://img.shields.io/badge/source_reports-15-blue)
 ![Compiled Packs](https://img.shields.io/badge/compiled_packs-4-blueviolet)
 ![Omnibus](https://img.shields.io/badge/omnibus-1-teal)
@@ -60,7 +61,7 @@ The public `docs/` directory is the navigation and guidance layer. The canonical
 Pick whichever route fits your setup:
 
 - **No Git required (recommended for most users):** Download the release ZIP from [Latest Release](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/releases/latest) and extract `knowledge-packs/`.
-- **Download individual Markdown files:** Open [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) (4 volume bundles, `160–792 KB` each) or [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) (15 individual reports, `55–144 KB` each) and download only the `.md` files you need.
+- **Download individual Markdown files:** Open [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) (4 volume bundles, `162–798 KB` each) or [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) (15 individual reports, `57–148 KB` each) and download only the `.md` files you need.
 - **Clone with Git:**
 
 ```bash
@@ -69,7 +70,7 @@ git clone https://github.com/Stunspot/stunspots-guide-to-legal-mastery.git
 
 ### 2. Upload the smallest useful pack
 
-For most AI workspaces, start with the 4 compiled packs (`1.46 MB` total). **Size check before uploading:** Vol. 2 (`E`–`K`) is **`792 KB`**. If your workspace enforces a tight per-file cap or truncates large Markdown uploads, load Vol. 1 (`337 KB`) and Vol. 4 (`204 KB`) plus only the specific domain reports you need from `knowledge-packs/by-report/` (`55–144 KB` each).
+For most AI workspaces, start with the 4 compiled packs (`1.48 MB` total). **Size check before uploading:** Vol. 2 (`E`–`K`) is **`798 KB`**. If your workspace enforces a tight per-file cap or truncates large Markdown uploads, load Vol. 1 (`348 KB`) and Vol. 4 (`209 KB`) plus only the specific domain reports you need from `knowledge-packs/by-report/` (`57–148 KB` each).
 
 Never paste confidential or privileged client facts into consumer AI workspaces without checking your platform's retention, training, and privilege terms first.
 
@@ -90,7 +91,7 @@ Ask your configured workspace:
 
 ### 5. Quick Recovery
 
-- **Upload rejected or silently truncated:** Step down **Omnibus (`1.46 MB`) → Compiled Packs (`160–792 KB`) → Individual Reports (`55–144 KB`)**. Because **Vol. 2 (`E`–`K`) is `792 KB`**, replace Vol. 2 with the exact single-topic files needed from [`knowledge-packs/by-report/`](./knowledge-packs/by-report/).
+- **Upload rejected or silently truncated:** Step down **Omnibus (`1.48 MB`) → Compiled Packs (`162–798 KB`) → Individual Reports (`57–148 KB`)**. Because **Vol. 2 (`E`–`K`) is `798 KB`**, replace Vol. 2 with the exact single-topic files needed from [`knowledge-packs/by-report/`](./knowledge-packs/by-report/).
 - **Model ignores the canon or gives generic legal prose:** Narrow the uploaded files to the 1–3 relevant reports, explicitly name the Report letter and Canon ID (for example, `Report H / H-TDA` or `Report D / D-EPM`), and restate the Starter Instruction.
 - **Output turns into bloated legal bureaucracy:** Instruct the model to enforce Report O's Anti-Bureaucracy Rule—keep Tier 1 hooks silent and fire only the 1–3 Tier 2/Tier 3 lenses earned by the prompt.
 
@@ -102,9 +103,9 @@ Reports under [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) are t
 
 | Layer | Files | Verified Size | Location | Purpose |
 |---|---:|---|---|---|
-| Source reports | 15 | 1.46 MB total (`55–144 KB` each) | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | Canonical individual report units. Best for selective retrieval, tight upload caps, citation, inspection, and editing. |
-| Compiled packs | 4 | 1.46 MB total (Vol. 1: `337 KB`, Vol. 2: `792 KB`, Vol. 3: `160 KB`, Vol. 4: `204 KB`) | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | Grouped upload packs by major volume. Recommended default when your workspace accepts a `792 KB` Markdown file. |
-| Omnibus | 1 | `1.46 MB` | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | Whole-corpus bundle for long-context systems, local archive, and full-canon import. |
+| Source reports | 15 | 1.48 MB total (`57–148 KB` each) | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | Canonical individual report units. Best for selective retrieval, tight upload caps, citation, inspection, and editing. |
+| Compiled packs | 4 | 1.48 MB total (Vol. 1: `348 KB`, Vol. 2: `798 KB`, Vol. 3: `162 KB`, Vol. 4: `209 KB`) | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | Grouped upload packs by major volume. Recommended default when your workspace accepts a `798 KB` Markdown file. |
+| Omnibus | 1 | `1.48 MB` | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | Whole-corpus bundle for long-context systems, local archive, and full-canon import. |
 | Documentation | 4 public guide pages | Navigation only | [`docs/`](./docs/) | Site landing page, canon map, usage guide, and pack guide. |
 
 Most users should start with the **compiled packs** (or swap Vol. 2 for individual reports from `by-report/` if a workspace limits single-file size). See [Knowledge Packs](./docs/knowledge-packs.md) for per-report sizes and selection trade-offs.
@@ -115,7 +116,7 @@ Most users should start with the **compiled packs** (or swap Vol. 2 for individu
 
 The canon is organized across **15 reports**, **4 compiled volumes**, and **17 unified operational artifacts (`A-LOM` through `O-QC`)** routed by Report O.
 
-### Volume 1 — A-D: Foundations of Law, Authority, and Judgment (`337 KB`)
+### Volume 1 — A-D: Foundations of Law, Authority, and Judgment (`348 KB`)
 
 This volume establishes the legal system as a layered architecture of power, authority, source hierarchy, interpretation, and proof.
 
@@ -124,7 +125,7 @@ This volume establishes the legal system as a layered architecture of power, aut
 - **C. Interpretation, Legal Reasoning, and Argument Architecture (`C-IST`)** — builds the interpretive stack for constructing meanings that courts, agencies, arbitrators, drafters, and other legal decision-makers can legitimately adopt.
 - **D. Facts, Evidence, Proof, and Epistemic Burdens (`D-EPM`)** — explains how law converts raw events into admissible, credible, burden-satisfying proof through formal twelve-layer epistemic gates.
 
-### Volume 2 — E-K: Core Operating Domains of Legal Practice (`792 KB`)
+### Volume 2 — E-K: Core Operating Domains of Legal Practice (`798 KB`)
 
 This volume moves from foundations into the main operating fields of legal action: procedure, advocacy, counseling, transactions, public law, private law, and criminal law.
 
@@ -136,14 +137,14 @@ This volume moves from foundations into the main operating fields of legal actio
 - **J. Private Law, Civil Obligation, and Liability Systems (`J-PLO`)** — organizes tort and comparative delict, property, marital regimes, fiduciary waivers, restitution, civil liability, and insurance defense allocation.
 - **K. Criminal Law, Punishment, and State Coercion (`K-CCP`)** — maps offenses, culpability, prosecution, defense, digital-search suppression, sentencing, public coercion, and collateral consequences.
 
-### Volume 3 — L-M: Constraint, Specialization, and Legitimacy Layers (`160 KB`)
+### Volume 3 — L-M: Constraint, Specialization, and Legitimacy Layers (`162 KB`)
 
 This volume constrains legal power with professional responsibility, fiduciary duty, access, legitimacy, and institutional trust.
 
 - **L. Professional Responsibility, Fiduciary Duty, and Legal Ethics (`L-PRC`)** — defines the internal restraint system that keeps legal expertise from becoming conflict, confidentiality collapse, AI negligence, or procedural vandalism.
 - **M. Power, Inequality, Access to Justice, and Institutional Legitimacy (`M-A2J`)** — examines how resources, repeat-player advantages, procedural and administrative burdens, intersectional friction, and institutional legitimacy shape law in action.
 
-### Volume 4 — N-O: Diagnosis, Failure Modes, and Execution Systems (`204 KB`)
+### Volume 4 — N-O: Diagnosis, Failure Modes, and Execution Systems (`209 KB`)
 
 This volume converts the canon into diagnostic and operational practice.
 
@@ -245,8 +246,8 @@ Recommended operating rules:
 
 This canon was constructed through AI-assisted Deep Research synthesis using GPT and Gemini Deep Research, followed by a **v1.1** doctrinal reconciliation, citation audit, and deterministic pack-compilation pass. That method enables broad cross-domain synthesis; it does not make every statement current, exhaustive, or controlling in a given jurisdiction.
 
-- **What `v1.1` guarantees:** All 15 planned source reports (`A`–`O`), 17 unified Canon artifacts (`A-LOM`–`O-QC`), 4 deterministically compiled volume packs, 1 complete omnibus, manifests, and public navigation files are present, structurally aligned, and verified for verbatim pack parity and LF line-ending hygiene.
-- **What `v1.1` does not claim:** It is not a claim of independently verified comprehensive legal accuracy, benchmarked model lift, jurisdictional completeness, or fitness for any specific filing, contract, or dispute.
+- **What `v1.2` guarantees:** All 15 planned source reports (`A`–`O`), 17 unified Canon artifacts (`A-LOM`–`O-QC`), 4 deterministically compiled volume packs, 1 complete omnibus, manifests, and public navigation files are present, structurally aligned, and verified for verbatim pack parity and LF line-ending hygiene.
+- **What `v1.2` does not claim:** It is not a claim of independently verified comprehensive legal accuracy, benchmarked model lift, jurisdictional completeness, or fitness for any specific filing, contract, or dispute.
 - **Reality wins:** If current primary authority, citator treatment, amended statutes or rules, local court orders, or observed institutional practice conflict with the canon, current primary law wins and the canon should be corrected.
 - **Non-advice boundary:** *Stunspot's Guide to Legal Mastery* is **not legal advice**, creates **no attorney-client relationship**, and is **never a live-law oracle**. Before relying on any legal conclusion or drafting work product, verify current statutes, regulations, controlling precedent, citator/negative treatment, local rules, procedural deadlines, and consult qualified licensed counsel in the governing jurisdiction.
 
@@ -256,8 +257,12 @@ If you find an error, stale citation, or source-quality gap, please [open a corr
 
 ## Citation, License, and Support
 
-- **Release:** Version **1.1** (2026-12-22; initial v1.0 release: 2026-06-28) · [Latest Release](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/releases/latest) · [Release Status](./STATUS.md) · [Manifest](./MANIFEST.md)
+- **Release:** Version **1.2** (2026-12-24, OKF v0.3; v1.1 reconciliation: 2026-12-22; initial v1.0 release: 2026-06-28) · [Latest Release](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/releases/latest) · [Release Status](./STATUS.md) · [Manifest](./MANIFEST.md)
 - **Author:** **Sam "stunspot" Walker / Collaborative Dynamics**
 - **DOI and Archive:** [10.5281/zenodo.21039250](https://doi.org/10.5281/zenodo.21039250) · [Citation metadata (`CITATION.cff`)](./CITATION.cff)
 - **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE.md). Commercial use is allowed with attribution; do not imply endorsement by Sam "stunspot" Walker / Collaborative Dynamics. Provided as-is for educational, research, design, AI/RAG, and reference use.
 - **Project Links and Governance:** [GitHub repository](https://github.com/Stunspot/stunspots-guide-to-legal-mastery) · [GitHub Pages site](https://stunspot.github.io/stunspots-guide-to-legal-mastery/) · [Support](./SUPPORT.md) · [Security](./SECURITY.md) · [Contributing](./CONTRIBUTING.md)
+
+## OKF v0.3 Agent Bundle
+
+`knowledge-packs/by-report/` is a self-contained **Open Knowledge Format (OKF) v0.3** knowledge bundle (`index.md`, `log.md`, and canonical source reports tagged `Reference` and `Playbook`). Compiled packs and the omnibus remain outside the bundle root and are deterministically generated via `scripts/build_and_verify.py`.

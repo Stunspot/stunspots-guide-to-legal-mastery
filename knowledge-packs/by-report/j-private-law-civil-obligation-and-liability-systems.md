@@ -1,8 +1,56 @@
+---
+type: Reference
+title: "J. Private Law, Civil Obligation, and Liability Systems"
+description: "Report J inherits Report A's Hohfeldian claim-rights, duties, and liabilities (A-LOM), Report B's common-law and statutory hierarchy (B-ALR), Report D's causation and proof gates (D-EPM), Report E's remedial architecture (E-POS)."
+tags:
+  - legal-mastery
+  - jurisprudence
+  - private
+  - law
+  - civil
+  - obligation
+  - j-plo
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-lom
+    resource: "/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md"
+    title: "A. Legal Reality, Sovereign Power, and Jurisprudential Foundations"
+  - id: canon-b-alr
+    resource: "/b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md"
+    title: "B. Sources of Law, Authority Hierarchies, and Doctrinal Architecture"
+  - id: canon-d-epm
+    resource: "/d-facts-evidence-proof-and-epistemic-burdens.md"
+    title: "D. Facts, Evidence, Proof, and Epistemic Burdens"
+  - id: canon-e-pos
+    resource: "/e-procedure-remedies-and-forum-control.md"
+    title: "E. Procedure, Remedies, and Forum Control"
+  - id: canon-h-tda
+    resource: "/h-transactional-architecture-contract-design-and-private-ordering.md"
+    title: "H. Transactional Architecture, Contract Design, and Private Ordering"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039250"
+    title: "Stunspot's Guide to Legal Mastery (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report J (11 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Legal Mastery"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "J"
+x-cd-artifact-id: "J-PLO"
+x-cd-volume: "Volume 2. E-K — Core Operating Domains of Legal Practice"
+---
 # J. Private Law, Civil Obligation, and Liability Systems
 
 ## Inherited Foundations
 
-Report J inherits Report A's Hohfeldian claim-rights, duties, and liabilities (`A-LOM`), Report B's common-law and statutory hierarchy (`B-ALR`), Report D's causation and proof gates (`D-EPM`), Report E's remedial architecture (`E-POS`), and Report H's contractual ordering boundaries (`H-TDA`). Where Report H focuses on voluntary transactional design, Report J maps the broader **private-law obligation and liability universe (`J-PLO`)**—torts and comparative delict, AI/product liability, property and subsurface rights, family property regimes, fiduciary duties and Delaware LLC waivers, unjust enrichment and restitution, and insurance defense allocation.
+Report J inherits [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md)'s Hohfeldian claim-rights, duties, and liabilities (`A-LOM`), [Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md)'s common-law and statutory hierarchy (`B-ALR`), [Report D](./d-facts-evidence-proof-and-epistemic-burdens.md)'s causation and proof gates (`D-EPM`), [Report E](./e-procedure-remedies-and-forum-control.md)'s remedial architecture (`E-POS`), and [Report H](./h-transactional-architecture-contract-design-and-private-ordering.md)'s contractual ordering boundaries (`H-TDA`). Where [Report H](./h-transactional-architecture-contract-design-and-private-ordering.md) focuses on voluntary transactional design, Report J maps the broader **private-law obligation and liability universe (`J-PLO`)**—torts and comparative delict, AI/product liability, property and subsurface rights, family property regimes, fiduciary duties and Delaware LLC waivers, unjust enrichment and restitution, and insurance defense allocation.
 
 ## I. Architectural Taxonomy of Private Law and Hohfeldian Relations
 
@@ -303,7 +351,7 @@ fields:
 ## Boundary Discipline
 
 - **What Report J Governs:** Non-contractual tort and comparative delict systems, emerging AI/software product liability, real/subsurface/pore-space property rights, marital property regimes, fiduciary vs. contractual entity governance, unjust enrichment and restitution, and liability insurance defense/indemnity allocation.
-- **What Report J Delegates:** Voluntary commercial contract drafting belongs to Report H (`H-TDA`); constitutional state-action and public regulatory duties belong to Report I (`I-PPA`); criminal culpability and state punishment belong to Report K (`K-CCP`); and professional malpractice ethics belong to Report L (`L-PRC`).
+- **What Report J Delegates:** Voluntary commercial contract drafting belongs to [Report H](./h-transactional-architecture-contract-design-and-private-ordering.md) (`H-TDA`); constitutional state-action and public regulatory duties belong to [Report I](./i-public-law-rights-enforcement-and-administrative-governance.md) (`I-PPA`); criminal culpability and state punishment belong to [Report K](./k-criminal-law-punishment-and-state-coercion.md) (`K-CCP`); and professional malpractice ethics belong to [Report L](./l-professional-responsibility-fiduciary-duty-and-legal-ethics.md) (`L-PRC`).
 - **Non-Legal-Advice Boundary:** Private-law liability rules (especially tort reform caps, premises categories, marital property, and AI product liability) are intensely state-specific; always confirm controlling state statutes and supreme court decisions.
 
 ## Source Conflict and Debate Map

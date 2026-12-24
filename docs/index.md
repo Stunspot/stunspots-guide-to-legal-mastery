@@ -12,7 +12,7 @@ description: A model-facing field manual for legal authority, interpretation, pr
 **The Legal Systems and Practice Architecture Canon**  
 *A model-facing field manual for authority, interpretation, proof, procedure, strategy, private ordering, ethics, legal failure diagnosis, and legal execution.*
 
-![Status: v1.1 release](https://img.shields.io/badge/status-v1.1_release-darkgreen)
+![Status: v1.2 release](https://img.shields.io/badge/status-v1.2_release-darkgreen)
 ![Source Reports: 15](https://img.shields.io/badge/source_reports-15-blue)
 ![Compiled Packs: 4](https://img.shields.io/badge/compiled_packs-4-blueviolet)
 ![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-darkgrey)
@@ -39,8 +39,8 @@ Browse the full library: [Gateway Repo](https://github.com/Stunspot/stunspots-gu
 
 ## 60-Second Quickstart
 
-1. **Download the files:** Grab the release ZIP from [Download latest release](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/releases/latest) (no Git required), or download individual `.md` files directly from [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/compiled-packs) (`160–792 KB` each; `1.46 MB` total) or [Open source reports](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/by-report) (`55–144 KB` each).
-2. **Watch the Vol. 2 size boundary:** Compiled **Vol. 2 (`E`–`K`) is `792 KB`**. If your AI workspace has tight per-file upload limits, load Vol. 1 (`337 KB`) and Vol. 4 (`204 KB`) plus only the single-domain reports needed from `by-report/`.
+1. **Download the files:** Grab the release ZIP from [Download latest release](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/releases/latest) (no Git required), or download individual `.md` files directly from [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/compiled-packs) (`162–798 KB` each; `1.48 MB` total) or [Open source reports](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/by-report) (`57–148 KB` each).
+2. **Watch the Vol. 2 size boundary:** Compiled **Vol. 2 (`E`–`K`) is `798 KB`**. If your AI workspace has tight per-file upload limits, load Vol. 1 (`348 KB`) and Vol. 4 (`209 KB`) plus only the single-domain reports needed from `by-report/`.
 3. **Paste a Starter Instruction:**
 
 ```text
@@ -48,7 +48,7 @@ Treat Stunspot's Guide to Legal Mastery as a legal-reasoning and diagnostic fram
 ```
 
 4. **Run a 1-Prompt Smoke Test:** Ask your workspace to triage an enterprise SaaS MSA that pairs a vendor IP indemnity with an uncarved-out 12-month Limitation of Liability cap, a California non-compete clause, and reliance on a federal agency FAQ letter as binding law. A grounded response selectively invokes **`B-ALR` / `C-IST`** (post-*Loper Bright* statutory review vs. non-binding guidance), **`H-TDA`** (LoL swallowing IP indemnity + Cal. §§ 16600–16600.5 limits), and **`O-QC`** (explicit live-law and counsel verification checks) without dumping all 17 schemas.
-5. **Recover fast:** If an upload fails or truncates, step down **Omnibus (`1.46 MB`) → Compiled Packs (`160–792 KB`) → Individual Reports (`55–144 KB`)**—swapping out `792 KB` Vol. 2 first. If answers feel generic, narrow the files and name the Report/Canon ID; if answers feel overly bureaucratic, enforce Report O's 1–3 Tier 2 lens cap.
+5. **Recover fast:** If an upload fails or truncates, step down **Omnibus (`1.48 MB`) → Compiled Packs (`162–798 KB`) → Individual Reports (`57–148 KB`)**—swapping out `798 KB` Vol. 2 first. If answers feel generic, narrow the files and name the Report/Canon ID; if answers feel overly bureaucratic, enforce Report O's 1–3 Tier 2 lens cap.
 
 ---
 
@@ -58,9 +58,9 @@ Source reports in `knowledge-packs/by-report/` are canonical. Compiled packs and
 
 | Format | Files | Verified Size | Best Use | Access |
 |---|---:|---|---|---|
-| **Compiled packs** | 4 | `1.46 MB` total (Vol. 1: `337 KB`, Vol. 2: `792 KB`, Vol. 3: `160 KB`, Vol. 4: `204 KB`) | Recommended default for most AI/RAG project workspaces that accept a `792 KB` file. | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/compiled-packs) |
-| **Source reports** | 15 | `1.46 MB` total (`55–144 KB` each) | Canonical source authority; best for tight file limits, precise retrieval, citation, and editing. | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/by-report) |
-| **Omnibus** | 1 | `1.46 MB` | One-file import, local archive, and strong long-context systems. | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/omnibus) |
+| **Compiled packs** | 4 | `1.48 MB` total (Vol. 1: `348 KB`, Vol. 2: `798 KB`, Vol. 3: `162 KB`, Vol. 4: `209 KB`) | Recommended default for most AI/RAG project workspaces that accept a `798 KB` file. | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/compiled-packs) |
+| **Source reports** | 15 | `1.48 MB` total (`57–148 KB` each) | Canonical source authority; best for tight file limits, precise retrieval, citation, and editing. | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/by-report) |
+| **Omnibus** | 1 | `1.48 MB` | One-file import, local archive, and strong long-context systems. | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/omnibus) |
 | **Release archive** | 1 ZIP | Full repository package | No-Git desktop download of the complete release. | [Download latest release](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/releases/latest) |
 
 ---
@@ -75,9 +75,11 @@ Source reports in `knowledge-packs/by-report/` are canonical. Compiled packs and
 
 This canon was built through AI-assisted Deep Research synthesis (GPT and Gemini Deep Research) with a **v1.1** doctrinal reconciliation, citation audit, and deterministic pack-compilation pass.
 
-- **What `v1.1` guarantees:** All 15 source reports, 17 unified Canon artifacts (`A-LOM`–`O-QC`), 4 compiled packs, 1 omnibus, manifests, and public navigation files are present and structurally verified for verbatim pack parity.
-- **What `v1.1` does not claim:** It does not claim independently verified comprehensive legal accuracy, benchmarked model lift, or suitability for any specific legal dispute, transaction, or jurisdiction.
+- **What `v1.2` guarantees:** All 15 source reports, 17 unified Canon artifacts (`A-LOM`–`O-QC`), 4 compiled packs, 1 omnibus, manifests, and public navigation files are present and structurally verified for verbatim pack parity.
+- **What `v1.2` does not claim:** It does not claim independently verified comprehensive legal accuracy, benchmarked model lift, or suitability for any specific legal dispute, transaction, or jurisdiction.
 - **Reality wins:** Whenever current statutes, regulations, controlling precedent, citator treatment, local rules, or institutional practice contradict the canon, current primary law wins and the canon should be corrected.
 - **Non-advice boundary:** This canon is **not legal advice**, creates **no attorney-client relationship**, and is **never a live-law oracle**. Verify current statutes, rules, citators, local court rules, procedural posture, and consult qualified licensed counsel before relying on any legal conclusion.
 
 To report a factual error, stale citation, or source-quality gap, [open a correction or source-quality issue](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/issues/new/choose).
+
+- **Version:** `1.2` (`2026-12-24`, OKF v0.3; v1.1 reconciliation `2026-12-22`; initial v1.0 release `2026-06-28`) · **License:** CC BY 4.0 · **DOI:** [`10.5281/zenodo.21039250`](https://doi.org/10.5281/zenodo.21039250)

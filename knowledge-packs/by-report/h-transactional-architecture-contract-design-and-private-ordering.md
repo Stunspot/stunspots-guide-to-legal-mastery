@@ -1,8 +1,62 @@
+---
+type: Reference
+title: "H. Transactional Architecture, Contract Design, and Private Ordering"
+description: "Report H inherits sovereign boundaries from Reports A–B (A-LOM, B-ALR), interpretive resilience from Report C (C-IST), proof-and-remedy realism from Reports D–F (D-EPM, E-POS, F-ACM), and risk-framing discipline from Report G (G-COC, G-RGM)."
+tags:
+  - legal-mastery
+  - jurisprudence
+  - transactional
+  - architecture
+  - contract
+  - design
+  - h-tda
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-lom
+    resource: "/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md"
+    title: "A. Legal Reality, Sovereign Power, and Jurisprudential Foundations"
+  - id: canon-b-alr
+    resource: "/b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md"
+    title: "B. Sources of Law, Authority Hierarchies, and Doctrinal Architecture"
+  - id: canon-c-ist
+    resource: "/c-interpretation-legal-reasoning-and-argument-architecture.md"
+    title: "C. Interpretation, Legal Reasoning, and Argument Architecture"
+  - id: canon-d-epm
+    resource: "/d-facts-evidence-proof-and-epistemic-burdens.md"
+    title: "D. Facts, Evidence, Proof, and Epistemic Burdens"
+  - id: canon-e-pos
+    resource: "/e-procedure-remedies-and-forum-control.md"
+    title: "E. Procedure, Remedies, and Forum Control"
+  - id: canon-f-acm
+    resource: "/f-litigation-strategy-advocacy-and-adversarial-control.md"
+    title: "F. Litigation Strategy, Advocacy, and Adversarial Control"
+  - id: canon-g-coc
+    resource: "/g-client-counseling-risk-governance-and-preventive-law.md"
+    title: "G. Client Counseling, Risk Governance, and Preventive Law"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039250"
+    title: "Stunspot's Guide to Legal Mastery (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report H (11 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Legal Mastery"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "H"
+x-cd-artifact-id: "H-TDA"
+x-cd-volume: "Volume 2. E-K — Core Operating Domains of Legal Practice"
+---
 # H. Transactional Architecture, Contract Design, and Private Ordering
 
 ## Inherited Foundations
 
-Report H inherits sovereign boundaries from Reports A–B (`A-LOM`, `B-ALR`), interpretive resilience from Report C (`C-IST`), proof-and-remedy realism from Reports D–F (`D-EPM`, `E-POS`, `F-ACM`), and risk-framing discipline from Report G (`G-COC`, `G-RGM`). Report H operationalizes private ordering as **transactional systems engineering (`H-TDA`)**—turning commercial objectives and diligence findings into coherent, enforceable, lifecycle-manageable contracts.
+Report H inherits sovereign boundaries from Reports A–B (`A-LOM`, `B-ALR`), interpretive resilience from [Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md) (`C-IST`), proof-and-remedy realism from Reports D–F (`D-EPM`, `E-POS`, `F-ACM`), and risk-framing discipline from [Report G](./g-client-counseling-risk-governance-and-preventive-law.md) (`G-COC`, `G-RGM`). Report H operationalizes private ordering as **transactional systems engineering (`H-TDA`)**—turning commercial objectives and diligence findings into coherent, enforceable, lifecycle-manageable contracts.
 
 ## Executive Orientation
 
@@ -14,7 +68,7 @@ Transactional law is the design of private legal order. Contracts, operating agr
 
 ## Prior-Report Context Map
 
-This report assumes the structural foundations established across the prior volumes of *The Legal Mastery Canon*. It relies on the concept of sovereign enforcement from *Report A* to ground the ultimate binding authority of private ordering. It draws on the hierarchy of authorities developed in *Report B* to ensure private agreements do not conflict with mandatory public laws. It applies the canons of interpretation from *Report C* to engineer text that remains resilient under future judicial scrutiny. From *Report D*, it incorporates the rules of evidence to design audit and informational rights that generate a clear record of performance. It applies the procedural and remedial frameworks of *Report E* and *Report F* to ensure that forum-selection, arbitration, and damages-limitation clauses successfully control litigation post-failure. Finally, it operationalizes the risk-governance principles of *Report G*, transforming preventive advice into binding private legal infrastructure.
+This report assumes the structural foundations established across the prior volumes of *The Legal Mastery Canon*. It relies on the concept of sovereign enforcement from *[Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md)* to ground the ultimate binding authority of private ordering. It draws on the hierarchy of authorities developed in *[Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md)* to ensure private agreements do not conflict with mandatory public laws. It applies the canons of interpretation from *[Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md)* to engineer text that remains resilient under future judicial scrutiny. From *[Report D](./d-facts-evidence-proof-and-epistemic-burdens.md)*, it incorporates the rules of evidence to design audit and informational rights that generate a clear record of performance. It applies the procedural and remedial frameworks of *[Report E](./e-procedure-remedies-and-forum-control.md)* and *[Report F](./f-litigation-strategy-advocacy-and-adversarial-control.md)* to ensure that forum-selection, arbitration, and damages-limitation clauses successfully control litigation post-failure. Finally, it operationalizes the risk-governance principles of *[Report G](./g-client-counseling-risk-governance-and-preventive-law.md)*, transforming preventive advice into binding private legal infrastructure.
 
 ## The Governing Question
 
@@ -898,7 +952,7 @@ fields:
 ## Boundary Discipline
 
 - **What Report H Governs:** Private ordering limits, contract formation and electronic assent, deal structure selection, diligence-to-drafting translation, risk allocation (reps, warranties, covenants, conditions, indemnities, caps/baskets, escrows), UCC Article 12 digital-asset security, negotiation playbooks, dispute escalation, and contract lifecycle systems.
-- **What Report H Delegates:** Substantive non-contractual tort, property, and restitution frameworks belong to Report J (`J-PLO`); ethical conflict and multi-party representation limits belong to Report L (`L-PRC`); and litigating a broken contract belongs to Reports E and F (`E-POS`, `F-ACM`).
+- **What Report H Delegates:** Substantive non-contractual tort, property, and restitution frameworks belong to [Report J](./j-private-law-civil-obligation-and-liability-systems.md) (`J-PLO`); ethical conflict and multi-party representation limits belong to [Report L](./l-professional-responsibility-fiduciary-duty-and-legal-ethics.md) (`L-PRC`); and litigating a broken contract belongs to Reports E and F (`E-POS`, `F-ACM`).
 - **Non-Legal-Advice Boundary:** Enforceability of non-competes, liability caps, liquidated damages, and cross-border judgment clauses varies sharply across states and countries; verify mandatory local law before execution.
 
 ## Source Conflict and Debate Map

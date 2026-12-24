@@ -30,8 +30,8 @@ A good model response using this canon should say things like:
 
 ## A Reliable Use Loop
 
-1. **Choose the smallest useful unit.** Start with the specific reports or compiled volumes your task requires rather than loading the entire `1.46 MB` corpus by default.
-2. **Check platform file-size, count, and privacy limits.** Compiled **Vol. 2 (`E`–`K`) is `792 KB`**; individual reports are `55–144 KB`. Confirm your AI workspace's retention, training, and confidentiality terms before uploading—and never paste privileged client facts into consumer AI tools without proper privilege safeguards (`L-PRC`, `O-QC`).
+1. **Choose the smallest useful unit.** Start with the specific reports or compiled volumes your task requires rather than loading the entire `1.48 MB` corpus by default.
+2. **Check platform file-size, count, and privacy limits.** Compiled **Vol. 2 (`E`–`K`) is `798 KB`**; individual reports are `57–148 KB`. Confirm your AI workspace's retention, training, and confidentiality terms before uploading—and never paste privileged client facts into consumer AI tools without proper privilege safeguards (`L-PRC`, `O-QC`).
 3. **Upload or index and confirm complete ingestion.** Verify the platform accepted every file cleanly without silent truncation or rejected uploads.
 4. **Frame the task.** Paste a Starter Instruction so the model holds Tier 1 hooks silently, routes 1–3 Tier 2 lenses via Report O (`O-LEX`), and enforces primary-source verification (`O-QC`).
 5. **Run a domain smoke test.** Ask one realistic question whose answer should surface a named Report letter and Canon ID (for example, testing `H-TDA` on a Limitation of Liability cap vs. IP indemnity, or `B-ALR` / `C-IST` on agency guidance vs. statutory text). Confirm the model applies the canon's distinctions rather than parroting generic legal boilerplate.
@@ -45,19 +45,19 @@ Reports in [source reports](https://github.com/Stunspot/stunspots-guide-to-legal
 
 | Use Case | Recommended Format | Verified Size | Why |
 |---|---|---|---|
-| Most AI project knowledge systems | [Compiled packs](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/compiled-packs) | 4 files (`160–792 KB` each; `1.46 MB` total) | Preserves volume structure with low file count (check that your workspace accepts `792 KB` Vol. 2). |
-| Narrow specialist task or tight per-file caps | [Source reports](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/by-report) | 15 files (`55–144 KB` each; `1.46 MB` total) | Upload only the reports relevant to the task; improves retrieval precision, avoids Vol. 2 size limits, and gives clean citation anchors. |
-| Long-context full-corpus analysis | [Omnibus](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/omnibus) | 1 file (`1.46 MB`) | Full canon in one file for local search, archival use, or strong long-context platforms. |
+| Most AI project knowledge systems | [Compiled packs](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/compiled-packs) | 4 files (`162–798 KB` each; `1.48 MB` total) | Preserves volume structure with low file count (check that your workspace accepts `798 KB` Vol. 2). |
+| Narrow specialist task or tight per-file caps | [Source reports](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/by-report) | 15 files (`57–148 KB` each; `1.48 MB` total) | Upload only the reports relevant to the task; improves retrieval precision, avoids Vol. 2 size limits, and gives clean citation anchors. |
+| Long-context full-corpus analysis | [Omnibus](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/tree/main/knowledge-packs/omnibus) | 1 file (`1.48 MB`) | Full canon in one file for local search, archival use, or strong long-context platforms. |
 | No-Git desktop download | [Latest Release](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/releases/latest) | 1 ZIP archive | Download the full repository package directly without installing Git. |
 | Repository browsing or corpus audit | [Canon Map](./canon-map.md), [MANIFEST.md](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/MANIFEST.md), and [manifest.json](https://github.com/Stunspot/stunspots-guide-to-legal-mastery/blob/main/manifest.json) | Navigation and metadata | Explains report dependencies, maps filenames to repository paths, and provides machine-readable counts and DOI metadata. |
 
-For most systems, start with the four compiled packs—or load Vol. 1 (`337 KB`) and Vol. 4 (`204 KB`) plus targeted individual reports (`55–144 KB`) if your workspace restricts single-file size.
+For most systems, start with the four compiled packs—or load Vol. 1 (`348 KB`) and Vol. 4 (`209 KB`) plus targeted individual reports (`57–148 KB`) if your workspace restricts single-file size.
 
 ---
 
 ## Troubleshooting and Recovery
 
-- **Upload rejected or silently truncated:** Step down **Omnibus (`1.46 MB`) → Compiled Packs (`160–792 KB`) → Individual Reports (`55–144 KB`)**. Because **Vol. 2 (`E`–`K`) is `792 KB`**, dropping Vol. 2 and uploading only the specific domain report(s) from `knowledge-packs/by-report/` fixes most workspace upload errors immediately.
+- **Upload rejected or silently truncated:** Step down **Omnibus (`1.48 MB`) → Compiled Packs (`162–798 KB`) → Individual Reports (`57–148 KB`)**. Because **Vol. 2 (`E`–`K`) is `798 KB`**, dropping Vol. 2 and uploading only the specific domain report(s) from `knowledge-packs/by-report/` fixes most workspace upload errors immediately.
 - **Model ignores the canon or gives generic answers:** Reduce the loaded context to the 1–3 most relevant reports, explicitly name the Report letter and Canon ID in your prompt (for example, `Report D / D-EPM` or `Report H / H-TDA`), and include the Starter Instruction.
 - **Output becomes overly bureaucratic or dumps every framework:** Instruct the model to apply Report O's Anti-Bureaucracy Rule—keep Tier 1 coordinates silent and activate only the 1–3 Tier 2/Tier 3 lenses earned by the facts.
 - **Duplicate retrieval hits in a custom RAG pipeline:** Index **one** packaging tier only (source reports *or* compiled packs *or* omnibus) unless your pipeline explicitly tracks pack type and deduplicates verbatim text.
@@ -165,7 +165,7 @@ Suggested metadata fields:
 ```json
 {
   "canon": "Stunspot's Guide to Legal Mastery",
-  "version": "1.1",
+  "version": "1.2",
   "report_code": "A-O where applicable",
   "canon_id": "A-LOM through O-QC where applicable",
   "volume": "Vol. 1-4 where applicable",

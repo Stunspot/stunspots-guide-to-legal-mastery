@@ -1,3 +1,78 @@
+---
+type: Playbook
+title: "O. Legal Research, Writing, Workflows, and Practice Artifacts"
+description: "The Legal Mastery Canon seeks to comprehensively map the architecture of legal knowledge, progressing systematically from foundational jurisprudence and sovereign power to the granular mechanics of diagnosis, pathology, and repair."
+tags:
+  - legal-mastery
+  - jurisprudence
+  - legal
+  - research
+  - writing
+  - workflows
+  - o-qc
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-lom
+    resource: "/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md"
+    title: "A. Legal Reality, Sovereign Power, and Jurisprudential Foundations"
+  - id: canon-b-alr
+    resource: "/b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md"
+    title: "B. Sources of Law, Authority Hierarchies, and Doctrinal Architecture"
+  - id: canon-c-ist
+    resource: "/c-interpretation-legal-reasoning-and-argument-architecture.md"
+    title: "C. Interpretation, Legal Reasoning, and Argument Architecture"
+  - id: canon-d-epm
+    resource: "/d-facts-evidence-proof-and-epistemic-burdens.md"
+    title: "D. Facts, Evidence, Proof, and Epistemic Burdens"
+  - id: canon-e-pos
+    resource: "/e-procedure-remedies-and-forum-control.md"
+    title: "E. Procedure, Remedies, and Forum Control"
+  - id: canon-f-acm
+    resource: "/f-litigation-strategy-advocacy-and-adversarial-control.md"
+    title: "F. Litigation Strategy, Advocacy, and Adversarial Control"
+  - id: canon-g-coc
+    resource: "/g-client-counseling-risk-governance-and-preventive-law.md"
+    title: "G. Client Counseling, Risk Governance, and Preventive Law"
+  - id: canon-h-tda
+    resource: "/h-transactional-architecture-contract-design-and-private-ordering.md"
+    title: "H. Transactional Architecture, Contract Design, and Private Ordering"
+  - id: canon-i-ppa
+    resource: "/i-public-law-rights-enforcement-and-administrative-governance.md"
+    title: "I. Public Law, Rights Enforcement, and Administrative Governance"
+  - id: canon-j-plo
+    resource: "/j-private-law-civil-obligation-and-liability-systems.md"
+    title: "J. Private Law, Civil Obligation, and Liability Systems"
+  - id: canon-k-ccp
+    resource: "/k-criminal-law-punishment-and-state-coercion.md"
+    title: "K. Criminal Law, Punishment, and State Coercion"
+  - id: canon-l-prc
+    resource: "/l-professional-responsibility-fiduciary-duty-and-legal-ethics.md"
+    title: "L. Professional Responsibility, Fiduciary Duty, and Legal Ethics"
+  - id: canon-report-m
+    resource: "/m-power-inequality-access-to-justice-and-institutional-legitimacy.md"
+    title: "M. Power, Inequality, Access to Justice, and Institutional Legitimacy"
+  - id: canon-n-lmd
+    resource: "/n-legal-failure-modes-case-pathology-and-diagnostic-repair.md"
+    title: "N. Legal Failure Modes, Case Pathology, and Diagnostic Repair"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039250"
+    title: "Stunspot's Guide to Legal Mastery (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report O (16 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Legal Mastery"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "O"
+x-cd-artifact-id: "O-QC"
+x-cd-volume: "Volume 4. N-O — Diagnosis, Failure Modes, and Execution Systems"
+---
 # O. Legal Research, Writing, Workflows, and Practice Artifacts
 
 ## 1. Executive Orientation
@@ -10,7 +85,7 @@ Legal execution is the disciplined production of reliable legal work product thr
 
 ## 3. Prior-Report Context Map
 
-This report operates atop the foundational architecture established in Reports A through N. It operationalizes sovereign power and legal reality (Report A) alongside doctrinal hierarchies (Report B) into rigid citation discipline. It translates interpretative reasoning (Report C) and evidentiary burdens (Report D) into argument architecture and forensic discovery plans. Procedure and forum control (Report E) alongside adversarial strategy (Report F) become the structural blueprints for pleadings, motions, and trial notebooks. Private and public law frameworks (Reports H, I, J) dictate the terms of contracts, administrative comments, and transaction checklists, while state coercion mechanisms (Report K) shape criminal defense and prosecution artifacts. Professional responsibility (Report L) and institutional legitimacy (Report M) constrain every operational workflow, and diagnostic repair (Report N) governs the quality-control systems that prevent artifact failure.
+This report operates atop the foundational architecture established in Reports A through N. It operationalizes sovereign power and legal reality ([Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md)) alongside doctrinal hierarchies ([Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md)) into rigid citation discipline. It translates interpretative reasoning ([Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md)) and evidentiary burdens ([Report D](./d-facts-evidence-proof-and-epistemic-burdens.md)) into argument architecture and forensic discovery plans. Procedure and forum control ([Report E](./e-procedure-remedies-and-forum-control.md)) alongside adversarial strategy ([Report F](./f-litigation-strategy-advocacy-and-adversarial-control.md)) become the structural blueprints for pleadings, motions, and trial notebooks. Private and public law frameworks (Reports H, I, J) dictate the terms of contracts, administrative comments, and transaction checklists, while state coercion mechanisms ([Report K](./k-criminal-law-punishment-and-state-coercion.md)) shape criminal defense and prosecution artifacts. Professional responsibility ([Report L](./l-professional-responsibility-fiduciary-duty-and-legal-ethics.md)) and institutional legitimacy ([Report M](./m-power-inequality-access-to-justice-and-institutional-legitimacy.md)) constrain every operational workflow, and diagnostic repair ([Report N](./n-legal-failure-modes-case-pathology-and-diagnostic-repair.md)) governs the quality-control systems that prevent artifact failure.
 
 ## 4. The Governing Question
 
@@ -31,21 +106,21 @@ Report O consolidates all **17 named Canon operational artifacts** across Report
 
 | Canon ID | Artifact Name | Owning Report | Runtime Tier | Core Schema Fields | What It Prevents |
 |---|---|---|---|---|---|
-| `A-LOM` | **Legal Ontology & Four-Distinction Audit Record** | Report A | Tier 1–2 (Ontology Hook) | `jurisdiction_and_date`, `norm_pedigree_and_validity`, `legitimacy_assessment`, `efficacy_and_compliance`, `enforcement_capacity`, `hohfeldian_relation`, `active_ontology_layers` | Validity–legitimacy collapse, Hohfeldian liberty/right errors, law-on-books illusions |
-| `B-ALR` | **Authority Lattice & Resolution Record** | Report B | Tier 1–2 (Authority Hook) | `jurisdiction_and_forum`, `governing_source_hierarchy`, `controlling_vs_persuasive`, `holding_vs_dicta`, `currency_status`, `conflict_resolution_rule` | Controlling/persuasive collapse, dicta-as-holding, stale overruled precedent |
-| `C-IST` | **10-Gate Interpretive Stack & Argument Architecture Record** | Report C | Tier 2 (Interpretive Lens) | `governing_text_and_tier`, `ordinary_and_technical_meaning`, `structural_and_whole_text_context`, `canons_and_counter_canons`, `agency_delegation_or_skidmore`, `precedent_analogy_or_distinction`, `steelman_counterargument`, `adoptable_judicial_proposition` | Ghost *Chevron* deference, canon cherry-picking, false analogies, strawman briefs |
-| `D-EPM` | **Epistemic Pipeline & Proof Matrix** | Report D | Tier 2 (Proof Lens) | `substantive_element`, `proffered_record_and_source`, `authentication_and_admissibility`, `burden_and_standard`, `procedural_stage_and_review`, `spoliation_or_disclosure_risk` | Raw-record-as-proof collapse, FRE 702 gatekeeping abdication, citing unenacted FRE 707 |
-| `E-POS` | **Procedural Operating System & Forum Control Record** | Report E | Tier 2 (Procedure Lens) | `forum_and_jurisdiction`, `justiciability_gates`, `removal_and_deadlines`, `choice_of_law_and_rules`, `remedial_architecture`, `appellate_and_preclusion_gates` | SMJ/PJ confusion, missed mandatory removal clocks, post-CASA universal injunction errors |
-| `F-ACM` | **Adversarial Case Map & Litigation Control Matrix** | Report F | Tier 2 (Litigation Lens) | `integrated_case_theory`, `element_to_proof_map`, `motion_sequence_plan`, `witness_control_matrix`, `settlement_ev_model`, `appellate_preservation_log` | Unsequenced motions, EV math errors, Rule 50(b) appellate forfeiture |
-| `G-COC` | **Client Objective Clarifier & Assumption/Uncertainty Ledger** | Report G | Tier 2 (Counseling Lens) | `client_identity_and_authority`, `commercial_objectives_and_constraints`, `confirmed_facts_vs_assumptions`, `key_legal_uncertainties`, `structured_options_and_tradeoffs`, `privilege_and_cross_border_status` | Binary legalism, hidden unverified client assumptions, cross-border privilege leaks |
-| `G-RGM` | **Risk Governance & Preventive Compliance Matrix** | Report G | Tier 2 (Governance Lens) | `risk_domain_and_authority`, `likelihood_severity_and_reversibility`, `preventive_controls_and_owner`, `doj_eccp_and_caremark_alignment`, `dual_track_investigation_protocol`, `monitoring_cadence_and_review_date` | Paper compliance, single-track breach privilege waivers (*Capital One* / *Rutter's*) |
-| `H-TDA` | **Transactional Architecture & Deal Risk Allocation Record** | Report H | Tier 2 (Transactional Lens) | `deal_structure_and_authority`, `mandatory_law_boundaries`, `diligence_to_drafting_map`, `clause_interaction_audit`, `assent_and_collateral_mechanics`, `dispute_and_lifecycle_hooks` | LoL swallowing IP indemnities, void CA non-competes, stale French *cause* templates, unperfected UCC Art. 12 collateral |
-| `I-PPA` | **Public Power, Rights Enforcement & Judicial Review Record** | Report I | Tier 2 (Public-Law Lens) | `state_action_and_authority`, `structural_separation_gates`, `rights_and_scrutiny_framework`, `apa_and_review_standard`, `cause_of_action_and_immunities`, `remedial_scope_post_casa` | Pre-2026 *Humphrey's Executor* / *Landor* / *B.P.J.* holding inversions, RFRA/RLUIPA confusion, state-action errors |
-| `J-PLO` | **Private-Law Obligation & Liability Allocation Record** | Report J | Tier 2 (Private-Law Lens) | `obligation_domain`, `governing_regime_and_jurisdiction`, `duty_breach_and_causation_gate`, `contract_tort_fiduciary_boundary`, `remedial_and_insurance_allocation` | Pre-2016 French Art. 1382 errors, Texas 50/50 myths, Delaware LLC waiver errors (*Khan*), missed restitution/CGL defense |
-| `K-CCP` | **Criminal Coercion Pipeline & Constitutional Defense Record** | Report K | Tier 2 (Criminal Lens) | `offense_elements_and_mens_rea`, `investigative_suppression_gates`, `discovery_and_confrontation`, `plea_leverage_and_trial_penalty`, `sentencing_and_jury_facts`, `collateral_consequences` | Stale *Chatrie* geofence rules, 6th/7th Amend. mix-ups, omitted *Alleyne* jury facts, *Padilla* blind spots |
-| `L-PRC` | **Professional Responsibility & Role Constraint Record** | Report L | Tier 2–3 (Ethics Gate) | `client_identity_and_scope`, `conflict_audit`, `confidentiality_and_privilege`, `tribunal_candor_and_remediation`, `withdrawal_gate`, `ai_competence_and_supervision` | Noisy withdrawal leaks (*ABA Op. 519*), consumer-AI privilege waivers (*Heppner*), conflicts, unverified AI filings |
-| `M-A2J` | **Access-to-Justice, Law-in-Action & Legitimacy Audit Record** | Report M | Tier 2 (Access Lens) | `law_on_books_vs_action_gap`, `party_asymmetry_profile`, `burden_audit`, `credibility_and_bias_risks`, `coercion_and_legitimacy_debt`, `reform_or_redesign_lever` | Formal-right illusions, administrative-burden blindness, inaccessible tech-solutionism |
-| `N-LMD` | **Legal Matter Diagnostic & Repairability Triage Record** | Report N | Tier 2–3 (Forensic Gate) | `symptom_and_failing_layer`, `defect_classification`, `deadline_and_forfeiture_audit`, `remedy_and_collectability_check`, `decision_branch`, `ethics_and_malpractice_gate` | Sunk-cost escalation, missed FRCP 26(a)/FRAP 4 clocks, cosmetic patching of fatal defects |
+| `A-LOM` | **Legal Ontology & Four-Distinction Audit Record** | [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md) | Tier 1–2 (Ontology Hook) | `jurisdiction_and_date`, `norm_pedigree_and_validity`, `legitimacy_assessment`, `efficacy_and_compliance`, `enforcement_capacity`, `hohfeldian_relation`, `active_ontology_layers` | Validity–legitimacy collapse, Hohfeldian liberty/right errors, law-on-books illusions |
+| `B-ALR` | **Authority Lattice & Resolution Record** | [Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md) | Tier 1–2 (Authority Hook) | `jurisdiction_and_forum`, `governing_source_hierarchy`, `controlling_vs_persuasive`, `holding_vs_dicta`, `currency_status`, `conflict_resolution_rule` | Controlling/persuasive collapse, dicta-as-holding, stale overruled precedent |
+| `C-IST` | **10-Gate Interpretive Stack & Argument Architecture Record** | [Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md) | Tier 2 (Interpretive Lens) | `governing_text_and_tier`, `ordinary_and_technical_meaning`, `structural_and_whole_text_context`, `canons_and_counter_canons`, `agency_delegation_or_skidmore`, `precedent_analogy_or_distinction`, `steelman_counterargument`, `adoptable_judicial_proposition` | Ghost *Chevron* deference, canon cherry-picking, false analogies, strawman briefs |
+| `D-EPM` | **Epistemic Pipeline & Proof Matrix** | [Report D](./d-facts-evidence-proof-and-epistemic-burdens.md) | Tier 2 (Proof Lens) | `substantive_element`, `proffered_record_and_source`, `authentication_and_admissibility`, `burden_and_standard`, `procedural_stage_and_review`, `spoliation_or_disclosure_risk` | Raw-record-as-proof collapse, FRE 702 gatekeeping abdication, citing unenacted FRE 707 |
+| `E-POS` | **Procedural Operating System & Forum Control Record** | [Report E](./e-procedure-remedies-and-forum-control.md) | Tier 2 (Procedure Lens) | `forum_and_jurisdiction`, `justiciability_gates`, `removal_and_deadlines`, `choice_of_law_and_rules`, `remedial_architecture`, `appellate_and_preclusion_gates` | SMJ/PJ confusion, missed mandatory removal clocks, post-CASA universal injunction errors |
+| `F-ACM` | **Adversarial Case Map & Litigation Control Matrix** | [Report F](./f-litigation-strategy-advocacy-and-adversarial-control.md) | Tier 2 (Litigation Lens) | `integrated_case_theory`, `element_to_proof_map`, `motion_sequence_plan`, `witness_control_matrix`, `settlement_ev_model`, `appellate_preservation_log` | Unsequenced motions, EV math errors, Rule 50(b) appellate forfeiture |
+| `G-COC` | **Client Objective Clarifier & Assumption/Uncertainty Ledger** | [Report G](./g-client-counseling-risk-governance-and-preventive-law.md) | Tier 2 (Counseling Lens) | `client_identity_and_authority`, `commercial_objectives_and_constraints`, `confirmed_facts_vs_assumptions`, `key_legal_uncertainties`, `structured_options_and_tradeoffs`, `privilege_and_cross_border_status` | Binary legalism, hidden unverified client assumptions, cross-border privilege leaks |
+| `G-RGM` | **Risk Governance & Preventive Compliance Matrix** | [Report G](./g-client-counseling-risk-governance-and-preventive-law.md) | Tier 2 (Governance Lens) | `risk_domain_and_authority`, `likelihood_severity_and_reversibility`, `preventive_controls_and_owner`, `doj_eccp_and_caremark_alignment`, `dual_track_investigation_protocol`, `monitoring_cadence_and_review_date` | Paper compliance, single-track breach privilege waivers (*Capital One* / *Rutter's*) |
+| `H-TDA` | **Transactional Architecture & Deal Risk Allocation Record** | [Report H](./h-transactional-architecture-contract-design-and-private-ordering.md) | Tier 2 (Transactional Lens) | `deal_structure_and_authority`, `mandatory_law_boundaries`, `diligence_to_drafting_map`, `clause_interaction_audit`, `assent_and_collateral_mechanics`, `dispute_and_lifecycle_hooks` | LoL swallowing IP indemnities, void CA non-competes, stale French *cause* templates, unperfected UCC Art. 12 collateral |
+| `I-PPA` | **Public Power, Rights Enforcement & Judicial Review Record** | [Report I](./i-public-law-rights-enforcement-and-administrative-governance.md) | Tier 2 (Public-Law Lens) | `state_action_and_authority`, `structural_separation_gates`, `rights_and_scrutiny_framework`, `apa_and_review_standard`, `cause_of_action_and_immunities`, `remedial_scope_post_casa` | Pre-2026 *Humphrey's Executor* / *Landor* / *B.P.J.* holding inversions, RFRA/RLUIPA confusion, state-action errors |
+| `J-PLO` | **Private-Law Obligation & Liability Allocation Record** | [Report J](./j-private-law-civil-obligation-and-liability-systems.md) | Tier 2 (Private-Law Lens) | `obligation_domain`, `governing_regime_and_jurisdiction`, `duty_breach_and_causation_gate`, `contract_tort_fiduciary_boundary`, `remedial_and_insurance_allocation` | Pre-2016 French Art. 1382 errors, Texas 50/50 myths, Delaware LLC waiver errors (*Khan*), missed restitution/CGL defense |
+| `K-CCP` | **Criminal Coercion Pipeline & Constitutional Defense Record** | [Report K](./k-criminal-law-punishment-and-state-coercion.md) | Tier 2 (Criminal Lens) | `offense_elements_and_mens_rea`, `investigative_suppression_gates`, `discovery_and_confrontation`, `plea_leverage_and_trial_penalty`, `sentencing_and_jury_facts`, `collateral_consequences` | Stale *Chatrie* geofence rules, 6th/7th Amend. mix-ups, omitted *Alleyne* jury facts, *Padilla* blind spots |
+| `L-PRC` | **Professional Responsibility & Role Constraint Record** | [Report L](./l-professional-responsibility-fiduciary-duty-and-legal-ethics.md) | Tier 2–3 (Ethics Gate) | `client_identity_and_scope`, `conflict_audit`, `confidentiality_and_privilege`, `tribunal_candor_and_remediation`, `withdrawal_gate`, `ai_competence_and_supervision` | Noisy withdrawal leaks (*ABA Op. 519*), consumer-AI privilege waivers (*Heppner*), conflicts, unverified AI filings |
+| `M-A2J` | **Access-to-Justice, Law-in-Action & Legitimacy Audit Record** | [Report M](./m-power-inequality-access-to-justice-and-institutional-legitimacy.md) | Tier 2 (Access Lens) | `law_on_books_vs_action_gap`, `party_asymmetry_profile`, `burden_audit`, `credibility_and_bias_risks`, `coercion_and_legitimacy_debt`, `reform_or_redesign_lever` | Formal-right illusions, administrative-burden blindness, inaccessible tech-solutionism |
+| `N-LMD` | **Legal Matter Diagnostic & Repairability Triage Record** | [Report N](./n-legal-failure-modes-case-pathology-and-diagnostic-repair.md) | Tier 2–3 (Forensic Gate) | `symptom_and_failing_layer`, `defect_classification`, `deadline_and_forfeiture_audit`, `remedy_and_collectability_check`, `decision_branch`, `ethics_and_malpractice_gate` | Sunk-cost escalation, missed FRCP 26(a)/FRAP 4 clocks, cosmetic patching of fatal defects |
 | `O-LEX` | **Legal Execution & Practice Artifact Router** | Report O | Tier 2 (Execution Router) | `matter_type_and_posture`, `target_artifact_and_audience`, `activated_canon_lenses`, `research_and_drafting_blueprint`, `cross_artifact_consistency_check`, `usability_and_plain_language_fit` | Wrong artifact selection, audience mismatch, cross-document contradictions, legal bureaucracy |
 | `O-QC` | **Legal Verification, Citation Integrity & AI Governance Gate** | Report O | Tier 3 (Hard Release Gate) | `primary_source_citation_audit`, `holding_and_currency_verification`, `record_and_math_audit`, `ai_privilege_and_disclosure_check`, `lbct_pair_status`, `hitl_counsel_signoff` | AI citation hallucinations (*Mata*, *Wadsworth*, *Whiting*, *Payne*), stale KM reuse (*Clay*), unauthorized external dispatch |
 
@@ -56,21 +131,21 @@ Report O consolidates all **17 named Canon operational artifacts** across Report
 | Observed Trigger Signal in Prompt / Matter | Activate Canon Lens(es) | Concrete Runtime Behavior Change |
 |---|---|---|
 | Straightforward rule lookup in one dated statute/rule | **Tier 1 only (`A-LOM`, `B-ALR` silent) + `O-QC` currency check** | Answer crisply with exact statutory/rule citation and effective date; stay silent about Canon machinery. |
-| "Rights" vs. liberties/immunities, moral vs. legal validity, private policy vs. state power | **`A-LOM` (Report A)** | Run Four-Distinction Audit (Validity/Legitimacy/Compliance/Enforcement) and decompose into exact Hohfeldian correlatives. |
-| Conflicting courts, out-of-circuit cases, agency guidance vs. statute, EU/tribal hierarchy, dicta vs. holding | **`B-ALR` (Report B)** | Lock jurisdiction, vertical vs. horizontal weight, *ratio* vs. *dicta*, and current supersession status before arguing merits. |
-| Ambiguous statute, agency statutory interpretation, competing canons, case analogy/distinction | **`C-IST` (Report C)** | Start with enacted text + structure; apply post-*Loper Bright* independent judgment; steelman counter-reading; draft adoptable proposition. |
-| Factual dispute, expert testimony, hearsay, digital/AI evidence, spoliation, summary judgment proof | **`D-EPM` (Report D)** | Map element -> record -> authentication/hearsay -> amended FRE 702 preponderance gate -> burden/review standard; flag unenacted FRE 707/901(c). |
-| Jurisdiction, venue, removal/remand, standing, class action/MDL, injunction scope, appealability | **`E-POS` (Report E)** | Audit SMJ/PJ (*Fuld*, *Devas*), mandatory 30-day removal (*Enbridge*), *Hain Celestial* diversity, post-CASA relief limits, Rule 16.1 MDL, FAA § 3 stays. |
-| Litigation roadmap, motion sequencing, depositions, cross-examination, settlement valuation, trial appeal prep | **`F-ACM` (Report F)** | Build integrated case theory, sequence motions by leverage, compute conditional net EV, lock document-anchored cross and Rule 50(b) preservation. |
-| Executive business decision under legal uncertainty, M&A/deal options, cross-border privilege questions | **`G-COC` (Report G)** | Clarify commercial objective, separate confirmed facts from assumptions, present option trade-offs, flag *In re Grand Jury* / *Akzo Nobel* privilege splits. |
-| Compliance program, cyber breach response, board oversight (*Caremark*), DOJ ECCP, BIPA/AI governance | **`G-RGM` (Report G)** | Enforce Dual-Track IR privilege (*Capital One*/*Rutter's*), audit DOJ ECCP ephemeral-messaging & AI controls, update exposure baselines (*Clay* BIPA). |
-| Drafting/reviewing contracts, M&A reps/indemnities/caps, clickwrap, non-competes, UCC Art. 12, cross-border deals | **`H-TDA` (Report H)** | Audit deal shape, diligence-to-drafting map, LoL/indemnity carveouts, mandatory local limits (Cal. §§ 16600–16600.5, French post-2016 code), UCC Art. 12 control. |
-| Constitutional challenge, APA rulemaking/vacatur, agency removal, civil rights (§ 1983/RFRA/RLUIPA), tariffs, ADMT | **`I-PPA` (Report I)** | Apply state-action gate + 2024–2026 SCOTUS baseline (*Loper Bright*, *Jarkesy*, *Corner Post*, *Trump v. CASA*, *Learning Resources*, *Menocal*, *Landor*, *Slaughter*, *Cook*, *West Virginia v. B.P.J.*). |
-| Tort/delict, AI product liability, property/pore space, marital property, Delaware LLC waivers, restitution, CGL defense | **`J-PLO` (Report J)** | Map common-law vs. civil-code delict (Fr. Art. 1240), state statutory overrides, *Khan* LLC waivers, TX "just and right" community rules, restitution & CGL duty to defend. |
-| Criminal investigation/charges, geofence/digital search, *Miranda*, plea offers, sentencing enhancements, corporate crime | **`K-CCP` (Report K)** | Audit elements/*mens rea* (*Cargill*), post-*Chatrie* geofence search + *Leon* good faith, 6th Amend. *Apprendi*/*Alleyne*/*Southern Union*, *Brady*/*Giglio*, *Padilla* collateral effects. |
-| Client identity (*Upjohn*), conflicts, confidentiality vs. candor, withdrawal motion, malpractice vs. fiduciary, AI ethics | **`L-PRC` (Report L)** | Enforce Rule 1.13 entity clarity, Rules 1.7–1.10 screening, ABA Formal Op. 519 withdrawal secrecy, *Heppner* consumer-AI privilege bar, *Pitts* anti-fracturing rule. |
-| Pro se/unrepresented user, eviction/benefits/debt dockets, administrative friction, algorithmic fairness, legal-aid design | **`M-A2J` (Report M)** | Audit law-in-action gap, repeat-player asymmetry, learning/compliance/psychological burdens, intersectional barriers, plain-language & counsel-needed triggers. |
-| Failing case, missed deadline, excluded expert, hostile verdict, sanctions threat, uncollectible defendant | **`N-LMD` (Report N)** | Locate failing layer, classify Fatal vs. Curable (FRCP 26(a)(1)(C), FRAP 4(a)/(b), Rule 50(b)), check collectability, select Repair/Reframe/Settle/Withdraw/Abandon. |
+| "Rights" vs. liberties/immunities, moral vs. legal validity, private policy vs. state power | **`A-LOM` ([Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md))** | Run Four-Distinction Audit (Validity/Legitimacy/Compliance/Enforcement) and decompose into exact Hohfeldian correlatives. |
+| Conflicting courts, out-of-circuit cases, agency guidance vs. statute, EU/tribal hierarchy, dicta vs. holding | **`B-ALR` ([Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md))** | Lock jurisdiction, vertical vs. horizontal weight, *ratio* vs. *dicta*, and current supersession status before arguing merits. |
+| Ambiguous statute, agency statutory interpretation, competing canons, case analogy/distinction | **`C-IST` ([Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md))** | Start with enacted text + structure; apply post-*Loper Bright* independent judgment; steelman counter-reading; draft adoptable proposition. |
+| Factual dispute, expert testimony, hearsay, digital/AI evidence, spoliation, summary judgment proof | **`D-EPM` ([Report D](./d-facts-evidence-proof-and-epistemic-burdens.md))** | Map element -> record -> authentication/hearsay -> amended FRE 702 preponderance gate -> burden/review standard; flag unenacted FRE 707/901(c). |
+| Jurisdiction, venue, removal/remand, standing, class action/MDL, injunction scope, appealability | **`E-POS` ([Report E](./e-procedure-remedies-and-forum-control.md))** | Audit SMJ/PJ (*Fuld*, *Devas*), mandatory 30-day removal (*Enbridge*), *Hain Celestial* diversity, post-CASA relief limits, Rule 16.1 MDL, FAA § 3 stays. |
+| Litigation roadmap, motion sequencing, depositions, cross-examination, settlement valuation, trial appeal prep | **`F-ACM` ([Report F](./f-litigation-strategy-advocacy-and-adversarial-control.md))** | Build integrated case theory, sequence motions by leverage, compute conditional net EV, lock document-anchored cross and Rule 50(b) preservation. |
+| Executive business decision under legal uncertainty, M&A/deal options, cross-border privilege questions | **`G-COC` ([Report G](./g-client-counseling-risk-governance-and-preventive-law.md))** | Clarify commercial objective, separate confirmed facts from assumptions, present option trade-offs, flag *In re Grand Jury* / *Akzo Nobel* privilege splits. |
+| Compliance program, cyber breach response, board oversight (*Caremark*), DOJ ECCP, BIPA/AI governance | **`G-RGM` ([Report G](./g-client-counseling-risk-governance-and-preventive-law.md))** | Enforce Dual-Track IR privilege (*Capital One*/*Rutter's*), audit DOJ ECCP ephemeral-messaging & AI controls, update exposure baselines (*Clay* BIPA). |
+| Drafting/reviewing contracts, M&A reps/indemnities/caps, clickwrap, non-competes, UCC Art. 12, cross-border deals | **`H-TDA` ([Report H](./h-transactional-architecture-contract-design-and-private-ordering.md))** | Audit deal shape, diligence-to-drafting map, LoL/indemnity carveouts, mandatory local limits (Cal. §§ 16600–16600.5, French post-2016 code), UCC Art. 12 control. |
+| Constitutional challenge, APA rulemaking/vacatur, agency removal, civil rights (§ 1983/RFRA/RLUIPA), tariffs, ADMT | **`I-PPA` ([Report I](./i-public-law-rights-enforcement-and-administrative-governance.md))** | Apply state-action gate + 2024–2026 SCOTUS baseline (*Loper Bright*, *Jarkesy*, *Corner Post*, *Trump v. CASA*, *Learning Resources*, *Menocal*, *Landor*, *Slaughter*, *Cook*, *West Virginia v. B.P.J.*). |
+| Tort/delict, AI product liability, property/pore space, marital property, Delaware LLC waivers, restitution, CGL defense | **`J-PLO` ([Report J](./j-private-law-civil-obligation-and-liability-systems.md))** | Map common-law vs. civil-code delict (Fr. Art. 1240), state statutory overrides, *Khan* LLC waivers, TX "just and right" community rules, restitution & CGL duty to defend. |
+| Criminal investigation/charges, geofence/digital search, *Miranda*, plea offers, sentencing enhancements, corporate crime | **`K-CCP` ([Report K](./k-criminal-law-punishment-and-state-coercion.md))** | Audit elements/*mens rea* (*Cargill*), post-*Chatrie* geofence search + *Leon* good faith, 6th Amend. *Apprendi*/*Alleyne*/*Southern Union*, *Brady*/*Giglio*, *Padilla* collateral effects. |
+| Client identity (*Upjohn*), conflicts, confidentiality vs. candor, withdrawal motion, malpractice vs. fiduciary, AI ethics | **`L-PRC` ([Report L](./l-professional-responsibility-fiduciary-duty-and-legal-ethics.md))** | Enforce Rule 1.13 entity clarity, Rules 1.7–1.10 screening, ABA Formal Op. 519 withdrawal secrecy, *Heppner* consumer-AI privilege bar, *Pitts* anti-fracturing rule. |
+| Pro se/unrepresented user, eviction/benefits/debt dockets, administrative friction, algorithmic fairness, legal-aid design | **`M-A2J` ([Report M](./m-power-inequality-access-to-justice-and-institutional-legitimacy.md))** | Audit law-in-action gap, repeat-player asymmetry, learning/compliance/psychological burdens, intersectional barriers, plain-language & counsel-needed triggers. |
+| Failing case, missed deadline, excluded expert, hostile verdict, sanctions threat, uncollectible defendant | **`N-LMD` ([Report N](./n-legal-failure-modes-case-pathology-and-diagnostic-repair.md))** | Locate failing layer, classify Fatal vs. Curable (FRCP 26(a)(1)(C), FRAP 4(a)/(b), Rule 50(b)), check collectability, select Repair/Reframe/Settle/Withdraw/Abandon. |
 | Choosing or drafting a legal deliverable (memo, brief, pleading, opinion letter, demand, discovery/trial/KM asset) | **`O-LEX` (Report O)** | Select right artifact for posture & audience, enforce cross-artifact consistency, apply plain-language precision without bureaucratic bloat. |
 | Pre-filing, pre-send, or AI-assisted legal output containing citations, dates, dollar math, or confidential facts | **`O-QC` (Report O)** | Verify every citation/holding/currency against primary authority, scrub consumer-AI privilege risks, run LBCT checks, require HITL licensed-counsel sign-off. |
 
@@ -259,7 +334,7 @@ Legal writing is highly contextual; flattening it into a generic "lawyerly" styl
 
 ## 18. Pleadings and Procedural Artifacts
 
-Pleadings—including complaints, petitions, answers, affirmative defenses, counterclaims, crossclaims, and third-party claims—are the foundational procedural acts that invoke the sovereign power of the forum. Building upon the mechanics discussed in the Procedure report (Report E), pleadings define the legal universe of the case. They frame the claims and defenses, preserve vital issues for summary judgment or appeal, and establish the jurisdictional basis for the court's involvement. Drafting a complaint requires mapping substantive legal elements to specific factual allegations, observing plausibility standards (e.g., *Twombly/Iqbal* in federal court) or heightened particularity standards for claims like fraud. A pleading must be engineered backward from the desired remedy while managing the strict sanctions duties imposed by Rule 11.
+Pleadings—including complaints, petitions, answers, affirmative defenses, counterclaims, crossclaims, and third-party claims—are the foundational procedural acts that invoke the sovereign power of the forum. Building upon the mechanics discussed in the Procedure report ([Report E](./e-procedure-remedies-and-forum-control.md)), pleadings define the legal universe of the case. They frame the claims and defenses, preserve vital issues for summary judgment or appeal, and establish the jurisdictional basis for the court's involvement. Drafting a complaint requires mapping substantive legal elements to specific factual allegations, observing plausibility standards (e.g., *Twombly/Iqbal* in federal court) or heightened particularity standards for claims like fraud. A pleading must be engineered backward from the desired remedy while managing the strict sanctions duties imposed by Rule 11.
 
 ## 19. Pleading Design Framework
 
@@ -439,7 +514,7 @@ Execution discipline dictates that different artifacts require entirely distinct
 
 ## 49. Artifact Failure Modes and Diagnostic Repair
 
-Drawing upon the diagnostic frameworks established in Report N, artifact execution fails when the work product is misaligned with its institutional purpose. Common failure modes include selecting the wrong artifact type, addressing the wrong audience, adopting the wrong procedural posture, arguing the wrong standard of review, relying on unsupported facts, utilizing stale law, submitting fake or hallucinated citations, ignoring mandatory adverse authority, providing unclear recommendations, producing excessive length, omitting the requested remedy, triggering a procedural mismatch, leaking metadata or privileged information, making unethical threats, introducing internal contractual contradictions, missing fatal deadlines, executing bad redlines, utilizing broken cross-references, deploying inaccessible forms, relying on unusable templates, and failing to capture the resulting knowledge. Repairing these defective artifacts before they cause institutional harm requires systematic diagnostic triage, demanding that practitioners abandon flawed drafts, aggressively correct citation errors, or communicate transparently with the client before the failure is exposed by opposing counsel or a judge.
+Drawing upon the diagnostic frameworks established in [Report N](./n-legal-failure-modes-case-pathology-and-diagnostic-repair.md), artifact execution fails when the work product is misaligned with its institutional purpose. Common failure modes include selecting the wrong artifact type, addressing the wrong audience, adopting the wrong procedural posture, arguing the wrong standard of review, relying on unsupported facts, utilizing stale law, submitting fake or hallucinated citations, ignoring mandatory adverse authority, providing unclear recommendations, producing excessive length, omitting the requested remedy, triggering a procedural mismatch, leaking metadata or privileged information, making unethical threats, introducing internal contractual contradictions, missing fatal deadlines, executing bad redlines, utilizing broken cross-references, deploying inaccessible forms, relying on unusable templates, and failing to capture the resulting knowledge. Repairing these defective artifacts before they cause institutional harm requires systematic diagnostic triage, demanding that practitioners abandon flawed drafts, aggressively correct citation errors, or communicate transparently with the client before the failure is exposed by opposing counsel or a judge.
 
 ## 50. Legal Execution Failure Mode Table
 
@@ -467,20 +542,20 @@ A single underlying legal controversy typically necessitates a multitude of arti
 
 As the final report, this document explains how the entire Legal Mastery Canon becomes usable through execution. The abstract conceptual foundations of Reports A through N are not merely academic theories; they are the raw materials that must be forged into practice artifacts.
 
-- Legal ontology and the validity/legitimacy/compliance/enforcement audit (Report A, `A-LOM`) anchor every research question in real institutional power.
-- Source hierarchies, controlling-vs.-persuasive ranking, and *ratio*-vs.-*dicta* decomposition (Report B, `B-ALR`) become rigorous research protocols and citation discipline.
-- The mechanics of interpretation and post-*Loper Bright* statutory construction (Report C, `C-IST`) become structured argument architecture in trial and appellate briefing.
-- Epistemic burdens and proof (Report D) become targeted evidence plans, ESI protocols, and precise record citations.
-- Procedure and forum control (Report E) become drafted pleadings, dispositive motions, calculated calendars, and error preservation.
-- Adversarial strategy (Report F) becomes issue framing, deposition extraction plans, settlement memos, and trial notebooks.
-- Client counseling (Report G) becomes objective risk memos, decision logs, and corporate governance artifacts.
-- Transactional architecture (Report H) becomes term sheets, redlined contracts, disclosure schedules, and closing checklists.
-- Public law (Report I) becomes administrative records, public comments, rulemaking petitions, and agency review briefs.
-- Private law (Report J) becomes civil claims, affirmative defenses, remedies, and liability analyses.
-- Criminal law (Report K) becomes suppression motions, plea memos, sentencing submissions, and collateral-consequence advisories.
-- Professional responsibility (Report L) becomes privilege protocols, conflict checks, candor reviews, and withdrawal records.
-- Access to justice (Report M) becomes plain-language artifacts, navigable procedures, and usability testing.
-- Diagnostic repair (Report N) becomes operationalized pre-mortems, post-action autopsies, workflow QA checklists, and rapid repair decisions.
+- Legal ontology and the validity/legitimacy/compliance/enforcement audit ([Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md), `A-LOM`) anchor every research question in real institutional power.
+- Source hierarchies, controlling-vs.-persuasive ranking, and *ratio*-vs.-*dicta* decomposition ([Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md), `B-ALR`) become rigorous research protocols and citation discipline.
+- The mechanics of interpretation and post-*Loper Bright* statutory construction ([Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md), `C-IST`) become structured argument architecture in trial and appellate briefing.
+- Epistemic burdens and proof ([Report D](./d-facts-evidence-proof-and-epistemic-burdens.md)) become targeted evidence plans, ESI protocols, and precise record citations.
+- Procedure and forum control ([Report E](./e-procedure-remedies-and-forum-control.md)) become drafted pleadings, dispositive motions, calculated calendars, and error preservation.
+- Adversarial strategy ([Report F](./f-litigation-strategy-advocacy-and-adversarial-control.md)) becomes issue framing, deposition extraction plans, settlement memos, and trial notebooks.
+- Client counseling ([Report G](./g-client-counseling-risk-governance-and-preventive-law.md)) becomes objective risk memos, decision logs, and corporate governance artifacts.
+- Transactional architecture ([Report H](./h-transactional-architecture-contract-design-and-private-ordering.md)) becomes term sheets, redlined contracts, disclosure schedules, and closing checklists.
+- Public law ([Report I](./i-public-law-rights-enforcement-and-administrative-governance.md)) becomes administrative records, public comments, rulemaking petitions, and agency review briefs.
+- Private law ([Report J](./j-private-law-civil-obligation-and-liability-systems.md)) becomes civil claims, affirmative defenses, remedies, and liability analyses.
+- Criminal law ([Report K](./k-criminal-law-punishment-and-state-coercion.md)) becomes suppression motions, plea memos, sentencing submissions, and collateral-consequence advisories.
+- Professional responsibility ([Report L](./l-professional-responsibility-fiduciary-duty-and-legal-ethics.md)) becomes privilege protocols, conflict checks, candor reviews, and withdrawal records.
+- Access to justice ([Report M](./m-power-inequality-access-to-justice-and-institutional-legitimacy.md)) becomes plain-language artifacts, navigable procedures, and usability testing.
+- Diagnostic repair ([Report N](./n-legal-failure-modes-case-pathology-and-diagnostic-repair.md)) becomes operationalized pre-mortems, post-action autopsies, workflow QA checklists, and rapid repair decisions.
 
 The canon is fully realized only when its intelligence is operationalized.
 

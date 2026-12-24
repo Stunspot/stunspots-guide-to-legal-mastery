@@ -1,3 +1,48 @@
+---
+type: Reference
+title: "E. Procedure, Remedies, and Forum Control"
+description: "Report E opens Volume II by translating Volume I's ontology (A-LOM), authority hierarchy (B-ALR), interpretive stack (C-IST), and proof pipeline (D-EPM) into the procedural operating system (E-POS) that governs which tribunal may."
+tags:
+  - legal-mastery
+  - jurisprudence
+  - procedure
+  - remedies
+  - forum
+  - control
+  - e-pos
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-lom
+    resource: "/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md"
+    title: "A. Legal Reality, Sovereign Power, and Jurisprudential Foundations"
+  - id: canon-b-alr
+    resource: "/b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md"
+    title: "B. Sources of Law, Authority Hierarchies, and Doctrinal Architecture"
+  - id: canon-c-ist
+    resource: "/c-interpretation-legal-reasoning-and-argument-architecture.md"
+    title: "C. Interpretation, Legal Reasoning, and Argument Architecture"
+  - id: canon-d-epm
+    resource: "/d-facts-evidence-proof-and-epistemic-burdens.md"
+    title: "D. Facts, Evidence, Proof, and Epistemic Burdens"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039250"
+    title: "Stunspot's Guide to Legal Mastery (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report E (17 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Legal Mastery"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "E"
+x-cd-artifact-id: "E-POS"
+x-cd-volume: "Volume 2. E-K — Core Operating Domains of Legal Practice"
+---
 # E. Procedure, Remedies, and Forum Control
 
 ## Inherited Foundations
@@ -6,7 +51,7 @@ Report E opens **Volume II** by translating Volume I's ontology (`A-LOM`), autho
 
 ## Executive Orientation
 
-This report serves as the procedural operating system of the Legal Mastery Canon, opening Volume 2: Core Operating Domains of Legal Practice. While the foundational volumes established the ontology of legal reality (Report A), the vertical and horizontal hierarchies of source authority (Report B), the methodology of interpreting text and constructing meaning (Report C), and the epistemic mechanics of translating reality into legally recognized proof (Report D), this report provides the dynamic architecture that governs how rights are asserted, contested, remedied, and finalized within institutional forums.
+This report serves as the procedural operating system of the Legal Mastery Canon, opening Volume 2: Core Operating Domains of Legal Practice. While the foundational volumes established the ontology of legal reality ([Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md)), the vertical and horizontal hierarchies of source authority ([Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md)), the methodology of interpreting text and constructing meaning ([Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md)), and the epistemic mechanics of translating reality into legally recognized proof ([Report D](./d-facts-evidence-proof-and-epistemic-burdens.md)), this report provides the dynamic architecture that governs how rights are asserted, contested, remedied, and finalized within institutional forums.
 
 Procedure is not courthouse housekeeping. It is the law’s action architecture. It is the structural pipeline through which abstract legal concepts, interpretive arguments, and evidentiary records are converted into binding, enforceable, and coercive state power. A substantive right existing in the normative layer is inert without an authorized forum to hear it, a procedural vehicle to carry it, a record to support it, a remedy to redress it, and a finality mechanism to protect its resolution.
 
@@ -763,7 +808,7 @@ fields:
 ## Boundary Discipline
 
 - **What Report E Governs:** Subject-matter and personal jurisdiction, venue, removal/remand, justiciability, *Erie*/*Klaxon*, pleadings, Rule 23 classes, FRCP 16.1 MDLs, trial role allocation, remedies, preclusion, and appellate gates.
-- **What Report E Delegates:** Tactical case-theory sequencing and trial persuasion belong to Report F (`F-ACM`); substantive public-law claims belong to Report I (`I-PPA`); private-law causes of action belong to Report J (`J-PLO`); and fatal procedural autopsy/repair belongs to Report N (`N-LMD`).
+- **What Report E Delegates:** Tactical case-theory sequencing and trial persuasion belong to [Report F](./f-litigation-strategy-advocacy-and-adversarial-control.md) (`F-ACM`); substantive public-law claims belong to [Report I](./i-public-law-rights-enforcement-and-administrative-governance.md) (`I-PPA`); private-law causes of action belong to [Report J](./j-private-law-civil-obligation-and-liability-systems.md) (`J-PLO`); and fatal procedural autopsy/repair belongs to [Report N](./n-legal-failure-modes-case-pathology-and-diagnostic-repair.md) (`N-LMD`).
 - **Non-Legal-Advice Boundary:** Procedural clocks and local court rules are unforgiving and forum-specific; always verify statutory deadlines and standing orders directly against the active court's rules.
 
 ## Source Conflict and Debate Map
@@ -782,7 +827,7 @@ fields:
 
 ## What Report E Gives the Canon
 
-Report E furnishes the **procedural and remedial engine (`E-POS`)** for Volume II. It anchors litigation strategy (Report F), public-law enforcement (Report I), private-law remedies (Report J), and deadline pathology triage (Report N) inside real jurisdictional, procedural, and appellate physics.
+Report E furnishes the **procedural and remedial engine (`E-POS`)** for Volume II. It anchors litigation strategy ([Report F](./f-litigation-strategy-advocacy-and-adversarial-control.md)), public-law enforcement ([Report I](./i-public-law-rights-enforcement-and-administrative-governance.md)), private-law remedies ([Report J](./j-private-law-civil-obligation-and-liability-systems.md)), and deadline pathology triage ([Report N](./n-legal-failure-modes-case-pathology-and-diagnostic-repair.md)) inside real jurisdictional, procedural, and appellate physics.
 
 ## Primary Anchor Bibliography
 

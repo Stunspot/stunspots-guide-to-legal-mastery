@@ -1,8 +1,74 @@
+---
+type: Reference
+title: "L. Professional Responsibility, Fiduciary Duty, and Legal Ethics"
+description: "Report L opens Volume III by binding every capability constructed in Volumes I and II (A-LOM through K-CCP) inside the lawyer role-constraint architecture (L-PRC)."
+tags:
+  - legal-mastery
+  - jurisprudence
+  - professional
+  - responsibility
+  - fiduciary
+  - duty
+  - l-prc
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-lom
+    resource: "/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md"
+    title: "A. Legal Reality, Sovereign Power, and Jurisprudential Foundations"
+  - id: canon-b-alr
+    resource: "/b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md"
+    title: "B. Sources of Law, Authority Hierarchies, and Doctrinal Architecture"
+  - id: canon-c-ist
+    resource: "/c-interpretation-legal-reasoning-and-argument-architecture.md"
+    title: "C. Interpretation, Legal Reasoning, and Argument Architecture"
+  - id: canon-d-epm
+    resource: "/d-facts-evidence-proof-and-epistemic-burdens.md"
+    title: "D. Facts, Evidence, Proof, and Epistemic Burdens"
+  - id: canon-e-pos
+    resource: "/e-procedure-remedies-and-forum-control.md"
+    title: "E. Procedure, Remedies, and Forum Control"
+  - id: canon-f-acm
+    resource: "/f-litigation-strategy-advocacy-and-adversarial-control.md"
+    title: "F. Litigation Strategy, Advocacy, and Adversarial Control"
+  - id: canon-g-coc
+    resource: "/g-client-counseling-risk-governance-and-preventive-law.md"
+    title: "G. Client Counseling, Risk Governance, and Preventive Law"
+  - id: canon-h-tda
+    resource: "/h-transactional-architecture-contract-design-and-private-ordering.md"
+    title: "H. Transactional Architecture, Contract Design, and Private Ordering"
+  - id: canon-i-ppa
+    resource: "/i-public-law-rights-enforcement-and-administrative-governance.md"
+    title: "I. Public Law, Rights Enforcement, and Administrative Governance"
+  - id: canon-j-plo
+    resource: "/j-private-law-civil-obligation-and-liability-systems.md"
+    title: "J. Private Law, Civil Obligation, and Liability Systems"
+  - id: canon-k-ccp
+    resource: "/k-criminal-law-punishment-and-state-coercion.md"
+    title: "K. Criminal Law, Punishment, and State Coercion"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039250"
+    title: "Stunspot's Guide to Legal Mastery (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report L (12 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Legal Mastery"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "L"
+x-cd-artifact-id: "L-PRC"
+x-cd-volume: "Volume 3. L-M — Constraint, Specialization, and Legitimacy Layers"
+---
 # L. Professional Responsibility, Fiduciary Duty, and Legal Ethics
 
 ## Inherited Foundations
 
-Report L opens **Volume III** by binding every capability constructed in Volumes I and II (`A-LOM` through `K-CCP`) inside the **lawyer role-constraint architecture (`L-PRC`)**. Drawing directly on Report A's concept of the depersonalized *office*, Report G's privilege hygiene, and Report F's adversarial boundaries, Report L enforces client identity, conflicts screening, confidentiality vs. candor limits, withdrawal gates (ABA Formal Opinion 519), and non-delegable AI competence.
+Report L opens **Volume III** by binding every capability constructed in Volumes I and II (`A-LOM` through `K-CCP`) inside the **lawyer role-constraint architecture (`L-PRC`)**. Drawing directly on [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md)'s concept of the depersonalized *office*, [Report G](./g-client-counseling-risk-governance-and-preventive-law.md)'s privilege hygiene, and [Report F](./f-litigation-strategy-advocacy-and-adversarial-control.md)'s adversarial boundaries, Report L enforces client identity, conflicts screening, confidentiality vs. candor limits, withdrawal gates (ABA Formal Opinion 519), and non-delegable AI competence.
 
 ## 1. Executive Orientation
 
@@ -410,7 +476,7 @@ Generative AI poses profound risks to ethical compliance because transformer mod
 
 ## 44. Corpus Integration Note
 
-This report contributes the core lawyer-constraint primitives to the compiled canon. It provides the **Lawyer Role Constraint Model**, the **Client Identity and Authority Framework**, the **Conflict Analysis Matrix**, the **Confidentiality / Privilege / Work Product Distinction Table**, the **Candor and Truthfulness Framework**, the **Withdrawal and No-Go Decision Framework**, the **Fee and Client Property Framework**, the **Malpractice / Discipline / Sanctions Distinction Map**, the **Moral Hazard Map**, and the **AI-Era Lawyer Competence Protocol**. These reusable primitives integrate seamlessly with the epistemic requirements of Report D (Candor/Proof), the adversarial mechanics of Report F (Litigation Conduct), the risk governance of Report G (Organizational Client Identity), and the private ordering limits of Report H (Preventing Fraudulent Transactions), creating a unified architecture of systemic restraint.
+This report contributes the core lawyer-constraint primitives to the compiled canon. It provides the **Lawyer Role Constraint Model**, the **Client Identity and Authority Framework**, the **Conflict Analysis Matrix**, the **Confidentiality / Privilege / Work Product Distinction Table**, the **Candor and Truthfulness Framework**, the **Withdrawal and No-Go Decision Framework**, the **Fee and Client Property Framework**, the **Malpractice / Discipline / Sanctions Distinction Map**, the **Moral Hazard Map**, and the **AI-Era Lawyer Competence Protocol**. These reusable primitives integrate seamlessly with the epistemic requirements of [Report D](./d-facts-evidence-proof-and-epistemic-burdens.md) (Candor/Proof), the adversarial mechanics of [Report F](./f-litigation-strategy-advocacy-and-adversarial-control.md) (Litigation Conduct), the risk governance of [Report G](./g-client-counseling-risk-governance-and-preventive-law.md) (Organizational Client Identity), and the private ordering limits of [Report H](./h-transactional-architecture-contract-design-and-private-ordering.md) (Preventing Fraudulent Transactions), creating a unified architecture of systemic restraint.
 
 ## 45. Key Takeaways
 
@@ -491,13 +557,13 @@ fields:
 ## Boundary Discipline
 
 - **What Report L Governs:** Attorney-client formation and entity identity (Rule 1.13), competence and AI supervision (Rules 1.1, 5.1, 5.3), conflicts of interest (Rules 1.7–1.10), confidentiality vs. tribunal candor (Rules 1.6, 3.3), withdrawal limits (Rule 1.16, ABA Formal Op. 519), fee/trust custody, anti-fracturing malpractice boundaries, and unauthorized practice of law (Rule 5.5).
-- **What Report L Delegates:** Corporate governance and dual-track compliance frameworks belong to Report G (`G-RGM`); systemic UPL/access-to-justice policy debates belong to Report M (`M-A2J`); and concrete QA checklists for filings belong to Report O (`O-QC`).
+- **What Report L Delegates:** Corporate governance and dual-track compliance frameworks belong to [Report G](./g-client-counseling-risk-governance-and-preventive-law.md) (`G-RGM`); systemic UPL/access-to-justice policy debates belong to [Report M](./m-power-inequality-access-to-justice-and-institutional-legitimacy.md) (`M-A2J`); and concrete QA checklists for filings belong to [Report O](./o-legal-research-writing-workflows-and-practice-artifacts.md) (`O-QC`).
 - **Non-Legal-Advice Boundary:** The ABA Model Rules are a template adopted with significant state-by-state variations (especially on Rule 1.6 exceptions, Rule 1.10 screening, and AI disclosure notices); always consult the governing state's adopted Rules of Professional Conduct and ethics opinions.
 
 ## Source Conflict and Debate Map
 
 - **Duty of Confidentiality (Rule 1.6) vs. Duty of Candor to the Tribunal (Rule 3.3):** When a client has offered material false evidence to a court, Rule 3.3(b)–(c) overrides Rule 1.6 confidentiality if remonstration and quiet withdrawal cannot undo the fraud—whereas outside tribunal fraud, ABA Formal Opinion 519 strictly shields client secrets during withdrawal motions.
-- **Consumer Protection (UPL Monopoly) vs. Access to Justice:** Strict Rule 5.5 unauthorized-practice enforcement protects litigants from incompetent or predatory non-lawyers, yet exacerbates severe civil representation gaps—spurring controlled regulatory sandboxes (Utah, Arizona) and supervised paraprofessional licensing debates (examined further in Report M).
+- **Consumer Protection (UPL Monopoly) vs. Access to Justice:** Strict Rule 5.5 unauthorized-practice enforcement protects litigants from incompetent or predatory non-lawyers, yet exacerbates severe civil representation gaps—spurring controlled regulatory sandboxes (Utah, Arizona) and supervised paraprofessional licensing debates (examined further in [Report M](./m-power-inequality-access-to-justice-and-institutional-legitimacy.md)).
 
 ## Doctrine Capsule
 

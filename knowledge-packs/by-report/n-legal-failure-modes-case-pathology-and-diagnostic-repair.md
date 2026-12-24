@@ -1,3 +1,75 @@
+---
+type: Playbook
+title: "N. Legal Failure Modes, Case Pathology, and Diagnostic Repair"
+description: "Report N opens Volume IV by turning the entire architecture of Reports A–M (A-LOM through M-A2J) into a clinical diagnostic and repairability engine (N-LMD)."
+tags:
+  - legal-mastery
+  - jurisprudence
+  - legal
+  - failure
+  - case
+  - pathology
+  - n-lmd
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-lom
+    resource: "/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md"
+    title: "A. Legal Reality, Sovereign Power, and Jurisprudential Foundations"
+  - id: canon-b-alr
+    resource: "/b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md"
+    title: "B. Sources of Law, Authority Hierarchies, and Doctrinal Architecture"
+  - id: canon-c-ist
+    resource: "/c-interpretation-legal-reasoning-and-argument-architecture.md"
+    title: "C. Interpretation, Legal Reasoning, and Argument Architecture"
+  - id: canon-d-epm
+    resource: "/d-facts-evidence-proof-and-epistemic-burdens.md"
+    title: "D. Facts, Evidence, Proof, and Epistemic Burdens"
+  - id: canon-e-pos
+    resource: "/e-procedure-remedies-and-forum-control.md"
+    title: "E. Procedure, Remedies, and Forum Control"
+  - id: canon-f-acm
+    resource: "/f-litigation-strategy-advocacy-and-adversarial-control.md"
+    title: "F. Litigation Strategy, Advocacy, and Adversarial Control"
+  - id: canon-g-coc
+    resource: "/g-client-counseling-risk-governance-and-preventive-law.md"
+    title: "G. Client Counseling, Risk Governance, and Preventive Law"
+  - id: canon-h-tda
+    resource: "/h-transactional-architecture-contract-design-and-private-ordering.md"
+    title: "H. Transactional Architecture, Contract Design, and Private Ordering"
+  - id: canon-i-ppa
+    resource: "/i-public-law-rights-enforcement-and-administrative-governance.md"
+    title: "I. Public Law, Rights Enforcement, and Administrative Governance"
+  - id: canon-j-plo
+    resource: "/j-private-law-civil-obligation-and-liability-systems.md"
+    title: "J. Private Law, Civil Obligation, and Liability Systems"
+  - id: canon-k-ccp
+    resource: "/k-criminal-law-punishment-and-state-coercion.md"
+    title: "K. Criminal Law, Punishment, and State Coercion"
+  - id: canon-l-prc
+    resource: "/l-professional-responsibility-fiduciary-duty-and-legal-ethics.md"
+    title: "L. Professional Responsibility, Fiduciary Duty, and Legal Ethics"
+  - id: canon-report-m
+    resource: "/m-power-inequality-access-to-justice-and-institutional-legitimacy.md"
+    title: "M. Power, Inequality, Access to Justice, and Institutional Legitimacy"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039250"
+    title: "Stunspot's Guide to Legal Mastery (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report N (11 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Legal Mastery"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "N"
+x-cd-artifact-id: "N-LMD"
+x-cd-volume: "Volume 4. N-O — Diagnosis, Failure Modes, and Execution Systems"
+---
 # N. Legal Failure Modes, Case Pathology, and Diagnostic Repair
 
 ## Inherited Foundations
@@ -16,7 +88,7 @@ The foundational premise of this diagnostic framework is that legal matters coll
 
 ## Prior-Report Context Map
 
-This diagnostic framework treats the preceding thirteen reports of The Legal Mastery Canon as an established, unquestioned conceptual foundation, utilizing their structural definitions without recapitulating their exhaustive proofs. Report A established the nature of sovereign authority and jurisprudential reality, while Report B mapped the hierarchy of legal sources and doctrinal architecture. Report C defined interpretation and argument structure. Report D governed the epistemic burdens of facts, evidence, and proof, providing the baseline against which proof gaps are diagnosed here. Reports E and F charted civil procedure, forum control, and adversarial strategy, explaining the machinery that procedural defaults dismantle. Reports G and H established preventive law and transactional architecture, demonstrating how private ordering fails when poorly drafted. Reports I, J, and K delineated the distinct operational environments and failure modes of public law, private civil obligations, and criminal coercion. Finally, Reports L and M grounded the profession in fiduciary duty, access to justice, and institutional legitimacy, establishing the ethical constraints that define "no-go" failures. This report operationalizes these preceding volumes into a unified diagnostic engine.
+This diagnostic framework treats the preceding thirteen reports of The Legal Mastery Canon as an established, unquestioned conceptual foundation, utilizing their structural definitions without recapitulating their exhaustive proofs. [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md) established the nature of sovereign authority and jurisprudential reality, while [Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md) mapped the hierarchy of legal sources and doctrinal architecture. [Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md) defined interpretation and argument structure. [Report D](./d-facts-evidence-proof-and-epistemic-burdens.md) governed the epistemic burdens of facts, evidence, and proof, providing the baseline against which proof gaps are diagnosed here. Reports E and F charted civil procedure, forum control, and adversarial strategy, explaining the machinery that procedural defaults dismantle. Reports G and H established preventive law and transactional architecture, demonstrating how private ordering fails when poorly drafted. Reports I, J, and K delineated the distinct operational environments and failure modes of public law, private civil obligations, and criminal coercion. Finally, Reports L and M grounded the profession in fiduciary duty, access to justice, and institutional legitimacy, establishing the ethical constraints that define "no-go" failures. This report operationalizes these preceding volumes into a unified diagnostic engine.
 
 ## The Governing Question
 
@@ -484,7 +556,7 @@ fields:
 ## Boundary Discipline
 
 - **What Report N Governs:** 16-layer legal matter autopsies, pathology classification (authority, proof, procedural default, remedy mismatch, ethical collapse), repairability triage, and Abandon / Repair / Reframe / Settle / Withdraw decision discipline.
-- **What Report N Delegates:** Routine drafting workflows, artifact schemas, lens routing, and pre-emission QA gates belong to Report O (`O-LEX`, `O-QC`); substantive rules of ethics and withdrawal belong to Report L (`L-PRC`).
+- **What Report N Delegates:** Routine drafting workflows, artifact schemas, lens routing, and pre-emission QA gates belong to [Report O](./o-legal-research-writing-workflows-and-practice-artifacts.md) (`O-LEX`, `O-QC`); substantive rules of ethics and withdrawal belong to [Report L](./l-professional-responsibility-fiduciary-duty-and-legal-ethics.md) (`L-PRC`).
 - **Non-Legal-Advice Boundary:** Malpractice triage, sanctions responses, and emergency deadline motions require immediate supervision by licensed counsel and, where applicable, ethics counsel and professional liability insurers.
 
 ## Source Conflict and Debate Map
@@ -499,11 +571,11 @@ fields:
 3. Verify exact statutory and rule clocks (**FRCP 26(a)(1)(C)**: 14 days post-Rule 26(f); **FRAP 4(a)**: 30-day civil jurisdictional window; **28 U.S.C. § 1446(b)**: mandatory 30-day removal window).
 4. Test **remedy availability and collectability** early—a textbook legal win against a judgment-proof defendant is a diagnostic failure.
 5. Never conceal AI hallucinations, spoliation lapses, or deadline defaults; execute immediate candor remediation and carrier/client notice.
-6. Feed every post-mortem failure back into Report O's workflows and Behavior Change Tests so the defect cannot recur.
+6. Feed every post-mortem failure back into [Report O](./o-legal-research-writing-workflows-and-practice-artifacts.md)'s workflows and Behavior Change Tests so the defect cannot recur.
 
 ## What Report N Gives the Canon
 
-Report N equips Volume IV with its **diagnostic autopsy and triage engine (`N-LMD`)**, preventing assistants from polisher-masking fatal legal defects and feeding every recurring pathology directly into Report O's execution and verification gates.
+Report N equips Volume IV with its **diagnostic autopsy and triage engine (`N-LMD`)**, preventing assistants from polisher-masking fatal legal defects and feeding every recurring pathology directly into [Report O](./o-legal-research-writing-workflows-and-practice-artifacts.md)'s execution and verification gates.
 
 ## Primary Anchor Bibliography
 
