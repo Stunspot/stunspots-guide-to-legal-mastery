@@ -1,3 +1,54 @@
+---
+type: Reference
+title: "G. Client Counseling, Risk Governance, and Preventive Law"
+description: "Report G inherits Reports A–F (A-LOM through F-ACM) and pivots from courtroom reaction to preventive legal counseling and enterprise risk governance (G-COC and G-RGM)."
+tags:
+  - legal-mastery
+  - jurisprudence
+  - client
+  - counseling
+  - risk
+  - governance
+  - g-coc
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-lom
+    resource: "/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md"
+    title: "A. Legal Reality, Sovereign Power, and Jurisprudential Foundations"
+  - id: canon-b-alr
+    resource: "/b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md"
+    title: "B. Sources of Law, Authority Hierarchies, and Doctrinal Architecture"
+  - id: canon-c-ist
+    resource: "/c-interpretation-legal-reasoning-and-argument-architecture.md"
+    title: "C. Interpretation, Legal Reasoning, and Argument Architecture"
+  - id: canon-d-epm
+    resource: "/d-facts-evidence-proof-and-epistemic-burdens.md"
+    title: "D. Facts, Evidence, Proof, and Epistemic Burdens"
+  - id: canon-e-pos
+    resource: "/e-procedure-remedies-and-forum-control.md"
+    title: "E. Procedure, Remedies, and Forum Control"
+  - id: canon-f-acm
+    resource: "/f-litigation-strategy-advocacy-and-adversarial-control.md"
+    title: "F. Litigation Strategy, Advocacy, and Adversarial Control"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039250"
+    title: "Stunspot's Guide to Legal Mastery (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report G (14 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Legal Mastery"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "G"
+x-cd-artifact-id: "G-COC"
+x-cd-volume: "Volume 2. E-K — Core Operating Domains of Legal Practice"
+---
 # G. Client Counseling, Risk Governance, and Preventive Law
 
 ## Inherited Foundations
@@ -22,12 +73,12 @@ Conversely, preventive law and proactive contracting design organizational syste
 
 This report directly inherits, operationalizes, and builds upon the conceptual primitives established in the preceding volumes of this canon:
 
-- **Foundations of Legal Reality (Report A)**: Operationalizes the autopoietic nature of the legal system, which processes external environmental perturbations strictly through its own internal binary code of legal/illegal. It builds upon Hohfeldian jural relations—specifically mapping how second-order capacities (powers and liabilities) are proactively structured to alter or insulate first-order claim-rights and duties before a dispute arises.
-- **Doctrinal Hierarchies (Report B)**: Relies upon the multidimensional authority lattice, vertical and horizontal supremacy, and the strict distinction between binding primary authority and non-binding agency guidance.
-- **Argument Architecture (Report C)**: Implements the ten-gate Interpretive Stack, level-of-generality discipline, and the post-*Loper Bright* and *Skidmore* administrative law frameworks to assess how courts will interpret ambiguous statutory and regulatory texts.
-- **Epistemic Pipelines (Report D)**: Utilizes the rules of admissibility, credibility, and weight to evaluate factual uncertainty, managing the risk of error through the structural allocation of burdens.
-- **Procedural Adjudication (Report E)**: Utilizes the standing, venue, and forum gateway matrices to evaluate how prospective business transactions can be insulated from hostile dockets.
-- **Litigation Strategy (Report F)**: Inherits the strategic pricing of disputes and the mathematical expected value formula to calibrate settlement and litigation leverage.
+- **Foundations of Legal Reality ([Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md))**: Operationalizes the autopoietic nature of the legal system, which processes external environmental perturbations strictly through its own internal binary code of legal/illegal. It builds upon Hohfeldian jural relations—specifically mapping how second-order capacities (powers and liabilities) are proactively structured to alter or insulate first-order claim-rights and duties before a dispute arises.
+- **Doctrinal Hierarchies ([Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md))**: Relies upon the multidimensional authority lattice, vertical and horizontal supremacy, and the strict distinction between binding primary authority and non-binding agency guidance.
+- **Argument Architecture ([Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md))**: Implements the ten-gate Interpretive Stack, level-of-generality discipline, and the post-*Loper Bright* and *Skidmore* administrative law frameworks to assess how courts will interpret ambiguous statutory and regulatory texts.
+- **Epistemic Pipelines ([Report D](./d-facts-evidence-proof-and-epistemic-burdens.md))**: Utilizes the rules of admissibility, credibility, and weight to evaluate factual uncertainty, managing the risk of error through the structural allocation of burdens.
+- **Procedural Adjudication ([Report E](./e-procedure-remedies-and-forum-control.md))**: Utilizes the standing, venue, and forum gateway matrices to evaluate how prospective business transactions can be insulated from hostile dockets.
+- **Litigation Strategy ([Report F](./f-litigation-strategy-advocacy-and-adversarial-control.md))**: Inherits the strategic pricing of disputes and the mathematical expected value formula to calibrate settlement and litigation leverage.
 
 These inherited frameworks constrain all counseling advice. An ex ante transaction design or regulatory compliance advice that ignores choice-of-law boundaries, lacks factual support, or misinterprets statutory text is structurally defective, regardless of its commercial or strategic utility.
 
@@ -616,7 +667,7 @@ To prevent the catastrophic failures of legal intelligence documented in modern 
 
 ## Section 38: Corpus Integration Note
 
-This report completes the operational domain of The Legal Mastery Canon, serving as the ex ante counseling, risk-governance, and preventive-law layer that unifies all prior reports. It inherits the ontological and Hohfeldian primitives of Report A, the authority resolution logic of Report B, the ten-gate Interpretive Stack of Report C, the epistemic pipeline and risk-of-error frameworks of Report D, the procedural OS and forum control matrices of Report E, and the strategic pricing and expected value models of Report F.
+This report completes the operational domain of The Legal Mastery Canon, serving as the ex ante counseling, risk-governance, and preventive-law layer that unifies all prior reports. It inherits the ontological and Hohfeldian primitives of [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md), the authority resolution logic of [Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md), the ten-gate Interpretive Stack of [Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md), the epistemic pipeline and risk-of-error frameworks of [Report D](./d-facts-evidence-proof-and-epistemic-burdens.md), the procedural OS and forum control matrices of [Report E](./e-procedure-remedies-and-forum-control.md), and the strategic pricing and expected value models of [Report F](./f-litigation-strategy-advocacy-and-adversarial-control.md).
 
 In turn, this report contributes key counseling and preventive-law primitives—including the 15-layer Counseling Model, the Client Objective Clarifier, the Assumption Ledger, the Risk Severity Matrix, the Options Analysis Framework, the Privilege Protocol, the Regulatory Exposure Map, the Preventive Law Design Framework, and the Decision Documentation Toolkit.
 
@@ -714,7 +765,7 @@ fields:
 ## Boundary Discipline
 
 - **What Report G Governs:** Client objective framing, assumption/uncertainty management, decision-ready legal counseling, preventive compliance architecture (DOJ ECCP, *Caremark* board/officer oversight), dual-track privilege protection, and incident-response governance.
-- **What Report G Delegates:** Converting risk-allocation choices into enforceable contract clauses belongs to Report H (`H-TDA`); formal professional-responsibility rules on conflicts, entity representation, and withdrawal belong to Report L (`L-PRC`); and criminal defense once prosecution starts belongs to Report K (`K-CCP`).
+- **What Report G Delegates:** Converting risk-allocation choices into enforceable contract clauses belongs to [Report H](./h-transactional-architecture-contract-design-and-private-ordering.md) (`H-TDA`); formal professional-responsibility rules on conflicts, entity representation, and withdrawal belong to [Report L](./l-professional-responsibility-fiduciary-duty-and-legal-ethics.md) (`L-PRC`); and criminal defense once prosecution starts belongs to [Report K](./k-criminal-law-punishment-and-state-coercion.md) (`K-CCP`).
 - **Non-Legal-Advice Boundary:** Corporate counseling and privilege boundaries vary sharply across U.S. circuits and international jurisdictions (especially the EU); always engage qualified local counsel before structuring cross-border investigations.
 
 ## Source Conflict and Debate Map

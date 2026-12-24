@@ -1,8 +1,76 @@
+---
+type: Reference
+title: "M. Power, Inequality, Access to Justice, and Institutional Legitimacy"
+description: "Report M closes Volume III by stress-testing every formal doctrine in Volumes I–III against empirical field reality."
+tags:
+  - legal-mastery
+  - jurisprudence
+  - power
+  - inequality
+  - access
+  - justice
+  - report-m
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-lom
+    resource: "/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md"
+    title: "A. Legal Reality, Sovereign Power, and Jurisprudential Foundations"
+  - id: canon-b-alr
+    resource: "/b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md"
+    title: "B. Sources of Law, Authority Hierarchies, and Doctrinal Architecture"
+  - id: canon-c-ist
+    resource: "/c-interpretation-legal-reasoning-and-argument-architecture.md"
+    title: "C. Interpretation, Legal Reasoning, and Argument Architecture"
+  - id: canon-d-epm
+    resource: "/d-facts-evidence-proof-and-epistemic-burdens.md"
+    title: "D. Facts, Evidence, Proof, and Epistemic Burdens"
+  - id: canon-e-pos
+    resource: "/e-procedure-remedies-and-forum-control.md"
+    title: "E. Procedure, Remedies, and Forum Control"
+  - id: canon-f-acm
+    resource: "/f-litigation-strategy-advocacy-and-adversarial-control.md"
+    title: "F. Litigation Strategy, Advocacy, and Adversarial Control"
+  - id: canon-g-coc
+    resource: "/g-client-counseling-risk-governance-and-preventive-law.md"
+    title: "G. Client Counseling, Risk Governance, and Preventive Law"
+  - id: canon-h-tda
+    resource: "/h-transactional-architecture-contract-design-and-private-ordering.md"
+    title: "H. Transactional Architecture, Contract Design, and Private Ordering"
+  - id: canon-i-ppa
+    resource: "/i-public-law-rights-enforcement-and-administrative-governance.md"
+    title: "I. Public Law, Rights Enforcement, and Administrative Governance"
+  - id: canon-j-plo
+    resource: "/j-private-law-civil-obligation-and-liability-systems.md"
+    title: "J. Private Law, Civil Obligation, and Liability Systems"
+  - id: canon-k-ccp
+    resource: "/k-criminal-law-punishment-and-state-coercion.md"
+    title: "K. Criminal Law, Punishment, and State Coercion"
+  - id: canon-l-prc
+    resource: "/l-professional-responsibility-fiduciary-duty-and-legal-ethics.md"
+    title: "L. Professional Responsibility, Fiduciary Duty, and Legal Ethics"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039250"
+    title: "Stunspot's Guide to Legal Mastery (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report M (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Legal Mastery"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "M"
+x-cd-volume: "Volume 3. L-M — Constraint, Specialization, and Legitimacy Layers"
+---
 # M. Power, Inequality, Access to Justice, and Institutional Legitimacy
 
 ## Inherited Foundations
 
-Report M closes **Volume III** by stress-testing every formal doctrine in Volumes I–III against empirical field reality. Inheriting Report A's validity-vs.-efficacy split (`A-LOM`), Report E's procedural gateways (`E-POS`), Report I's administrative due process (`I-PPA`), Report K's plea-coercion pipeline (`K-CCP`), and Report L's UPL boundaries (`L-PRC`), Report M supplies the **access-to-justice and legitimacy audit (`M-A2J`)**—quantifying how resource asymmetry, repeat-player advantages, administrative burdens, and intersectional friction turn formal rights into paper promises.
+Report M closes **Volume III** by stress-testing every formal doctrine in Volumes I–III against empirical field reality. Inheriting [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md)'s validity-vs.-efficacy split (`A-LOM`), [Report E](./e-procedure-remedies-and-forum-control.md)'s procedural gateways (`E-POS`), [Report I](./i-public-law-rights-enforcement-and-administrative-governance.md)'s administrative due process (`I-PPA`), [Report K](./k-criminal-law-punishment-and-state-coercion.md)'s plea-coercion pipeline (`K-CCP`), and [Report L](./l-professional-responsibility-fiduciary-duty-and-legal-ethics.md)'s UPL boundaries (`L-PRC`), Report M supplies the **access-to-justice and legitimacy audit (`M-A2J`)**—quantifying how resource asymmetry, repeat-player advantages, administrative burdens, and intersectional friction turn formal rights into paper promises.
 
 ## Executive Orientation
 
@@ -14,7 +82,7 @@ A legal system’s legitimacy depends not only on the correctness of its rules, 
 
 ## Prior-Report Context Map
 
-The analytical framework developed herein builds directly upon the conceptual foundation of Reports A through L without requiring their recapitulation. The understanding of sovereign power and legal reality established in Report A provides the baseline for assessing how authority is experienced by marginalized populations. The doctrinal architecture outlined in Report B is scrutinized here for its practical applicability. The epistemic burdens of proof detailed in Report D are contextualized against the reality of unequal fact-finding and credibility biases. Furthermore, the procedural and adversarial controls from Reports E and F, the private and public law systems from Reports H, I, and J, and the criminal coercion mechanisms from Report K are all reframed through the lens of resource scarcity and power asymmetry. Finally, the ethical obligations established in Report L are tested against the stark reality of chronic representation gaps.
+The analytical framework developed herein builds directly upon the conceptual foundation of Reports A through L without requiring their recapitulation. The understanding of sovereign power and legal reality established in [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md) provides the baseline for assessing how authority is experienced by marginalized populations. The doctrinal architecture outlined in [Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md) is scrutinized here for its practical applicability. The epistemic burdens of proof detailed in [Report D](./d-facts-evidence-proof-and-epistemic-burdens.md) are contextualized against the reality of unequal fact-finding and credibility biases. Furthermore, the procedural and adversarial controls from Reports E and F, the private and public law systems from Reports H, I, and J, and the criminal coercion mechanisms from [Report K](./k-criminal-law-punishment-and-state-coercion.md) are all reframed through the lens of resource scarcity and power asymmetry. Finally, the ethical obligations established in [Report L](./l-professional-responsibility-fiduciary-duty-and-legal-ethics.md) are tested against the stark reality of chronic representation gaps.
 
 ## The Governing Question
 
@@ -361,7 +429,7 @@ fields:
 ## Boundary Discipline
 
 - **What Report M Governs:** Law-in-action divergence, Galanter's repeat-player asymmetry, administrative burdens and bureaucratic disentitlement, civil representation gaps, plea/settlement coercion, credibility and intersectional bias frameworks, legitimacy debt, and access-oriented reform design.
-- **What Report M Delegates:** Formal legal ontology belongs to Report A (`A-LOM`); formal procedural due process doctrine belongs to Report I (`I-PPA`); criminal plea doctrine belongs to Report K (`K-CCP`); professional UPL rules belong to Report L (`L-PRC`); and plain-language form execution belongs to Report O (`O-LEX`).
+- **What Report M Delegates:** Formal legal ontology belongs to [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md) (`A-LOM`); formal procedural due process doctrine belongs to [Report I](./i-public-law-rights-enforcement-and-administrative-governance.md) (`I-PPA`); criminal plea doctrine belongs to [Report K](./k-criminal-law-punishment-and-state-coercion.md) (`K-CCP`); professional UPL rules belong to [Report L](./l-professional-responsibility-fiduciary-duty-and-legal-ethics.md) (`L-PRC`); and plain-language form execution belongs to [Report O](./o-legal-research-writing-workflows-and-practice-artifacts.md) (`O-LEX`).
 - **Non-Legal-Advice Boundary:** Empirical access statistics (e.g., representation rates, plea rates, eviction default rates) vary substantially across states, counties, and years; verify local court empirical reports before citing local figures as universal national constants.
 
 ## Source Conflict and Debate Map

@@ -6,11 +6,11 @@ Use the compiled packs unless you have a specific reason not to.
 
 ## Pack Types
 
-| Pack | Files | Best Use |
-|---|---:|---|
-| Source reports | 15 | Precise retrieval, selective upload, citation, editing. |
-| Compiled packs | 4 | Recommended default: grouped coverage with lower file count. |
-| Omnibus | 1 | One-file import, local archive, or strong long-context/RAG systems. |
+| Pack | Files | Total Size | Best Use |
+|---|---:|---:|---|
+| Source reports (`by-report/`, OKF v0.3) | 15 (+ `index.md`, `log.md`) | 1.51 MB | Precise retrieval, selective upload, citation, editing. |
+| Compiled packs (`compiled-packs/`) | 4 | 1.48 MB | Recommended default: grouped coverage with lower file count. |
+| Omnibus (`omnibus/`) | 1 | 1.48 MB | One-file import, local archive, or strong long-context/RAG systems. |
 
 ## Source Reports
 
@@ -40,3 +40,8 @@ Use the compiled packs unless you have a specific reason not to.
 ## Omnibus
 
 - [Stunspot's Guide to Legal Mastery — Complete Omnibus](./omnibus/knowledge-legal-mastery-omnibus.md)
+
+## OKF v0.3 Bundle
+
+- [OKF v0.3 Bundle Index (`index.md`)](./by-report/index.md)
+- [OKF Bundle Update Log (`log.md`)](./by-report/log.md)

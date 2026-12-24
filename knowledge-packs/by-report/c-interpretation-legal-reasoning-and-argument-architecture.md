@@ -1,8 +1,47 @@
+---
+type: Reference
+title: "C. Interpretation, Legal Reasoning, and Argument Architecture"
+description: "Report C inherits Report A's legal ontology (A-LOM) and Report B's authority lattice (B-ALR)."
+tags:
+  - legal-mastery
+  - jurisprudence
+  - interpretation
+  - legal
+  - reasoning
+  - argument
+  - c-ist
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-lom
+    resource: "/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md"
+    title: "A. Legal Reality, Sovereign Power, and Jurisprudential Foundations"
+  - id: canon-b-alr
+    resource: "/b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md"
+    title: "B. Sources of Law, Authority Hierarchies, and Doctrinal Architecture"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039250"
+    title: "Stunspot's Guide to Legal Mastery (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report C (13 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Legal Mastery"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "C"
+x-cd-artifact-id: "C-IST"
+x-cd-volume: "Volume 1. A-D — Foundations of Law, Authority, and Judgment"
+---
 # C. Interpretation, Legal Reasoning, and Argument Architecture
 
 ## Inherited Foundations
 
-Report C inherits Report A's legal ontology (`A-LOM`) and Report B's authority lattice (`B-ALR`). Once a legal operator knows *what* kind of legal relation is at stake and *which* sources control in the active forum, Report C governs *how to extract legally defensible meaning* from statutory, constitutional, regulatory, contractual, and precedential texts and assemble arguments a court can lawfully adopt.
+Report C inherits [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md)'s legal ontology (`A-LOM`) and [Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md)'s authority lattice (`B-ALR`). Once a legal operator knows *what* kind of legal relation is at stake and *which* sources control in the active forum, Report C governs *how to extract legally defensible meaning* from statutory, constitutional, regulatory, contractual, and precedential texts and assemble arguments a court can lawfully adopt.
 
 ## Executive Orientation
 
@@ -20,9 +59,9 @@ This report is relentlessly focused on **court-adoptable reasoning**. A legal ar
 
 ## Inherited Concepts from Reports A and B
 
-This report inherits the conceptual primitives established in foundational reports. From Report A, it inherits the ontological reality of law: validity (formal pedigree), authority (preemptive command), legitimacy (normative justification), and efficacy (real-world enforcement). It relies on the layered model of law, observing how normative claims transition through procedural and epistemic layers to become coercive reality, governed by Hohfeldian relations of rights, duties, powers, and immunities.
+This report inherits the conceptual primitives established in foundational reports. From [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md), it inherits the ontological reality of law: validity (formal pedigree), authority (preemptive command), legitimacy (normative justification), and efficacy (real-world enforcement). It relies on the layered model of law, observing how normative claims transition through procedural and epistemic layers to become coercive reality, governed by Hohfeldian relations of rights, duties, powers, and immunities.
 
-From Report B, it inherits source discipline: the absolute supremacy of jurisdiction and forum, the multidimensional authority lattice, the distinction between holding and dicta, and the critical temporal nature of valid law. These realities act as rigid constraints on interpretation. An interpretive argument that ignores the standard of review, breaches forum boundaries, or violates source hierarchy is inherently defective, regardless of its semantic plausibility.
+From [Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md), it inherits source discipline: the absolute supremacy of jurisdiction and forum, the multidimensional authority lattice, the distinction between holding and dicta, and the critical temporal nature of valid law. These realities act as rigid constraints on interpretation. An interpretive argument that ignores the standard of review, breaches forum boundaries, or violates source hierarchy is inherently defective, regardless of its semantic plausibility.
 
 ## The Governing Question
 
@@ -36,7 +75,7 @@ If an interpretation cannot satisfy every variable in this equation, it is not a
 
 To navigate from source text to a court-adoptable legal conclusion, a legal operator must pass the argument through a rigorous ten-gate sequence. This **Interpretive Stack** filters out semantically plausible but legally invalid arguments, serving as a reusable protocol for all downstream analysis.
 
-1. **Authority Gate** — What source is being interpreted? What authority does it carry (primary, delegated, persuasive)? What jurisdiction and forum govern, and what limits did Report B establish regarding procedural posture and chronological currentness?
+1. **Authority Gate** — What source is being interpreted? What authority does it carry (primary, delegated, persuasive)? What jurisdiction and forum govern, and what limits did [Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md) establish regarding procedural posture and chronological currentness?
 2. **Text Gate** — What does the language naturally, technically, legally, or contextually mean? Does it contain terms of art, defined terms, or syntactic ambiguities?
 3. **Structure Gate** — How does the provision fit within the whole instrument, the broader statutory scheme, the regulatory architecture, or the constitutional design? Does the proposed interpretation of a single clause render another clause in the same document superfluous?
 4. **Precedent Gate** — What have controlling courts already held? What is the binding *ratio decidendi* versus non-binding *obiter dicta*? Is there a direct analogy, or is there a material distinction that justifies departing from the prior rationale?
@@ -314,18 +353,18 @@ To prevent critical hallucinations, legal AI systems and human users must enforc
 
 This report dictates the interpretive framework for all subsequent modules in the Legal Mastery Canon:
 
-- **Report D (Facts and Proof)**: Must inherit how standards of proof, burden allocation, and standards of review change the interpretation of legal facts and factual inferences.
-- **Report E (Procedure)**: Must inherit the strict textual interpretation applied to procedural rules, jurisdictional statutes, and forum constraints.
-- **Report F (Litigation)**: Must inherit the Argument Architecture Toolkit, Counterargument Engine, Analogy Protocol, and Judicial Adoption Scripts to build briefs.
-- **Report G (Risk & Counseling)**: Must inherit interpretive uncertainty, risk translation, and the instability of post-*Loper Bright* administrative law when counseling clients under contested meaning.
-- **Report H (Contracts)**: Must inherit *contra proferentem*, integration clauses, plain meaning limitations, ambiguity resolution, and public policy limits on private ordering.
-- **Report I (Public Law)**: Must inherit the Major Questions Doctrine, constitutional avoidance, originalism, and structural public-law interpretation.
-- **Report J (Private Law)**: Must inherit common-law analogical reasoning, equitable maxims, and tort/property interpretive methods.
-- **Report K (Criminal Law)**: Must inherit the Rule of Lenity, fair notice, *mens rea* presumptions, and coercion-sensitive construction of penal statutes.
-- **Report L (Ethics)**: Must inherit the ethical duty not to misrepresent dicta as holding or semantic plausibility as binding law.
-- **Report M (Access to Justice)**: Must inherit how procedural burdens, legitimacy-sensitive interpretation, and rigid formalist doctrines disparately impact under-resourced litigants.
-- **Report N (Failure Diagnostics)**: Must inherit the failure modes of textualism (fake plain meaning), purposivism (invented purpose), overclaiming, and argument collapse diagnostics.
-- **Report O (Legal Writing)**: Must inherit the research-to-argument conversion protocol, memo construction, brief construction, and the absolute necessity of court-adoptable reasoning.
+- **[Report D](./d-facts-evidence-proof-and-epistemic-burdens.md) (Facts and Proof)**: Must inherit how standards of proof, burden allocation, and standards of review change the interpretation of legal facts and factual inferences.
+- **[Report E](./e-procedure-remedies-and-forum-control.md) (Procedure)**: Must inherit the strict textual interpretation applied to procedural rules, jurisdictional statutes, and forum constraints.
+- **[Report F](./f-litigation-strategy-advocacy-and-adversarial-control.md) (Litigation)**: Must inherit the Argument Architecture Toolkit, Counterargument Engine, Analogy Protocol, and Judicial Adoption Scripts to build briefs.
+- **[Report G](./g-client-counseling-risk-governance-and-preventive-law.md) (Risk & Counseling)**: Must inherit interpretive uncertainty, risk translation, and the instability of post-*Loper Bright* administrative law when counseling clients under contested meaning.
+- **[Report H](./h-transactional-architecture-contract-design-and-private-ordering.md) (Contracts)**: Must inherit *contra proferentem*, integration clauses, plain meaning limitations, ambiguity resolution, and public policy limits on private ordering.
+- **[Report I](./i-public-law-rights-enforcement-and-administrative-governance.md) (Public Law)**: Must inherit the Major Questions Doctrine, constitutional avoidance, originalism, and structural public-law interpretation.
+- **[Report J](./j-private-law-civil-obligation-and-liability-systems.md) (Private Law)**: Must inherit common-law analogical reasoning, equitable maxims, and tort/property interpretive methods.
+- **[Report K](./k-criminal-law-punishment-and-state-coercion.md) (Criminal Law)**: Must inherit the Rule of Lenity, fair notice, *mens rea* presumptions, and coercion-sensitive construction of penal statutes.
+- **[Report L](./l-professional-responsibility-fiduciary-duty-and-legal-ethics.md) (Ethics)**: Must inherit the ethical duty not to misrepresent dicta as holding or semantic plausibility as binding law.
+- **[Report M](./m-power-inequality-access-to-justice-and-institutional-legitimacy.md) (Access to Justice)**: Must inherit how procedural burdens, legitimacy-sensitive interpretation, and rigid formalist doctrines disparately impact under-resourced litigants.
+- **[Report N](./n-legal-failure-modes-case-pathology-and-diagnostic-repair.md) (Failure Diagnostics)**: Must inherit the failure modes of textualism (fake plain meaning), purposivism (invented purpose), overclaiming, and argument collapse diagnostics.
+- **[Report O](./o-legal-research-writing-workflows-and-practice-artifacts.md) (Legal Writing)**: Must inherit the research-to-argument conversion protocol, memo construction, brief construction, and the absolute necessity of court-adoptable reasoning.
 
 ## Canon Handoff Notes
 
@@ -435,7 +474,7 @@ fields:
 ## Boundary Discipline
 
 - **What Report C Governs:** Statutory, constitutional, regulatory, contractual, and common-law interpretation; semantic and substantive canons; analogical reasoning and distinction; post-*Loper Bright* interpretive review; and adoptable argument structure.
-- **What Report C Delegates:** Which jurisdiction's source ranks highest belongs to Report B (`B-ALR`); proving factual predicates to trigger a statutory rule belongs to Report D (`D-EPM`); substantive public-law challenges belong to Report I (`I-PPA`); contract drafting to prevent future ambiguity belongs to Report H (`H-TDA`); and criminal fair-notice/coercion defenses belong to Report K (`K-CCP`).
+- **What Report C Delegates:** Which jurisdiction's source ranks highest belongs to [Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md) (`B-ALR`); proving factual predicates to trigger a statutory rule belongs to [Report D](./d-facts-evidence-proof-and-epistemic-burdens.md) (`D-EPM`); substantive public-law challenges belong to [Report I](./i-public-law-rights-enforcement-and-administrative-governance.md) (`I-PPA`); contract drafting to prevent future ambiguity belongs to [Report H](./h-transactional-architecture-contract-design-and-private-ordering.md) (`H-TDA`); and criminal fair-notice/coercion defenses belong to [Report K](./k-criminal-law-punishment-and-state-coercion.md) (`K-CCP`).
 - **Non-Legal-Advice Boundary:** Interpretive reasoning varies sharply by circuit, state supreme court, and panel methodology; `C-IST` structures disciplined legal analysis rather than predicting any specific judge's vote.
 
 ## Source Conflict and Debate Map
@@ -454,7 +493,7 @@ fields:
 
 ## What Report C Gives the Canon
 
-Report C supplies the **interpretive engine (`C-IST`)** of the Legal Mastery Canon. It bridges Report B's ranked sources and Reports D–O's operational practice by showing assistants how to read statutes, constitutions, regulations, contracts, and precedents with doctrinal rigor, post-*Loper Bright* currency, and steelmanned persuasive structure.
+Report C supplies the **interpretive engine (`C-IST`)** of the Legal Mastery Canon. It bridges [Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md)'s ranked sources and Reports D–O's operational practice by showing assistants how to read statutes, constitutions, regulations, contracts, and precedents with doctrinal rigor, post-*Loper Bright* currency, and steelmanned persuasive structure.
 
 ## Primary Anchor Bibliography
 

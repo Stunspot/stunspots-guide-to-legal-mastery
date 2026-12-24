@@ -1,12 +1,48 @@
+---
+type: Reference
+title: "B. Sources of Law, Authority Hierarchies, and Doctrinal Architecture"
+description: "Report B builds directly on Report A (A-LOM)."
+tags:
+  - legal-mastery
+  - jurisprudence
+  - sources
+  - law
+  - authority
+  - hierarchies
+  - b-alr
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-lom
+    resource: "/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md"
+    title: "A. Legal Reality, Sovereign Power, and Jurisprudential Foundations"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039250"
+    title: "Stunspot's Guide to Legal Mastery (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report B (14 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Legal Mastery"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "B"
+x-cd-artifact-id: "B-ALR"
+x-cd-volume: "Volume 1. A-D — Foundations of Law, Authority, and Judgment"
+---
 # B. Sources of Law, Authority Hierarchies, and Doctrinal Architecture
 
 ## Inherited Foundations
 
-Report B builds directly on Report A (`A-LOM`). Where Report A establishes *what makes a norm legally valid* through a system's Rule of Recognition and separates validity from legitimacy, compliance, and enforcement, Report B operationalizes *where valid legal rules reside*, how competing sources rank across jurisdictions and branches, and how legal operators distinguish controlling authority from mere persuasive commentary.
+Report B builds directly on [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md) (`A-LOM`). Where [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md) establishes *what makes a norm legally valid* through a system's Rule of Recognition and separates validity from legitimacy, compliance, and enforcement, Report B operationalizes *where valid legal rules reside*, how competing sources rank across jurisdictions and branches, and how legal operators distinguish controlling authority from mere persuasive commentary.
 
 ## 1. Executive Orientation
 
-This document serves as the authority-resolution layer of The Legal Mastery Canon. It inherits and operationalizes the theoretical operating system constructed in Report A, transitioning from the ontological question of what law is to the diagnostic mechanics of how law is ranked, applied, and defeated in active legal environments.
+This document serves as the authority-resolution layer of The Legal Mastery Canon. It inherits and operationalizes the theoretical operating system constructed in [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md), transitioning from the ontological question of what law is to the diagnostic mechanics of how law is ranked, applied, and defeated in active legal environments.
 
 Legal analysis frequently suffers from a systemic vulnerability: the conceptual collapse of distinct jurisdictional, procedural, and hierarchical dimensions into a flat landscape of semantic propositions. Untrained operators—and notably, large language models—tend to treat a quotation from a dissenting opinion, a trial court order, a superseded statute, and a binding constitutional provision as analytically equivalent simply because they share a semantic similarity to the issue at hand. This report prevents that collapse. It provides the rigorous structural architecture necessary to determine which legal propositions possess the institutional power to compel an outcome, which merely offer persuasive reasoning, which control procedural gateways without touching substantive rights, which are jurisdictionally displaced, and which are entirely devoid of legal force despite mimicking the aesthetic form of law.
 
@@ -18,7 +54,7 @@ The legal operator’s task is never simply to locate relevant text using semant
 
 ## 3. Inherited Concepts from Report A
 
-To proceed effectively, this analysis inherits the conceptual primitives defined in Report A. Validity remains a strictly internal, formal determination of systemic pedigree, operating independently of external moral merit. Authority is understood as the systemic claim of a legal institution to generate content-independent, preemptive reasons for action, displacing the subject's first-order evaluations. Legitimacy functions as the normative or sociological justification of that power, while efficacy serves as the empirical measure of real-world compliance.
+To proceed effectively, this analysis inherits the conceptual primitives defined in [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md). Validity remains a strictly internal, formal determination of systemic pedigree, operating independently of external moral merit. Authority is understood as the systemic claim of a legal institution to generate content-independent, preemptive reasons for action, displacing the subject's first-order evaluations. Legitimacy functions as the normative or sociological justification of that power, while efficacy serves as the empirical measure of real-world compliance.
 
 Furthermore, this report integrates the layered model of law, tracking how abstract normative commands (first-order rights and duties) and second-order capacities (powers and liabilities) transition through the procedural and epistemic layers to culminate in coercive enforcement. The fundamental insight of legal pluralism—that state law operates alongside but distinctly from customary practice, market pressure, and private contractual ordering—is similarly presumed throughout the subsequent analysis.
 
@@ -213,7 +249,7 @@ The Fourth Circuit Court of Appeals rules that a specific police action violates
 
 ## 21. Legal Pluralism and Non-State Normative Orders
 
-Building on Report A's recognition of legal pluralism, the operator must navigate ecosystems where state law interacts with non-state normative orders.
+Building on [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md)'s recognition of legal pluralism, the operator must navigate ecosystems where state law interacts with non-state normative orders.
 
 **Tribal Jurisdiction:** Under the landmark case *Montana v. United States*, Native American tribal courts generally lack civil regulatory jurisdiction over non-members acting on non-Indian fee land within the reservation boundaries. However, the Supreme Court established two vital exceptions where tribes retain inherent sovereign civil jurisdiction: (1) when non-members enter into consensual relationships with the tribe or its members (e.g., commercial dealings, leases), or (2) when non-member conduct threatens or has some direct effect on the political integrity, economic security, or health and welfare of the tribe.
 
@@ -247,18 +283,18 @@ This report mandates a disciplined approach for all subsequent modules in the ca
 
 Future reports in the Legal Mastery Canon must inherit the structural mechanics detailed here without re-explaining them.
 
-- **Report C** should inherit source hierarchy and precedent/statute/regulation distinctions when discussing interpretation, specifically assuming the post-*Chevron* landscape of independent judicial judgment.
-- **Report D** should inherit authority status for evidentiary rules, presumptions, burdens, and the distinction between substantive law and procedural rules for establishing legal facts.
-- **Report E** should inherit procedural authority, local rules, forum discipline, and the *Erie*, *Klaxon*, and *Babcock* choice-of-law architecture.
-- **Report F** should inherit precedent architecture and conflict-resolution methods for litigation strategy.
-- **Report G** should inherit source reliability and authority discipline for counseling and risk governance, strictly distinguishing binding regulations from soft guidance.
-- **Report H** should inherit private ordering, enforceability, and the interaction between sovereign public law and private contracts.
-- **Report I** should inherit public-law authority, administrative materials, constitutional hierarchy, and the administrative constraints established in *Jarkesy* and *Corner Post*.
-- **Report J** should inherit common law, statute, equity, and private-law doctrinal architecture.
-- **Report K** should inherit legality, criminal statutes, constitutional criminal procedure, and the hierarchy of rights-protective sources.
-- **Report L** should inherit professional rules, ethics opinions, and the risks of citing unauthorized precedent.
-- **Report M** should inherit legitimacy, access, procedural burden, and the gap between authoritative law and practical efficacy.
-- **Report O** should inherit research workflow, source validation, citation discipline, and the absolute requirement of citator validation (Shepardizing/KeyCiting) for artifact construction.
+- **[Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md)** should inherit source hierarchy and precedent/statute/regulation distinctions when discussing interpretation, specifically assuming the post-*Chevron* landscape of independent judicial judgment.
+- **[Report D](./d-facts-evidence-proof-and-epistemic-burdens.md)** should inherit authority status for evidentiary rules, presumptions, burdens, and the distinction between substantive law and procedural rules for establishing legal facts.
+- **[Report E](./e-procedure-remedies-and-forum-control.md)** should inherit procedural authority, local rules, forum discipline, and the *Erie*, *Klaxon*, and *Babcock* choice-of-law architecture.
+- **[Report F](./f-litigation-strategy-advocacy-and-adversarial-control.md)** should inherit precedent architecture and conflict-resolution methods for litigation strategy.
+- **[Report G](./g-client-counseling-risk-governance-and-preventive-law.md)** should inherit source reliability and authority discipline for counseling and risk governance, strictly distinguishing binding regulations from soft guidance.
+- **[Report H](./h-transactional-architecture-contract-design-and-private-ordering.md)** should inherit private ordering, enforceability, and the interaction between sovereign public law and private contracts.
+- **[Report I](./i-public-law-rights-enforcement-and-administrative-governance.md)** should inherit public-law authority, administrative materials, constitutional hierarchy, and the administrative constraints established in *Jarkesy* and *Corner Post*.
+- **[Report J](./j-private-law-civil-obligation-and-liability-systems.md)** should inherit common law, statute, equity, and private-law doctrinal architecture.
+- **[Report K](./k-criminal-law-punishment-and-state-coercion.md)** should inherit legality, criminal statutes, constitutional criminal procedure, and the hierarchy of rights-protective sources.
+- **[Report L](./l-professional-responsibility-fiduciary-duty-and-legal-ethics.md)** should inherit professional rules, ethics opinions, and the risks of citing unauthorized precedent.
+- **[Report M](./m-power-inequality-access-to-justice-and-institutional-legitimacy.md)** should inherit legitimacy, access, procedural burden, and the gap between authoritative law and practical efficacy.
+- **[Report O](./o-legal-research-writing-workflows-and-practice-artifacts.md)** should inherit research workflow, source validation, citation discipline, and the absolute requirement of citator validation (Shepardizing/KeyCiting) for artifact construction.
 
 ## 25. Key Takeaways
 
@@ -365,7 +401,7 @@ fields:
 ## Boundary Discipline
 
 - **What Report B Governs:** Source-of-law taxonomy, authority hierarchies across federal/state/tribal/supranational systems, *stare decisis*, *ratio* vs. *dicta*, citation-eligibility rules, and formal conflict-resolution mechanisms.
-- **What Report B Delegates:** How to construe ambiguous text within a controlling source belongs to Report C (`C-IST`); how procedural and jurisdictional filters determine which forum's hierarchy applies belongs to Report E (`E-POS`); and substantive administrative/constitutional review belongs to Report I (`I-PPA`).
+- **What Report B Delegates:** How to construe ambiguous text within a controlling source belongs to [Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md) (`C-IST`); how procedural and jurisdictional filters determine which forum's hierarchy applies belongs to [Report E](./e-procedure-remedies-and-forum-control.md) (`E-POS`); and substantive administrative/constitutional review belongs to [Report I](./i-public-law-rights-enforcement-and-administrative-governance.md) (`I-PPA`).
 - **Non-Legal-Advice Boundary:** Authority rankings depend on real-time citator verification and live local rules; this architecture disciplines legal research workflows rather than replacing verified counsel.
 
 ## Source Conflict and Debate Map
@@ -384,7 +420,7 @@ fields:
 
 ## What Report B Gives the Canon
 
-Report B builds the **authority lattice (`B-ALR`)** atop Report A's legal ontology. It ensures that every downstream interpretive argument (Report C), evidentiary gate (Report D), forum move (Report E), public-law challenge (Report I), and citation check (Report O) rests on verified, correctly ranked, current legal sources.
+Report B builds the **authority lattice (`B-ALR`)** atop [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md)'s legal ontology. It ensures that every downstream interpretive argument ([Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md)), evidentiary gate ([Report D](./d-facts-evidence-proof-and-epistemic-burdens.md)), forum move ([Report E](./e-procedure-remedies-and-forum-control.md)), public-law challenge ([Report I](./i-public-law-rights-enforcement-and-administrative-governance.md)), and citation check ([Report O](./o-legal-research-writing-workflows-and-practice-artifacts.md)) rests on verified, correctly ranked, current legal sources.
 
 ## Primary Anchor Bibliography
 

@@ -1,16 +1,16 @@
 # Status
 
-*Stunspot's Guide to Legal Mastery* is a **v1.1** public release package built as a model-facing legal systems and practice architecture canon.
+*Stunspot's Guide to Legal Mastery* is a **v1.2** public release package built as a model-facing legal systems and practice architecture canon.
 
 ## Release State
 
-- Version: 1.1
-- Release date: 2026-12-22 (Initial v1.0 release: 2026-06-28)
+- Version: 1.2
+- Release date: 2026-12-24 (v1.1 reconciliation: 2026-12-22; initial v1.0 release: 2026-06-28)
 - Source reports: 15 (Reports A–O)
 - Compiled packs: 4 (Volumes 1–4)
 - Omnibus files: 1
 - Unified Canon artifacts: 17 (`A-LOM` through `O-QC`)
-- Repository status: v1.1 canon overhaul — reconciled, citation-audited, and deterministically compiled
+- Repository status: v1.2 OKF v0.3 conformant release — reconciled, citation-audited, and deterministically compiled
 - License: Creative Commons Attribution 4.0 International (CC BY 4.0)
 - DOI: `10.5281/zenodo.21039250`
 

@@ -1,12 +1,54 @@
+---
+type: Reference
+title: "D. Facts, Evidence, Proof, and Epistemic Burdens"
+description: "Report D inherits Report A's legal ontology (A-LOM), Report B's authority hierarchy (B-ALR), and Report C's interpretive stack (C-IST)."
+tags:
+  - legal-mastery
+  - jurisprudence
+  - facts
+  - evidence
+  - proof
+  - epistemic
+  - d-epm
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-lom
+    resource: "/a-legal-reality-sovereign-power-and-jurisprudential-foundations.md"
+    title: "A. Legal Reality, Sovereign Power, and Jurisprudential Foundations"
+  - id: canon-b-alr
+    resource: "/b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md"
+    title: "B. Sources of Law, Authority Hierarchies, and Doctrinal Architecture"
+  - id: canon-c-ist
+    resource: "/c-interpretation-legal-reasoning-and-argument-architecture.md"
+    title: "C. Interpretation, Legal Reasoning, and Argument Architecture"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039250"
+    title: "Stunspot's Guide to Legal Mastery (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report D (13 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Legal Mastery"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "D"
+x-cd-artifact-id: "D-EPM"
+x-cd-volume: "Volume 1. A-D — Foundations of Law, Authority, and Judgment"
+---
 # D. Facts, Evidence, Proof, and Epistemic Burdens
 
 ## Inherited Foundations
 
-Report D inherits Report A's legal ontology (`A-LOM`), Report B's authority hierarchy (`B-ALR`), and Report C's interpretive stack (`C-IST`). Legal rules only bite when factual predicates cross institutional proof gates; Report D governs the twelve-layer Epistemic Pipeline that separates raw historical events from admissible, legally sufficient found facts.
+Report D inherits [Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md)'s legal ontology (`A-LOM`), [Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md)'s authority hierarchy (`B-ALR`), and [Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md)'s interpretive stack (`C-IST`). Legal rules only bite when factual predicates cross institutional proof gates; Report D governs the twelve-layer Epistemic Pipeline that separates raw historical events from admissible, legally sufficient found facts.
 
 ## Executive Orientation
 
-This report serves as the epistemic engine of The Legal Mastery Canon. Where prior reports established the ontology of legal reality (Report A), the vertical and horizontal ranking of legal sources (Report B), and the constraints governing statutory and constitutional interpretation (Report C), this volume provides the operational system that explains how a legal order converts the chaotic, unorganized reality of the physical world into a structured, legally actionable record of proof.
+This report serves as the epistemic engine of The Legal Mastery Canon. Where prior reports established the ontology of legal reality ([Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md)), the vertical and horizontal ranking of legal sources ([Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md)), and the constraints governing statutory and constitutional interpretation ([Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md)), this volume provides the operational system that explains how a legal order converts the chaotic, unorganized reality of the physical world into a structured, legally actionable record of proof.
 
 A legal system is inherently a machine for processing uncertainty. Every legal dispute presents a reconstruction problem: a tribunal must determine what occurred in the past, under conditions of incomplete information, cognitive bias, strategic withholding, and adversarial conflict. This report establishes that legal systems do not operate directly upon absolute historical truth; they operate upon legally recognized facts produced through authorized procedures of proof. By mastering these primitives, the serious legal operator can navigate how legal disputes are won or lost not on abstract declarations of law, but on the precise allocation of epistemic burdens and the rigorous gatekeeping of evidence.
 
@@ -22,9 +64,9 @@ Uncertainty is an inescapable feature of human disputes, but it does not disable
 
 This report builds directly upon the conceptual foundations established in the preceding volumes of this canon:
 
-- **Report A (Jurisprudential Foundations)**: Operationalizes the *Epistemic Layer* of the layered model of law, demonstrating how the autopoietic nature of the legal system translates external social perturbations into the binary code of legal/illegal through formal fact-finding. It builds on the Hohfeldian grammar, mapping how first-order claim-rights and duties are transformed through second-order powers and liabilities when an unproven allegation is converted into a found fact.
-- **Report B (Sources and Hierarchies)**: Presumes the *Substantive-Procedural Divide*, tracking how local rules of procedure and evidence act as rigid gates that control the flow of facts. It enforces choice-of-law constraints (the *Erie* and *Klaxon* doctrines), showing how a federal court in diversity must apply state substantive rules of proof alongside federal procedural rules of admissibility.
-- **Report C (Interpretation and Reasoning)**: Inherits the structural gates of the *Interpretive Stack*, specifically applying the level-of-generality discipline to factual inquiries and translating statutory definitions into rigid boundaries that control what counts as a material fact.
+- **[Report A](./a-legal-reality-sovereign-power-and-jurisprudential-foundations.md) (Jurisprudential Foundations)**: Operationalizes the *Epistemic Layer* of the layered model of law, demonstrating how the autopoietic nature of the legal system translates external social perturbations into the binary code of legal/illegal through formal fact-finding. It builds on the Hohfeldian grammar, mapping how first-order claim-rights and duties are transformed through second-order powers and liabilities when an unproven allegation is converted into a found fact.
+- **[Report B](./b-sources-of-law-authority-hierarchies-and-doctrinal-architecture.md) (Sources and Hierarchies)**: Presumes the *Substantive-Procedural Divide*, tracking how local rules of procedure and evidence act as rigid gates that control the flow of facts. It enforces choice-of-law constraints (the *Erie* and *Klaxon* doctrines), showing how a federal court in diversity must apply state substantive rules of proof alongside federal procedural rules of admissibility.
+- **[Report C](./c-interpretation-legal-reasoning-and-argument-architecture.md) (Interpretation and Reasoning)**: Inherits the structural gates of the *Interpretive Stack*, specifically applying the level-of-generality discipline to factual inquiries and translating statutory definitions into rigid boundaries that control what counts as a material fact.
 
 ## The Governing Question
 
@@ -840,12 +882,12 @@ fields:
 ## Boundary Discipline
 
 - **What Report D Governs:** The twelve-layer Epistemic Pipeline, fact taxonomy (adjudicative, legislative, constitutional), burdens of production and persuasion, standards of proof, presumptions, FRE admissibility and amended Rule 702 gatekeeping, ESI authentication and spoliation, legal sufficiency, and *Brady*/*Giglio* disclosure obligations.
-- **What Report D Delegates:** Forum selection, pleading rules, and remedies belong to Report E (`E-POS`); tactical witness sequencing and trial narrative belong to Report F (`F-ACM`); criminal suppression doctrines (Fourth/Fifth/Sixth Amendments) belong to Report K (`K-CCP`); and failed proof-gap autopsies belong to Report N (`N-LMD`).
+- **What Report D Delegates:** Forum selection, pleading rules, and remedies belong to [Report E](./e-procedure-remedies-and-forum-control.md) (`E-POS`); tactical witness sequencing and trial narrative belong to [Report F](./f-litigation-strategy-advocacy-and-adversarial-control.md) (`F-ACM`); criminal suppression doctrines (Fourth/Fifth/Sixth Amendments) belong to [Report K](./k-criminal-law-punishment-and-state-coercion.md) (`K-CCP`); and failed proof-gap autopsies belong to [Report N](./n-legal-failure-modes-case-pathology-and-diagnostic-repair.md) (`N-LMD`).
 - **Non-Legal-Advice Boundary:** Evidence rules diverge significantly between federal courts (FRE) and state evidence codes (e.g., *Daubert* vs. *Frye* jurisdictions); always confirm the forum's governing code.
 
 ## Source Conflict and Debate Map
 
-- **Bayesian Probability vs. Relative Plausibility:** Mathematical decision theorists model legal proof through sequential Bayesian likelihood ratios; Allen and Pardo's Relative Plausibility theory demonstrates that factfinders compare holistic competing explanations rather than multiplying independent probabilities (resolving the conjunction paradox). **Canon Integration:** Use element-by-element proof matrices (`D-EPM`) to pass judicial sufficiency gates while coordinating holistic narrative coherence with Report F (`F-ACM`).
+- **Bayesian Probability vs. Relative Plausibility:** Mathematical decision theorists model legal proof through sequential Bayesian likelihood ratios; Allen and Pardo's Relative Plausibility theory demonstrates that factfinders compare holistic competing explanations rather than multiplying independent probabilities (resolving the conjunction paradox). **Canon Integration:** Use element-by-element proof matrices (`D-EPM`) to pass judicial sufficiency gates while coordinating holistic narrative coherence with [Report F](./f-litigation-strategy-advocacy-and-adversarial-control.md) (`F-ACM`).
 - **Substantial Factor vs. Restatement (Third) Multiple Sufficient Causes:** Traditional tort instructions invoked "substantial factor" causation, which blurred factual cause with proximate scope; Restatement (Third) of Torts §§ 26–27 replaces it with factual ("but-for") cause plus a targeted rule for multiple sufficient causes. **Canon Integration:** Track whichever causation test the governing state's pattern jury instructions mandate.
 
 ## Doctrine Capsule
