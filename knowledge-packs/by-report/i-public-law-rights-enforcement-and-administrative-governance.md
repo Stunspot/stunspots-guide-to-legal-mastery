@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "I. Public Law, Rights Enforcement, and Administrative Governance"
-description: "Report I inherits Report A's sovereignty and office primitives (A-LOM), Report B's constitutional and administrative hierarchy (B-ALR), Report C's post-Loper Bright interpretive stack (C-IST), and Report E's jurisdictional and pos."
+description: "Inherits A-LOM sovereignty primitives, B-ALR constitutional and administrative hierarchy, C-IST post-Loper Bright interpretation, and E-POS jurisdiction to map public-law rights enforcement and administrative governance."
 tags:
   - legal-mastery
   - jurisprudence

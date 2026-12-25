@@ -1,0 +1,34 @@
+{
+  "title": "Stunspot's Guide to Legal Mastery: The Legal Systems and Practice Architecture Canon",
+  "description": "A model-facing Markdown knowledge canon for legal systems reasoning and AI/RAG use.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Walker, Sam",
+      "affiliation": "Collaborative Dynamics"
+    }
+  ],
+  "keywords": [
+    "legal-mastery",
+    "knowledge-canon",
+    "legal-systems",
+    "rag",
+    "open-knowledge-format",
+    "okf",
+    "llms-txt"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://stunspot.github.io/stunspots-guide-to-legal-mastery/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Stunspot/stunspots-guides",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ]
+}

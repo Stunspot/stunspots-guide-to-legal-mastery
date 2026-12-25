@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "K. Criminal Law, Punishment, and State Coercion"
-description: "Report K completes Volume II by specializing Report A's monopoly of coercive force and principle of legality (A-LOM), Report C's strict statutory construction and lenity discipline (C-IST), Report D's beyond-a-reasonable-doubt pro."
+description: "Completes Volume II by specializing A-LOM state coercion and legality, C-IST strict construction and lenity, and D-EPM beyond-a-reasonable-doubt proof across criminal law, constitutional procedure, and sentencing."
 tags:
   - legal-mastery
   - jurisprudence
