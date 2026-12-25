@@ -44,6 +44,8 @@ This manifest is the repository's canonical file and corpus map. It preserves so
 ├── .editorconfig
 ├── .gitattributes
 ├── .gitignore
+├── .zenodo.json
+├── AGENTS.md
 ├── .github/
 │   ├── ISSUE_TEMPLATE/
 │   │   ├── broken-link-or-file-issue.yml
@@ -52,7 +54,8 @@ This manifest is the repository's canonical file and corpus map. It preserves so
 │   │   └── typo-or-clarity-fix.yml
 │   ├── pull_request_template.md
 │   └── workflows/
-│       └── line-ending-policy.yml
+│       ├── line-ending-policy.yml
+│       └── verify-canon.yml
 ├── CHANGELOG.md
 ├── CITATION.cff
 ├── CONTRIBUTING.md
@@ -62,6 +65,7 @@ This manifest is the repository's canonical file and corpus map. It preserves so
 ├── SECURITY.md
 ├── STATUS.md
 ├── SUPPORT.md
+├── context7.json
 ├── manifest.json
 ├── docs/
 │   ├── _config.yml
@@ -80,7 +84,9 @@ This manifest is the repository's canonical file and corpus map. It preserves so
 │   ├── canon-map.md
 │   ├── how-to-use-this-canon.md
 │   ├── index.md
-│   └── knowledge-packs.md
+│   ├── knowledge-packs.md
+│   ├── llms.txt
+│   └── robots.txt
 └── knowledge-packs/
     ├── README.md
     ├── by-report/

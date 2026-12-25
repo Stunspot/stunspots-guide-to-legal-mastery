@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "E. Procedure, Remedies, and Forum Control"
-description: "Report E opens Volume II by translating Volume I's ontology (A-LOM), authority hierarchy (B-ALR), interpretive stack (C-IST), and proof pipeline (D-EPM) into the procedural operating system (E-POS) that governs which tribunal may."
+description: "Opens Volume II by translating Volume I's ontology (A-LOM), authority hierarchy (B-ALR), interpretive stack (C-IST), and proof pipeline (D-EPM) into the procedural operating system (E-POS) governing jurisdiction, forums, and remedies."
 tags:
   - legal-mastery
   - jurisprudence
